@@ -2,13 +2,18 @@ name: Sahifam kitob skaneri
 on:
   push:
     branches: [sahifam-skan]
+    paths: ['tools/skan*.py', '.github/workflows/sahifam-skan.yml']
 jobs:
   s:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - run: pip install --break-system-packages -q requests
-      - run: python3 tools/skan.py || python3 tools/skan1.py
-      - uses: actions/upload-artifact@v4
-        with: {name: skan, path: out}
+      - run: if [ -f tools/skan.py ]; then python3 tools/skan.py; else python3 tools/skan1.py; fi
+      - name: Natijani saqlash
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f out && git commit -qm "skan natija" && git push -q || true
