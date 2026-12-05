@@ -194,3 +194,22 @@ h1, h2 { font-family: var(--display); font-weight: 600; margin: 0; letter-spacin
 
 .toast.upd { display: flex; align-items: center; gap: 12px; }
 .toast.upd button { border: 0; background: var(--sun); color: var(--ink); font-weight: 800; border-radius: 10px; padding: 6px 12px; }
+
+/* Prezident so'zlari */
+.quote { margin: 16px 16px 0; background: #FFF8E6; border-radius: 22px; padding: 16px 18px 14px 18px; position: relative; overflow: hidden; }
+.quote::before { content: '“'; position: absolute; right: 10px; top: -18px; font-family: var(--display); font-size: 110px; line-height: 1; color: var(--sun); opacity: .55; }
+.quote blockquote { margin: 0; font-family: var(--display); font-weight: 500; font-size: 19px; line-height: 1.3; color: var(--ink); position: relative; padding-right: 26px; }
+.quote figcaption { margin-top: 10px; display: flex; flex-direction: column; font-size: 13px; color: var(--muted); }
+.quote figcaption b { color: var(--p-d); font-size: 14px; }
+
+.sh-info .script { margin: 2px 0 0; font-size: 13px; font-weight: 800; color: var(--muted); }
+.sh-info .script.kirill { color: #B5651D; }
+.sh-info .script.lotin { color: #13866F; }
+/* Lotincha matn o'quvchi */
+.treader { position: fixed; inset: 0; z-index: 40; background: #FFFCF5; display: flex; flex-direction: column; }
+.treader .icon-btn { font-family: var(--display); font-weight: 600; font-size: 16px; color: var(--p); }
+.tbody { flex: 1; overflow: auto; -webkit-overflow-scrolling: touch; line-height: 1.65; color: #2A2440; }
+.tbody article { max-width: 680px; margin: 0 auto; padding: 18px 18px calc(40px + env(safe-area-inset-bottom)); }
+.tbody p { margin: 0 0 .85em; text-indent: 1.2em; }
+.tbody p.end { text-align: center; text-indent: 0; font-family: var(--display); color: var(--muted); margin-top: 2em; }
+.tbody p.note { text-indent: 0; font-size: 13px; line-height: 1.45; color: var(--muted); background: #F3EFFF; border-radius: 12px; padding: 10px 12px; margin-bottom: 1.4em; }

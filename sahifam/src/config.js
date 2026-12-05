@@ -9,7 +9,7 @@ export const LIVE_CDN = 'https://cdn.jsdelivr.net/gh/Abduvahobb/Kitobim@sahifam-
 export const AUTHOR = {
   name: 'Vahobjonov Abduvahob',
   full: 'Vahobjonov Abduvahob Rustamjon o‘g‘li',
-  phone: '+998 91 911 10 12',
+  phone: '+998 91 911 12 10',
   telegram: 'Vakhobov47'
 };
 

@@ -10,6 +10,7 @@ import { I } from './icons.js';
 import { openReader, ensureSaved, esc } from './reader.js';
 import { APP, AUTHOR, GROUPS, REMOTE_CATALOG, LIVE_CDN } from './config.js';
 import { getJson } from './net.js';
+import { get as idbGet, set as idbSet } from 'idb-keyval';
 
 const $app = document.getElementById('app');
 const G = Object.fromEntries(GROUPS.map((g) => [g.id, g]));
@@ -80,6 +81,28 @@ const SHADES = {
 };
 const hash = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } h ^= h >>> 13; h = Math.imul(h, 2246822507) >>> 0; return (h ^ (h >>> 16)) >>> 0; };
 
+// Muqova rasmi: kitob nomidagi so'zlarga qarab (kema, qasr, hayvon, koinot…)
+const MOTIFS = [
+  [/dengiz|kapitan|kema|orol|robinzon|xazina|okean|suv ostida|chol va|noljon|vrungel|kolumb|dengizchi/, 'ship'],
+  [/yulduz|mars|koinot|galaktika|oy\b|quyosh|kets|atlantida|tutash|7-ser|sirli nur|alisa|amfibiya|garin|moro/, 'space'],
+  [/shahzoda|qirol|podsho|malika|pari|sehrli|ertak|afsona|shoh|xalifa|ming bir|alibobo|kalila|to‘tinoma|qasr|gulqiz|alpomish|doston|botir|pahlavon/, 'castle'],
+  [/bo‘ri|it\b|mushuk|quyon|ilon|ayiq|tulki|maugli|hayvon|oq so‘yloq|kaptar|bulbul|qush|turna|kapalak|ot\b|tuya|fil|laycha|rikki|olapar|gulsari|dingo/, 'animal'],
+  [/gul|lola|bog‘|chinor|tabiat|daraxt|bahor|yoz|qizg‘aldoq|maysa|g‘uncha|kapalak/, 'flower'],
+  [/maktab|muallim|bola|bolalik|o‘quvchi|do‘st|shum|jasur|ikki do‘st|qissa|hikoya/, 'kid'],
+  [/she‘r|she’r|qo‘shiq|topishmoq|alifbe|odob|hikmat|g‘azal|masal|latifa|afandi/, 'note']
+];
+const MOT = {
+  ship: (l, d) => `<path d="M20 70h60l-8 14H28z" fill="${d}"/><path d="M50 22v46" stroke="#fff" stroke-width="2"/><path d="M52 24l22 36H52z" fill="#fff"/><path d="M48 30L30 60h18z" fill="${l}"/><path d="M8 92q10-6 20 0t20 0 20 0 20 0 20 0" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>`,
+  space: (l, d) => `<circle cx="50" cy="52" r="20" fill="${l}"/><ellipse cx="50" cy="52" rx="34" ry="8" fill="none" stroke="#fff" stroke-width="2.5" transform="rotate(-18 50 52)"/><circle cx="42" cy="46" r="4" fill="${d}" opacity=".4"/><g fill="#fff"><circle cx="18" cy="22" r="1.6"/><circle cx="82" cy="28" r="2"/><circle cx="76" cy="86" r="1.4"/><circle cx="20" cy="80" r="1.8"/></g>`,
+  castle: (l, d) => `<path d="M22 88V50h10v-8h6v8h8V40h8v10h8v-8h6v8h10v38z" fill="${l}"/><path d="M44 88V72a6 6 0 0 1 12 0v16z" fill="${d}"/><path d="M50 40V24" stroke="#fff" stroke-width="2"/><path d="M50 24l12 4-12 4z" fill="#FFD25C"/><rect x="30" y="58" width="6" height="8" rx="3" fill="${d}"/><rect x="64" y="58" width="6" height="8" rx="3" fill="${d}"/>`,
+  animal: (l, d) => `<path d="M30 40l6-16 10 14h8l10-14 6 16q6 12 0 26-8 16-20 16t-20-16q-6-14 0-26z" fill="${l}"/><circle cx="41" cy="54" r="3.4" fill="${d}"/><circle cx="59" cy="54" r="3.4" fill="${d}"/><path d="M46 64q4 4 8 0" stroke="${d}" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M48 60h4l-2 3z" fill="${d}"/>`,
+  flower: (l, d) => `<path d="M50 88V56" stroke="#fff" stroke-width="3"/><path d="M50 74q-14-2-16-12 12 0 16 12zM50 70q12-4 16-14-12 2-16 14z" fill="#fff" opacity=".85"/><g fill="${l}"><circle cx="50" cy="34" r="9"/><circle cx="62" cy="42" r="9"/><circle cx="58" cy="56" r="9"/><circle cx="42" cy="56" r="9"/><circle cx="38" cy="42" r="9"/></g><circle cx="50" cy="46" r="7" fill="#FFD25C"/>`,
+  kid: (l, d) => `<circle cx="50" cy="40" r="13" fill="${l}"/><path d="M28 88q2-30 22-30t22 30z" fill="${l}"/><circle cx="45" cy="40" r="2" fill="${d}"/><circle cx="55" cy="40" r="2" fill="${d}"/><path d="M45 46q5 4 10 0" stroke="${d}" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="36" y="66" width="28" height="18" rx="2" fill="#fff"/><path d="M50 66v18" stroke="${d}" stroke-width="1.5"/>`,
+  note: (l, d) => `<rect x="28" y="28" width="44" height="56" rx="4" fill="#fff" transform="rotate(-6 50 56)"/><g stroke="${d}" stroke-width="2.2" stroke-linecap="round" opacity=".6" transform="rotate(-6 50 56)"><path d="M36 42h28M36 50h28M36 58h20M36 66h24"/></g><path d="M70 24l8 8-26 26-10 2 2-10z" fill="#FFD25C"/>`,
+  book: (l, d) => `<path d="M20 40q15-8 30 0v44q-15-8-30 0z" fill="#fff"/><path d="M80 40q-15-8-30 0v44q15-8 30 0z" fill="${l}"/><path d="M50 40v44" stroke="${d}" stroke-width="2"/><g fill="#FFD25C"><path d="M70 18l2 5 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z"/></g>`
+};
+const motifOf = (b) => { const t = (b.title + ' ').toLowerCase().replace(/[ʻ’'`]/g, '‘'); for (const [re, m] of MOTIFS) if (re.test(t)) return m; return 'book'; };
+
 // Kitob muqovasi: rangli asl muqova bo'lmasa, ilova o'zi chizadi
 function art(b) {
   const h = hash(b.id);
@@ -91,7 +114,7 @@ function art(b) {
     `<g fill="${l}" opacity=".6"><path d="M72 18l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/><circle cx="28" cy="34" r="3"/><circle cx="86" cy="54" r="2.5"/><circle cx="50" cy="20" r="2"/></g><circle cx="20" cy="18" r="9" fill="#FFF3C4" opacity=".9"/><circle cx="24" cy="15" r="8" fill="${c}"/>`,
     `<g stroke="${l}" stroke-width="7" opacity=".45"><path d="M-10 ${20 + (h % 20)} L110 ${-10 + (h % 20)}"/><path d="M-10 ${42 + (h % 20)} L110 ${12 + (h % 20)}"/></g><rect x="0" y="0" width="7" height="140" fill="${d}" opacity=".5"/>`
   ][v];
-  return `<svg class="art" viewBox="0 0 100 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="100" height="140" fill="${c}"/>${shapes}</svg>
+  return `<svg class="art" viewBox="0 0 100 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="100" height="140" fill="${c}"/>${shapes}<g opacity=".95">${MOT[motifOf(b)](l, d)}</g></svg>
     <div class="art-t"><b>${esc(b.title)}</b>${b.author ? `<span>${esc(b.author)}</span>` : ''}</div>`;
 }
 
@@ -201,6 +224,10 @@ function scrHome() {
         <span class="bar wide"><i style="width:${pct(recent[0])}%"></i></span>
         <em>${(store.progress(recent[0].id) || {}).page || 1}-sahifa · ${pct(recent[0])}%</em></div>
       </button></section>` : ''}
+    <figure class="quote">
+      <blockquote>Kitob o‘qiydigan odam teran va sog‘lom fikrlaydi.</blockquote>
+      <figcaption><b>Shavkat Mirziyoyev</b><span>O‘zbekiston Respublikasi Prezidenti</span></figcaption>
+    </figure>
     <section class="ribbons" aria-label="Yosh bo‘limlari">
       ${GROUPS.map((x) => `<button class="rib ${x.id === g ? 'on' : ''}" data-sel="${x.id}" style="--gc:${x.color};--gs:${x.soft}"><b>${x.age}</b><span>yosh</span></button>`).join('')}
     </section>
@@ -216,12 +243,13 @@ function scrHome() {
 function scrSearch() {
   const norm = (s) => String(s).toLowerCase().replace(/[‘’ʻʼ'`]/g, '');
   const q = norm(query);
-  let res = catalog.books.filter((b) => (!qGroup || b.g === qGroup) && (!q || norm(b.title + ' ' + (b.author || '')).includes(q)));
+  let res = catalog.books.filter((b) => (!qGroup || (qGroup === 'lat' ? b.latin || b.script === 'lotin' : b.g === qGroup)) && (!q || norm(b.title + ' ' + (b.author || '')).includes(q)));
   $app.innerHTML = `<main class="page">
     <header class="bar-h"><h1>Qidirish</h1></header>
     <div class="search"><span>${I.search()}</span><input id="q" type="search" placeholder="Kitob yoki muallif nomi" value="${esc(query)}"></div>
     <div class="chips">
       <button class="chip ${!qGroup ? 'on' : ''}" data-qg="">Hammasi</button>
+      <button class="chip ${qGroup === 'lat' ? 'on' : ''}" data-qg="lat">Lotin yozuvida</button>
       ${GROUPS.map((g) => `<button class="chip ${qGroup === g.id ? 'on' : ''}" data-qg="${g.id}" style="--gc:${g.color}">${g.age} yosh</button>`).join('')}
     </div>
     <p class="count">${res.length} ta kitob</p>
@@ -327,11 +355,13 @@ function openBook(id) {
         <h2>${esc(b.title)}</h2>
         ${b.author ? `<p class="au">${esc(b.author)}</p>` : ''}
         <p class="meta">${b.pages ? b.pages + ' sahifa' : ''}${b.mb ? ' · ' + b.mb + ' MB' : ''}</p>
+        ${b.script || b.latin ? `<p class="script ${b.script}">${b.script === 'kirill' ? 'Asl kitob kirill yozuvida' : b.script === 'lotin' ? 'Asl kitob lotin yozuvida' : ''}${b.latin && b.script !== 'lotin' ? (b.script ? ' · ' : '') + 'lotinchasi bor' : ''}</p>` : ''}
       </div>
     </div>
     ${p && p.page ? `<p class="sh-prog">${p.page}-sahifada to‘xtagansan · ${pct(b)}%</p>` : ''}
     <div class="sh-btns">
-      <button class="btn big" data-a="read">${p && p.page ? 'Davom ettirish' : 'O‘qishni boshlash'}</button>
+      ${b.latin && b.script !== 'lotin' ? `<button class="btn big" data-a="text">${p && p.mode === 'text' ? 'Lotinchada davom ettirish' : 'Lotincha o‘qish'}</button>
+      <button class="btn ghost" data-a="read">Asl kitobni ochish (PDF)</button>` : `<button class="btn big" data-a="read">${p && p.page ? 'Davom ettirish' : 'O‘qishni boshlash'}</button>`}
       <button class="btn ghost" data-a="save">${store.isSaved(b.id) ? 'Telefonda saqlangan ✓' : 'Telefonga saqlash'}</button>
     </div>
     <p class="src">Manba: Ziyouz.com kutubxonasi</p>
@@ -342,6 +372,8 @@ function openBook(id) {
   sheet.onclick = (e) => { if (e.target === sheet) close(); };
   sheet.querySelector('.close').onclick = close;
   sheet.querySelector('[data-a="read"]').onclick = () => { close(); read(b); };
+  const tx = sheet.querySelector('[data-a="text"]');
+  if (tx) tx.onclick = () => { close(); readText(b); };
   const sv = sheet.querySelector('[data-a="save"]');
   sv.onclick = async () => {
     if (store.isSaved(b.id)) return;
@@ -359,6 +391,54 @@ function read(b) {
   const host = document.createElement('div');
   document.body.appendChild(host);
   openReader(host, Object.assign({ color: G[b.g].color }, b), b.title, t, () => { host.remove(); render(); }, toast);
+}
+
+// Lotincha matnli o'quvchi: kirill yozuvidagi kitob matni lotinga o'girilgan
+const FKEY = 'sahifam:font';
+async function readText(b) {
+  markDay();
+  const host = document.createElement('div');
+  host.className = 'treader';
+  let fs = 19; try { fs = +localStorage.getItem(FKEY) || 19; } catch (e) {}
+  host.innerHTML = `<div class="reader-top">
+      <button class="icon-btn" data-t="close" aria-label="Orqaga">${I.back()}</button>
+      <div class="ttl"><b>${esc(b.title)}</b><span data-t="pct">Lotin yozuvida</span></div>
+      <button class="icon-btn" data-t="minus" aria-label="Kichikroq harf">A−</button>
+      <button class="icon-btn" data-t="plus" aria-label="Kattaroq harf">A+</button>
+    </div>
+    <div class="tbody" data-t="body"><div class="reader-msg"><div class="spin"></div>Yuklanmoqda…</div></div>`;
+  document.body.appendChild(host);
+  const body = host.querySelector('[data-t="body"]');
+  const setFs = () => { body.style.fontSize = fs + 'px'; try { localStorage.setItem(FKEY, fs); } catch (e) {} };
+  setFs();
+  const key = 'text:' + b.id;
+  let text = null;
+  try { text = await idbGet(key); } catch (e) {}
+  if (!text) {
+    try {
+      const r = await fetch(LIVE_CDN + '/text/' + b.id + '.txt');
+      if (!r.ok) throw new Error(r.status);
+      text = await r.text();
+      try { await idbSet(key, text); } catch (e) {}
+    } catch (e) {
+      body.innerHTML = `<div class="reader-msg"><p>Matn yuklanmadi. Internetni tekshirib, qayta urinib ko‘ring.</p></div>`;
+    }
+  }
+  if (text) {
+    body.innerHTML = '<article><p class="note">Bu kitob kirill yozuvidan lotinchaga avtomatik o‘girilgan. Ba’zi so‘zlarda kichik xatolar bo‘lishi mumkin — asl kitobni “Asl kitob” tugmasi bilan ochsa bo‘ladi.</p>' + text.split('\n\n').map((p) => '<p>' + esc(p) + '</p>').join('') + '<p class="end">Tamom</p></article>';
+    const p = store.progress(b.id);
+    if (p && p.mode === 'text' && p.pages) requestAnimationFrame(() => { body.scrollTop = (p.page / p.pages) * (body.scrollHeight - body.clientHeight); });
+  }
+  let t0 = 0;
+  body.addEventListener('scroll', () => {
+    const max = body.scrollHeight - body.clientHeight; if (max <= 0) return;
+    const pc = Math.round((body.scrollTop / max) * 100);
+    host.querySelector('[data-t="pct"]').textContent = 'Lotin yozuvida · ' + pc + '%';
+    clearTimeout(t0); t0 = setTimeout(() => store.setProgress(b.id, { page: pc, pages: 100, mode: 'text', title: b.title }), 400);
+  });
+  host.querySelector('[data-t="minus"]').onclick = () => { fs = Math.max(14, fs - 2); setFs(); };
+  host.querySelector('[data-t="plus"]').onclick = () => { fs = Math.min(30, fs + 2); setFs(); };
+  host.querySelector('[data-t="close"]').onclick = () => { host.remove(); render(); };
 }
 
 // ---------- Boshqaruv ----------

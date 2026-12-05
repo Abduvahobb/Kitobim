@@ -53,20 +53,38 @@ for x in d:
     }
     books.append(b)
 
-# Faqat rangli (haqiqiy) muqovalar olinadi; oq-qora skaner sahifalari o'rniga ilova o'zi muqova chizadi
-from PIL import Image, ImageStat
+# Muqovalar: rangli asl muqova bo'lsa — o'zi; oq-qora skaner bo'lsa — bo'lim rangida bo'yalgan (duotone) nusxasi
+from PIL import Image, ImageStat, ImageOps
+TONES = {'k35': ((120, 40, 0), (255, 240, 225)), 'e57': ((110, 15, 60), (255, 232, 242)),
+         'h710': ((8, 60, 110), (228, 244, 255)), 's1014': ((40, 20, 110), (236, 232, 255))}
 shutil.rmtree('public/covers', ignore_errors=True)
 os.makedirs('public/covers', exist_ok=True)
 for b in books:
     f = os.path.join(src, 'covers', b['id'][1:] + '.jpg')
-    if b['cover'] and os.path.exists(f):
-        im = Image.open(f).convert('RGB').resize((60, 84))
-        sat = ImageStat.Stat(im.convert('HSV')).mean[1]
-        b['cover'] = sat >= 40
-        if b['cover']:
-            shutil.copy(f, 'public/covers/' + b['id'] + '.jpg')
-    else:
-        b['cover'] = False
+    if not os.path.exists(f):
+        b['cover'] = False; continue
+    im = Image.open(f).convert('RGB')
+    sat = ImageStat.Stat(im.resize((60, 84)).convert('HSV')).mean[1]
+    # Matnli bet yoki deyarli bo'sh bet muqova bo'lmaydi — ilova o'zi chiroyli muqova chizadi
+    gg = im.convert('L').resize((200, 280)); px = gg.load()
+    rows = [sum(1 for xx in range(200) if px[xx, yy] < 120) / 200 for yy in range(280)]
+    runs = sum(1 for k in range(280) if rows[k] > .03 and (k == 0 or rows[k - 1] <= .03))
+    if sat < 40 and (runs >= 18 or sum(rows) / 280 < .012):
+        b['cover'] = False; continue
+    if sat < 40:
+        g = ImageOps.autocontrast(im.convert('L'), cutoff=1)
+        dark, light = TONES[b['g']]
+        im = ImageOps.colorize(g, dark, light)
+    w = 300; h = int(im.height * w / im.width)
+    im.resize((w, h), Image.LANCZOS).save('public/covers/' + b['id'] + '.jpg', quality=78, optimize=True, progressive=True)
+    b['cover'] = True
+
+# Yozuv (kirill/lotin) va lotincha matn bor-yo'qligi (tools/lotin.py natijasi)
+yoz = json.load(open('texts/yozuv.json')) if os.path.exists('texts/yozuv.json') else {}
+for b in books:
+    sc = yoz.get(b['id'][1:], '')
+    b['script'] = sc if sc in ('kirill', 'lotin') else ''
+    b['latin'] = os.path.exists('texts/' + b['id'] + '.txt')
 
 order = {'k35': 0, 'e57': 1, 'h710': 2, 's1014': 3}
 books.sort(key=lambda b: (order[b['g']], -b['dl']))
