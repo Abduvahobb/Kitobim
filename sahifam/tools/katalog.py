@@ -85,9 +85,23 @@ for b in books:
     sc = yoz.get(b['id'][1:], '')
     b['script'] = sc if sc in ('kirill', 'lotin') else ''
     b['latin'] = os.path.exists('texts/' + b['id'] + '.txt')
+    if b['latin']:
+        b['tx'] = 'lat' if b['script'] == 'lotin' else 'tr'
+    b['kind'] = 'pdf'
+
+# EPUB'dan olingan toza matnlar va yangi (EPUB, audio) kitoblar
+ex = json.load(open('texts/extra.json')) if os.path.exists('texts/extra.json') else {'match': {}, 'books': []}
+for b in books:
+    if b['id'][1:] in ex['match']:
+        b['latin'] = True; b['tx'] = ex['match'][b['id'][1:]]
+books += ex['books']
+# Faqat lotin yozuvida o'qib bo'ladigan kitoblar (5 yoshli bola kirillni bilmaydi)
+hidden = [b for b in books if b.get('kind') == 'pdf' and not b.get('latin') and b.get('script') != 'lotin']
+books = [b for b in books if b not in hidden]
+print('yashirildi (lotinchasi hali yo\'q):', len(hidden))
 
 order = {'k35': 0, 'e57': 1, 'h710': 2, 's1014': 3}
-books.sort(key=lambda b: (order[b['g']], -b['dl']))
+books.sort(key=lambda b: (order[b['g']], b.get('kind') == 'audio', b.get('n', 0) if b.get('kind') == 'audio' else -b['dl']))
 json.dump({'version': int(time.time()), 'source': 'Ziyouz.com kutubxonasi', 'books': books},
           open('public/catalog.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 from collections import Counter

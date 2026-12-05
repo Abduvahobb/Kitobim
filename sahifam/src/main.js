@@ -129,8 +129,8 @@ function cover(b, cls = '') {
 
 function card(b) {
   const p = pct(b);
-  return `<button class="bk" data-book="${esc(b.id)}">
-    ${cover(b)}
+  return `<button class="bk ${b.kind === 'audio' ? 'aud' : ''}" data-book="${esc(b.id)}">
+    ${cover(b)}${b.kind === 'audio' ? '<span class="ear" aria-label="Ovozli">🎧</span>' : ''}
     ${p ? `<span class="bar"><i style="width:${p}%"></i></span>` : ''}
     <span class="bk-t">${esc(b.title)}</span>
     <span class="bk-a">${esc(b.author || '')}</span>
@@ -199,8 +199,10 @@ function scrHome() {
   const books = catalog.books;
   const ids = byId();
   const recent = store.recent().filter((p) => ids[p.id]).slice(0, 1).map((p) => ids[p.id]);
-  const mine = books.filter((b) => b.g === g);
-  const top = books.slice().sort((a, b) => (b.dl || 0) - (a.dl || 0)).slice(0, 12);
+  const mine = books.filter((b) => b.g === g && b.kind !== 'audio');
+  const aud = books.filter((b) => b.g === g && b.kind === 'audio');
+  const nBooks = books.filter((b) => b.kind !== 'audio').length;
+  const top = books.filter((b) => b.kind !== 'audio').sort((a, b) => (b.dl || 0) - (a.dl || 0)).slice(0, 12);
   const st = stats();
   const grp = G[g];
   const hour = new Date().getHours();
@@ -214,7 +216,7 @@ function scrHome() {
       <div class="streak">
         <div><b>${st.streak}</b><span>kun ketma-ket</span></div>
         <div><b>${st.pages}</b><span>sahifa o‘qildi</span></div>
-        <div><b>${books.length}</b><span>kitob bor</span></div>
+        <div><b>${nBooks}</b><span>kitob bor</span></div>
       </div>
     </header>
     ${recent.length ? `<section class="cont">
@@ -232,8 +234,10 @@ function scrHome() {
       ${GROUPS.map((x) => `<button class="rib ${x.id === g ? 'on' : ''}" data-sel="${x.id}" style="--gc:${x.color};--gs:${x.soft}"><b>${x.age}</b><span>yosh</span></button>`).join('')}
     </section>
     <section class="grp-h" style="--gc:${grp.color}">
-      <h2>${grp.title}</h2><p>${grp.sub} · ${mine.length} ta kitob</p>
+      <h2>${grp.title}</h2><p>${grp.sub} · ${mine.length} ta kitob${aud.length ? ' · ' + aud.length + ' ta ovozli ertak' : ''}</p>
     </section>
+    ${aud.length ? `<section class="shelf audio-shelf"><div class="shelf-h"><h2>🎧 Ovozli ertaklar</h2><span class="hint">Tinglaymiz</span></div><div class="row">${aud.map(card).join('')}</div></section>
+    <section class="shelf-h only"><h2>📚 Kitoblar</h2></section>` : ''}
     <div class="grid">${mine.map(card).join('')}</div>
     ${shelf('Eng ko‘p o‘qilganlar', top)}
     <footer class="credit">Kitoblar manbasi: Ziyouz.com kutubxonasi<br>${APP.name} ${APP.version} · Muallif: ${esc(AUTHOR.name)}</footer>
@@ -343,6 +347,7 @@ function scrMe() {
 // Kitob haqida pastdan chiquvchi oyna
 function openBook(id) {
   const b = byId()[id]; if (!b) return;
+  if (b.kind === 'audio') { openAudio(b); return; }
   const g = G[b.g];
   const p = store.progress(b.id);
   const sheet = document.createElement('div');
@@ -360,9 +365,9 @@ function openBook(id) {
     </div>
     ${p && p.page ? `<p class="sh-prog">${p.page}-sahifada to‘xtagansan · ${pct(b)}%</p>` : ''}
     <div class="sh-btns">
-      ${b.latin && b.script !== 'lotin' ? `<button class="btn big" data-a="text">${p && p.mode === 'text' ? 'Lotinchada davom ettirish' : 'Lotincha o‘qish'}</button>
+      ${b.kind === 'text' ? `<button class="btn big" data-a="text">${p && p.page ? 'Davom ettirish' : 'O‘qishni boshlash'}</button>` : b.latin && b.script !== 'lotin' ? `<button class="btn big" data-a="text">${p && p.mode === 'text' ? 'Lotinchada davom ettirish' : 'Lotincha o‘qish'}</button>
       <button class="btn ghost" data-a="read">Asl kitobni ochish (PDF)</button>` : `<button class="btn big" data-a="read">${p && p.page ? 'Davom ettirish' : 'O‘qishni boshlash'}</button>`}
-      <button class="btn ghost" data-a="save">${store.isSaved(b.id) ? 'Telefonda saqlangan ✓' : 'Telefonga saqlash'}</button>
+      ${b.kind === 'text' ? '' : `<button class="btn ghost" data-a="save">${store.isSaved(b.id) ? 'Telefonda saqlangan ✓' : 'Telefonga saqlash'}</button>`}
     </div>
     <p class="src">Manba: Ziyouz.com kutubxonasi</p>
   </div>`;
@@ -371,11 +376,12 @@ function openBook(id) {
   const close = () => { sheet.classList.remove('in'); setTimeout(() => sheet.remove(), 220); };
   sheet.onclick = (e) => { if (e.target === sheet) close(); };
   sheet.querySelector('.close').onclick = close;
-  sheet.querySelector('[data-a="read"]').onclick = () => { close(); read(b); };
+  const rd = sheet.querySelector('[data-a="read"]');
+  if (rd) rd.onclick = () => { close(); read(b); };
   const tx = sheet.querySelector('[data-a="text"]');
   if (tx) tx.onclick = () => { close(); readText(b); };
   const sv = sheet.querySelector('[data-a="save"]');
-  sv.onclick = async () => {
+  if (sv) sv.onclick = async () => {
     if (store.isSaved(b.id)) return;
     sv.disabled = true;
     try {
@@ -393,6 +399,59 @@ function read(b) {
   openReader(host, Object.assign({ color: G[b.g].color }, b), b.title, t, () => { host.remove(); render(); }, toast);
 }
 
+// Ovozli ertak pleyeri
+function fmt(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); }
+function openAudio(b) {
+  markDay();
+  const list = catalog.books.filter((x) => x.kind === 'audio' && x.g === b.g);
+  let idx = Math.max(0, list.findIndex((x) => x.id === b.id));
+  const host = document.createElement('div');
+  host.className = 'player';
+  document.body.appendChild(host);
+  const audio = new Audio(); audio.preload = 'metadata';
+  let saveT = 0;
+  function show() {
+    const cur = list[idx]; const g = G[cur.g];
+    host.style.setProperty('--gc', g.color); host.style.setProperty('--gs', g.soft);
+    host.innerHTML = `<div class="reader-top"><button class="icon-btn" data-p="close" aria-label="Yopish">${I.back()}</button><div class="ttl"><b>Ovozli ertak</b><span>${idx + 1} / ${list.length}</span></div><span style="width:44px"></span></div>
+      <div class="pl-body">
+        <div class="pl-cover">${cover(cur, 'xl')}</div>
+        <h2>${esc(cur.title)}</h2>
+        <p class="pl-src">Ziyouz.com · “Bolalik kunlarimda”</p>
+        <input type="range" min="0" max="1000" value="0" data-p="seek" aria-label="Vaqt">
+        <div class="pl-time"><span data-p="t">0:00</span><span data-p="d">…</span></div>
+        <div class="pl-ctl">
+          <button class="icon-btn" data-p="prev" aria-label="Oldingi">${I.left(30)}</button>
+          <button class="pl-play" data-p="play" aria-label="Tinglash">▶</button>
+          <button class="icon-btn" data-p="next" aria-label="Keyingi">${I.right(30)}</button>
+        </div>
+        <p class="pl-msg" data-p="msg"></p>
+      </div>`;
+    const q = (k) => host.querySelector('[data-p="' + k + '"]');
+    audio.src = cur.audio;
+    const pos = store.audioPos(cur.id); if (pos) audio.currentTime = pos;
+    q('play').onclick = () => { if (audio.paused) audio.play().catch(() => { q('msg').textContent = 'Ovoz yuklanmadi. Internetni tekshiring.'; }); else audio.pause(); };
+    q('prev').onclick = () => { if (idx > 0) { idx--; show(); audio.play().catch(() => {}); } };
+    q('next').onclick = () => { if (idx < list.length - 1) { idx++; show(); audio.play().catch(() => {}); } };
+    q('seek').oninput = (e) => { if (audio.duration) audio.currentTime = (e.target.value / 1000) * audio.duration; };
+    q('close').onclick = () => { audio.pause(); audio.src = ''; host.remove(); render(); };
+  }
+  audio.addEventListener('play', () => { const e = host.querySelector('[data-p="play"]'); if (e) e.textContent = '❚❚'; });
+  audio.addEventListener('pause', () => { const e = host.querySelector('[data-p="play"]'); if (e) e.textContent = '▶'; });
+  audio.addEventListener('waiting', () => { const e = host.querySelector('[data-p="msg"]'); if (e) e.textContent = 'Yuklanmoqda…'; });
+  audio.addEventListener('playing', () => { const e = host.querySelector('[data-p="msg"]'); if (e) e.textContent = ''; });
+  audio.addEventListener('loadedmetadata', () => { const e = host.querySelector('[data-p="d"]'); if (e) e.textContent = fmt(audio.duration); });
+  audio.addEventListener('timeupdate', () => {
+    const s1 = host.querySelector('[data-p="seek"]'); const t1 = host.querySelector('[data-p="t"]');
+    if (s1 && audio.duration) s1.value = Math.round((audio.currentTime / audio.duration) * 1000);
+    if (t1) t1.textContent = fmt(audio.currentTime);
+    clearTimeout(saveT); saveT = setTimeout(() => store.setAudioPos(list[idx].id, audio.currentTime), 1000);
+  });
+  audio.addEventListener('ended', () => { store.setAudioPos(list[idx].id, 0); if (idx < list.length - 1) { idx++; show(); audio.play().catch(() => {}); } });
+  show();
+  audio.play().catch(() => {});
+}
+
 // Lotincha matnli o'quvchi: kirill yozuvidagi kitob matni lotinga o'girilgan
 const FKEY = 'sahifam:font';
 async function readText(b) {
@@ -402,7 +461,7 @@ async function readText(b) {
   let fs = 19; try { fs = +localStorage.getItem(FKEY) || 19; } catch (e) {}
   host.innerHTML = `<div class="reader-top">
       <button class="icon-btn" data-t="close" aria-label="Orqaga">${I.back()}</button>
-      <div class="ttl"><b>${esc(b.title)}</b><span data-t="pct">Lotin yozuvida</span></div>
+      <div class="ttl"><b>${esc(b.title)}</b><span data-t="pct">${b.kind === 'text' ? 'Kitob' : 'Lotin yozuvida'}</span></div>
       <button class="icon-btn" data-t="minus" aria-label="Kichikroq harf">A−</button>
       <button class="icon-btn" data-t="plus" aria-label="Kattaroq harf">A+</button>
     </div>
@@ -425,7 +484,7 @@ async function readText(b) {
     }
   }
   if (text) {
-    body.innerHTML = '<article><p class="note">Bu kitob kirill yozuvidan lotinchaga avtomatik o‘girilgan. Ba’zi so‘zlarda kichik xatolar bo‘lishi mumkin — asl kitobni “Asl kitob” tugmasi bilan ochsa bo‘ladi.</p>' + text.split('\n\n').map((p) => '<p>' + esc(p) + '</p>').join('') + '<p class="end">Tamom</p></article>';
+    body.innerHTML = '<article>' + (b.tx === 'tr' ? '<p class="note">Bu kitob kirill yozuvidan lotinchaga avtomatik o‘girilgan. Ba’zi so‘zlarda kichik xatolar bo‘lishi mumkin — asl kitobni “Asl kitob” tugmasi bilan ochsa bo‘ladi.</p>' : '') + text.split('\n\n').map((p) => '<p>' + esc(p) + '</p>').join('') + '<p class="end">Tamom</p></article>';
     const p = store.progress(b.id);
     if (p && p.mode === 'text' && p.pages) requestAnimationFrame(() => { body.scrollTop = (p.page / p.pages) * (body.scrollHeight - body.clientHeight); });
   }

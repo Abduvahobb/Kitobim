@@ -2,8 +2,6 @@
 # Foydalanish: python3 tools/lotin.py <skan/out papkasi>  ->  texts/<id>.txt
 import json, os, re, sys
 
-src = sys.argv[1]
-info = {x['id']: x for x in json.load(open(os.path.join(src, 'tanlov.json')))['books']}
 
 M = {'а': 'a', 'б': 'b', 'в': 'v', 'г': 'g', 'ғ': 'g‘', 'д': 'd', 'ё': 'yo', 'ж': 'j', 'з': 'z', 'и': 'i', 'й': 'y',
      'к': 'k', 'қ': 'q', 'л': 'l', 'м': 'm', 'н': 'n', 'о': 'o', 'п': 'p', 'р': 'r', 'с': 's', 'т': 't', 'у': 'u',
@@ -58,26 +56,33 @@ def clean(t):
     paras = [re.sub(r'\s+', ' ', p).strip() for p in paras]
     return '\n\n'.join(p for p in paras if p)
 
-os.makedirs('texts', exist_ok=True)
-res = {}
-for bid, x in info.items():
-    f = os.path.join(src, 'text', bid + '.txt')
-    if not os.path.exists(f):
-        continue
-    t = open(f, encoding='utf-8', errors='ignore').read()
-    cyr, lat = x.get('cyr', 0), x.get('lat', 0)
-    if len(t) < 4000 or (cyr + lat) < 3000:
-        res[bid] = 'skaner'; continue           # matni yo'q (rasm-skaner)
-    script = 'kirill' if cyr > lat else 'lotin'
-    res[bid] = script
-    body = clean(t)
-    if script == 'kirill':
-        body = cyr2lat(body)
-    # o'qib bo'lmaydigan (buzuq) matnni tashlab yuboramiz
-    words = re.findall(r'[A-Za-zʻʼ]+', body)
-    if len(words) < 500:
-        res[bid] = script + '-buzuq'; continue
-    open(os.path.join('texts', 'z' + bid + '.txt'), 'w', encoding='utf-8').write(body)
-json.dump(res, open('texts/yozuv.json', 'w'), ensure_ascii=False)
-from collections import Counter
-print(Counter(res.values()))
+def main():
+    src = sys.argv[1]
+    info = {x['id']: x for x in json.load(open(os.path.join(src, 'tanlov.json')))['books']}
+    os.makedirs('texts', exist_ok=True)
+    res = {}
+    for bid, x in info.items():
+        f = os.path.join(src, 'text', bid + '.txt')
+        if not os.path.exists(f):
+            continue
+        t = open(f, encoding='utf-8', errors='ignore').read()
+        cyr, lat = x.get('cyr', 0), x.get('lat', 0)
+        if len(t) < 4000 or (cyr + lat) < 3000:
+            res[bid] = 'skaner'; continue           # matni yo'q (rasm-skaner)
+        script = 'kirill' if cyr > lat else 'lotin'
+        res[bid] = script
+        body = clean(t)
+        if script == 'kirill':
+            body = cyr2lat(body)
+        # o'qib bo'lmaydigan (buzuq) matnni tashlab yuboramiz
+        words = re.findall(r'[A-Za-zʻʼ]+', body)
+        if len(words) < 500:
+            res[bid] = script + '-buzuq'; continue
+        open(os.path.join('texts', 'z' + bid + '.txt'), 'w', encoding='utf-8').write(body)
+    json.dump(res, open('texts/yozuv.json', 'w'), ensure_ascii=False)
+    from collections import Counter
+    print(Counter(res.values()))
+
+
+if __name__ == '__main__':
+    main()
