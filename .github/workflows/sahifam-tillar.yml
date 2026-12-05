@@ -1,0 +1,16 @@
+name: Sahifam tillar (en, ru)
+on:
+  push:
+    branches: [sahifam-skan]
+    paths: ['tools/tillar.py', '.github/workflows/sahifam-tillar.yml']
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --break-system-packages -q requests && python3 tools/tillar.py
+      - run: |
+          H=$(git config --get http.https://github.com/.extraheader)
+          mkdir /tmp/r && cp -r out/tillar /tmp/r/ && cd /tmp/r && git init -q && git config user.name bot && git config user.email bot@x
+          git add -A && git commit -qm t && git -c http.extraheader="$H" push -qf "https://github.com/${GITHUB_REPOSITORY}" HEAD:refs/heads/sahifam-tillar

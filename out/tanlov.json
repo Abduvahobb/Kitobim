@@ -11,11 +11,12 @@
 "size": 1159035,
 "magic": "%PDF-",
 "pages": 48,
-"cyr": 0,
-"lat": 1104,
+"cyr": 14694,
+"lat": 1210,
 "chars": 1392,
 "cover": true,
-"cpage": "c249-03.jpg"
+"cpage": "c249-03.jpg",
+"ocr": true
 },
 {
 "id": "296",
@@ -28,11 +29,12 @@
 "size": 1108047,
 "magic": "%PDF-",
 "pages": 64,
-"cyr": 0,
-"lat": 1472,
+"cyr": 26125,
+"lat": 1701,
 "chars": 1856,
 "cover": true,
-"cpage": "c296-01.jpg"
+"cpage": "c296-01.jpg",
+"ocr": true
 },
 {
 "id": "304",
@@ -45,11 +47,12 @@
 "size": 951603,
 "magic": "%PDF-",
 "pages": 24,
-"cyr": 0,
-"lat": 552,
+"cyr": 14933,
+"lat": 659,
 "chars": 696,
 "cover": true,
-"cpage": "c304-01.jpg"
+"cpage": "c304-01.jpg",
+"ocr": true
 },
 {
 "id": "305",
@@ -62,11 +65,12 @@
 "size": 1038450,
 "magic": "%PDF-",
 "pages": 24,
-"cyr": 0,
-"lat": 552,
+"cyr": 17763,
+"lat": 651,
 "chars": 696,
 "cover": true,
-"cpage": "c305-01.jpg"
+"cpage": "c305-01.jpg",
+"ocr": true
 },
 {
 "id": "306",
@@ -79,11 +83,12 @@
 "size": 1725478,
 "magic": "%PDF-",
 "pages": 96,
-"cyr": 0,
-"lat": 2208,
+"cyr": 43275,
+"lat": 2418,
 "chars": 2784,
 "cover": true,
-"cpage": "c306-03.jpg"
+"cpage": "c306-03.jpg",
+"ocr": true
 },
 {
 "id": "307",
@@ -96,11 +101,12 @@
 "size": 1309200,
 "magic": "%PDF-",
 "pages": 64,
-"cyr": 0,
-"lat": 1472,
+"cyr": 20994,
+"lat": 1599,
 "chars": 1856,
 "cover": true,
-"cpage": "c307-03.jpg"
+"cpage": "c307-03.jpg",
+"ocr": true
 },
 {
 "id": "308",
@@ -113,11 +119,12 @@
 "size": 1967559,
 "magic": "%PDF-",
 "pages": 144,
-"cyr": 0,
-"lat": 3312,
+"cyr": 61877,
+"lat": 3761,
 "chars": 4176,
 "cover": true,
-"cpage": "c308-003.jpg"
+"cpage": "c308-003.jpg",
+"ocr": true
 },
 {
 "id": "285",
@@ -130,11 +137,12 @@
 "size": 843622,
 "magic": "%PDF-",
 "pages": 32,
-"cyr": 0,
-"lat": 736,
+"cyr": 11010,
+"lat": 781,
 "chars": 928,
 "cover": true,
-"cpage": "c285-01.jpg"
+"cpage": "c285-01.jpg",
+"ocr": true
 },
 {
 "id": "289",
@@ -147,11 +155,12 @@
 "size": 916301,
 "magic": "%PDF-",
 "pages": 32,
-"cyr": 0,
-"lat": 736,
+"cyr": 15415,
+"lat": 818,
 "chars": 928,
 "cover": true,
-"cpage": "c289-02.jpg"
+"cpage": "c289-02.jpg",
+"ocr": true
 },
 {
 "id": "291",
@@ -164,11 +173,12 @@
 "size": 5555785,
 "magic": "%PDF-",
 "pages": 160,
-"cyr": 0,
-"lat": 3680,
+"cyr": 9035,
+"lat": 150440,
 "chars": 4640,
 "cover": true,
-"cpage": "c291-002.jpg"
+"cpage": "c291-002.jpg",
+"ocr": true
 },
 {
 "id": "290",
@@ -181,11 +191,12 @@
 "size": 3888773,
 "magic": "%PDF-",
 "pages": 272,
-"cyr": 0,
-"lat": 6256,
+"cyr": 104451,
+"lat": 6663,
 "chars": 7888,
 "cover": true,
-"cpage": "c290-003.jpg"
+"cpage": "c290-003.jpg",
+"ocr": true
 },
 {
 "id": "292",
@@ -198,11 +209,12 @@
 "size": 6232128,
 "magic": "%PDF-",
 "pages": 384,
-"cyr": 0,
-"lat": 8832,
+"cyr": 192810,
+"lat": 9623,
 "chars": 11136,
 "cover": true,
-"cpage": "c292-002.jpg"
+"cpage": "c292-002.jpg",
+"ocr": true
 },
 {
 "id": "293",
@@ -215,11 +227,12 @@
 "size": 2553944,
 "magic": "%PDF-",
 "pages": 160,
-"cyr": 0,
-"lat": 3680,
+"cyr": 62979,
+"lat": 3864,
 "chars": 4640,
 "cover": true,
-"cpage": "c293-001.jpg"
+"cpage": "c293-001.jpg",
+"ocr": true
 },
 {
 "id": "9403",
@@ -232,11 +245,12 @@
 "size": 1132436,
 "magic": "%PDF-",
 "pages": 32,
-"cyr": 0,
-"lat": 736,
+"cyr": 232,
+"lat": 10952,
 "chars": 928,
 "cover": true,
-"cpage": "c9403-01.jpg"
+"cpage": "c9403-01.jpg",
+"ocr": true
 },
 {
 "id": "260",
@@ -249,11 +263,12 @@
 "size": 442282,
 "magic": "%PDF-",
 "pages": 16,
-"cyr": 0,
-"lat": 368,
+"cyr": 5129,
+"lat": 424,
 "chars": 464,
 "cover": true,
-"cpage": "c260-01.jpg"
+"cpage": "c260-01.jpg",
+"ocr": true
 },
 {
 "id": "5887",
@@ -385,11 +400,12 @@
 "size": 1260480,
 "magic": "%PDF-",
 "pages": 80,
-"cyr": 0,
-"lat": 1840,
+"cyr": 28567,
+"lat": 1916,
 "chars": 2320,
 "cover": true,
-"cpage": "c312-03.jpg"
+"cpage": "c312-03.jpg",
+"ocr": true
 },
 {
 "id": "311",
@@ -402,11 +418,12 @@
 "size": 855209,
 "magic": "%PDF-",
 "pages": 32,
-"cyr": 0,
-"lat": 736,
+"cyr": 12799,
+"lat": 894,
 "chars": 928,
 "cover": true,
-"cpage": "c311-01.jpg"
+"cpage": "c311-01.jpg",
+"ocr": true
 },
 {
 "id": "298",
@@ -419,11 +436,12 @@
 "size": 993010,
 "magic": "%PDF-",
 "pages": 40,
-"cyr": 0,
-"lat": 920,
+"cyr": 16603,
+"lat": 1138,
 "chars": 1160,
 "cover": true,
-"cpage": "c298-02.jpg"
+"cpage": "c298-02.jpg",
+"ocr": true
 },
 {
 "id": "299",
@@ -436,11 +454,12 @@
 "size": 2044340,
 "magic": "%PDF-",
 "pages": 96,
-"cyr": 0,
-"lat": 2208,
+"cyr": 47237,
+"lat": 2417,
 "chars": 2784,
 "cover": true,
-"cpage": "c299-02.jpg"
+"cpage": "c299-02.jpg",
+"ocr": true
 },
 {
 "id": "300",
@@ -453,11 +472,12 @@
 "size": 1526744,
 "magic": "%PDF-",
 "pages": 24,
-"cyr": 0,
-"lat": 552,
+"cyr": 28175,
+"lat": 464,
 "chars": 696,
 "cover": true,
-"cpage": "c300-01.jpg"
+"cpage": "c300-01.jpg",
+"ocr": true
 },
 {
 "id": "11100",
@@ -504,11 +524,12 @@
 "size": 956711,
 "magic": "%PDF-",
 "pages": 32,
-"cyr": 10994,
-"lat": 884,
+"cyr": 11349,
+"lat": 806,
 "chars": 19504,
 "cover": true,
-"cpage": "c13988-01.jpg"
+"cpage": "c13988-01.jpg",
+"ocr": true
 },
 {
 "id": "294",
@@ -521,11 +542,12 @@
 "size": 3185955,
 "magic": "%PDF-",
 "pages": 144,
-"cyr": 0,
-"lat": 3312,
+"cyr": 88538,
+"lat": 3701,
 "chars": 4176,
 "cover": true,
-"cpage": "c294-002.jpg"
+"cpage": "c294-002.jpg",
+"ocr": true
 },
 {
 "id": "295",
@@ -538,11 +560,12 @@
 "size": 4407559,
 "magic": "%PDF-",
 "pages": 208,
-"cyr": 0,
-"lat": 4784,
+"cyr": 128080,
+"lat": 4985,
 "chars": 6032,
 "cover": true,
-"cpage": "c295-003.jpg"
+"cpage": "c295-003.jpg",
+"ocr": true
 },
 {
 "id": "5891",
@@ -623,11 +646,12 @@
 "size": 1295919,
 "magic": "%PDF-",
 "pages": 32,
-"cyr": 0,
-"lat": 736,
+"cyr": 18468,
+"lat": 861,
 "chars": 928,
 "cover": true,
-"cpage": "c297-03.jpg"
+"cpage": "c297-03.jpg",
+"ocr": true
 },
 {
 "id": "10799",
@@ -725,11 +749,12 @@
 "size": 13313450,
 "magic": "%PDF-",
 "pages": 320,
-"cyr": 0,
-"lat": 7360,
+"cyr": 540952,
+"lat": 9824,
 "chars": 9280,
 "cover": true,
-"cpage": "c5888-003.jpg"
+"cpage": "c5888-003.jpg",
+"ocr": true
 },
 {
 "id": "270",
@@ -742,11 +767,12 @@
 "size": 6908262,
 "magic": "%PDF-",
 "pages": 173,
-"cyr": 0,
-"lat": 3979,
+"cyr": 274792,
+"lat": 4712,
 "chars": 5017,
 "cover": true,
-"cpage": "c270-002.jpg"
+"cpage": "c270-002.jpg",
+"ocr": true
 },
 {
 "id": "288",
@@ -759,11 +785,12 @@
 "size": 2162895,
 "magic": "%PDF-",
 "pages": 40,
-"cyr": 0,
-"lat": 920,
+"cyr": 46842,
+"lat": 966,
 "chars": 1160,
 "cover": true,
-"cpage": "c288-01.jpg"
+"cpage": "c288-01.jpg",
+"ocr": true
 },
 {
 "id": "301",
@@ -855,11 +882,12 @@
 "size": 9504549,
 "magic": "%PDF-",
 "pages": 256,
-"cyr": 0,
-"lat": 5888,
+"cyr": 419506,
+"lat": 7956,
 "chars": 7424,
 "cover": true,
-"cpage": "c1816-002.jpg"
+"cpage": "c1816-002.jpg",
+"ocr": true
 },
 {
 "id": "6045",
@@ -872,11 +900,12 @@
 "size": 12902013,
 "magic": "%PDF-",
 "pages": 302,
-"cyr": 0,
-"lat": 6946,
+"cyr": 519498,
+"lat": 10108,
 "chars": 8758,
 "cover": true,
-"cpage": "c6045-003.jpg"
+"cpage": "c6045-003.jpg",
+"ocr": true
 },
 {
 "id": "6046",
@@ -889,11 +918,12 @@
 "size": 8400409,
 "magic": "%PDF-",
 "pages": 222,
-"cyr": 0,
-"lat": 5106,
+"cyr": 344639,
+"lat": 7452,
 "chars": 6438,
 "cover": true,
-"cpage": "c6046-002.jpg"
+"cpage": "c6046-002.jpg",
+"ocr": true
 },
 {
 "id": "1856",
@@ -906,11 +936,12 @@
 "size": 10712978,
 "magic": "%PDF-",
 "pages": 325,
-"cyr": 0,
-"lat": 7475,
+"cyr": 505746,
+"lat": 9102,
 "chars": 9425,
 "cover": true,
-"cpage": "c1856-001.jpg"
+"cpage": "c1856-001.jpg",
+"ocr": true
 },
 {
 "id": "9427",
@@ -940,11 +971,12 @@
 "size": 6415681,
 "magic": "%PDF-",
 "pages": 160,
-"cyr": 0,
-"lat": 3680,
+"cyr": 233219,
+"lat": 4428,
 "chars": 4640,
 "cover": true,
-"cpage": "c6047-002.jpg"
+"cpage": "c6047-002.jpg",
+"ocr": true
 },
 {
 "id": "2841",
@@ -957,11 +989,12 @@
 "size": 4008710,
 "magic": "%PDF-",
 "pages": 96,
-"cyr": 0,
-"lat": 2208,
+"cyr": 131289,
+"lat": 2745,
 "chars": 2784,
 "cover": true,
-"cpage": "c2841-02.jpg"
+"cpage": "c2841-02.jpg",
+"ocr": true
 },
 {
 "id": "9426",
@@ -1025,11 +1058,12 @@
 "size": 10967998,
 "magic": "%PDF-",
 "pages": 296,
-"cyr": 0,
-"lat": 6808,
+"cyr": 395584,
+"lat": 7693,
 "chars": 8584,
 "cover": true,
-"cpage": "c5948-003.jpg"
+"cpage": "c5948-003.jpg",
+"ocr": true
 },
 {
 "id": "2840",
@@ -1042,11 +1076,12 @@
 "size": 15713402,
 "magic": "%PDF-",
 "pages": 327,
-"cyr": 0,
-"lat": 7521,
+"cyr": 588433,
+"lat": 9765,
 "chars": 9483,
 "cover": true,
-"cpage": "c2840-001.jpg"
+"cpage": "c2840-001.jpg",
+"ocr": true
 },
 {
 "id": "10798",
@@ -1076,11 +1111,12 @@
 "size": 1926087,
 "magic": "%PDF-",
 "pages": 52,
-"cyr": 0,
-"lat": 1196,
+"cyr": 215,
+"lat": 50729,
 "chars": 1508,
 "cover": true,
-"cpage": "c4322-03.jpg"
+"cpage": "c4322-03.jpg",
+"ocr": true
 },
 {
 "id": "280",
@@ -1144,11 +1180,12 @@
 "size": 2561738,
 "magic": "%PDF-",
 "pages": 176,
-"cyr": 0,
-"lat": 4048,
+"cyr": 91575,
+"lat": 4721,
 "chars": 5104,
 "cover": true,
-"cpage": "c2869-002.jpg"
+"cpage": "c2869-002.jpg",
+"ocr": true
 },
 {
 "id": "2868",
@@ -1161,11 +1198,12 @@
 "size": 1506700,
 "magic": "%PDF-",
 "pages": 64,
-"cyr": 0,
-"lat": 1472,
+"cyr": 37156,
+"lat": 1739,
 "chars": 1856,
 "cover": true,
-"cpage": "c2868-03.jpg"
+"cpage": "c2868-03.jpg",
+"ocr": true
 },
 {
 "id": "2851",
@@ -1195,11 +1233,12 @@
 "size": 8559696,
 "magic": "%PDF-",
 "pages": 249,
-"cyr": 0,
-"lat": 5727,
+"cyr": 317665,
+"lat": 6588,
 "chars": 7221,
 "cover": true,
-"cpage": "c1777-002.jpg"
+"cpage": "c1777-002.jpg",
+"ocr": true
 },
 {
 "id": "1592",
@@ -1212,11 +1251,12 @@
 "size": 13115028,
 "magic": "%PDF-",
 "pages": 464,
-"cyr": 0,
-"lat": 10672,
+"cyr": 455740,
+"lat": 10099,
 "chars": 13456,
 "cover": true,
-"cpage": "c1592-003.jpg"
+"cpage": "c1592-003.jpg",
+"ocr": true
 },
 {
 "id": "12827",
@@ -1365,11 +1405,12 @@
 "size": 2744982,
 "magic": "%PDF-",
 "pages": 132,
-"cyr": 0,
-"lat": 3036,
+"cyr": 81709,
+"lat": 3521,
 "chars": 3828,
 "cover": true,
-"cpage": "c2851-002.jpg"
+"cpage": "c2851-002.jpg",
+"ocr": true
 },
 {
 "id": "10909",
@@ -1450,11 +1491,12 @@
 "size": 2041316,
 "magic": "%PDF-",
 "pages": 76,
-"cyr": 0,
-"lat": 1748,
+"cyr": 371,
+"lat": 67283,
 "chars": 2204,
 "cover": true,
-"cpage": "c9402-01.jpg"
+"cpage": "c9402-01.jpg",
+"ocr": true
 },
 {
 "id": "4290",
@@ -1535,11 +1577,12 @@
 "size": 2169814,
 "magic": "%PDF-",
 "pages": 56,
-"cyr": 0,
-"lat": 1288,
+"cyr": 63733,
+"lat": 1568,
 "chars": 1624,
 "cover": true,
-"cpage": "c252-01.jpg"
+"cpage": "c252-01.jpg",
+"ocr": true
 },
 {
 "id": "255",
@@ -1586,11 +1629,12 @@
 "size": 9766516,
 "magic": "%PDF-",
 "pages": 226,
-"cyr": 0,
-"lat": 5198,
+"cyr": 443452,
+"lat": 6963,
 "chars": 6554,
 "cover": true,
-"cpage": "c257-003.jpg"
+"cpage": "c257-003.jpg",
+"ocr": true
 },
 {
 "id": "259",
@@ -1620,11 +1664,12 @@
 "size": 2350670,
 "magic": "%PDF-",
 "pages": 56,
-"cyr": 0,
-"lat": 1288,
+"cyr": 68823,
+"lat": 1974,
 "chars": 1624,
 "cover": true,
-"cpage": "c263-03.jpg"
+"cpage": "c263-03.jpg",
+"ocr": true
 },
 {
 "id": "264",
@@ -1637,11 +1682,12 @@
 "size": 4383293,
 "magic": "%PDF-",
 "pages": 90,
-"cyr": 0,
-"lat": 2070,
+"cyr": 173624,
+"lat": 2575,
 "chars": 2610,
 "cover": true,
-"cpage": "c264-03.jpg"
+"cpage": "c264-03.jpg",
+"ocr": true
 },
 {
 "id": "265",
@@ -1654,11 +1700,12 @@
 "size": 3786067,
 "magic": "%PDF-",
 "pages": 82,
-"cyr": 0,
-"lat": 1886,
+"cyr": 149490,
+"lat": 2371,
 "chars": 2378,
 "cover": true,
-"cpage": "c265-01.jpg"
+"cpage": "c265-01.jpg",
+"ocr": true
 },
 {
 "id": "266",
@@ -1671,11 +1718,12 @@
 "size": 3613260,
 "magic": "%PDF-",
 "pages": 78,
-"cyr": 0,
-"lat": 1794,
+"cyr": 139963,
+"lat": 2257,
 "chars": 2262,
 "cover": true,
-"cpage": "c266-02.jpg"
+"cpage": "c266-02.jpg",
+"ocr": true
 },
 {
 "id": "269",
@@ -1688,11 +1736,12 @@
 "size": 4683011,
 "magic": "%PDF-",
 "pages": 240,
-"cyr": 0,
-"lat": 5520,
+"cyr": 151565,
+"lat": 5973,
 "chars": 6960,
 "cover": true,
-"cpage": "c269-002.jpg"
+"cpage": "c269-002.jpg",
+"ocr": true
 },
 {
 "id": "272",
@@ -1705,11 +1754,12 @@
 "size": 1004547,
 "magic": "%PDF-",
 "pages": 24,
-"cyr": 0,
-"lat": 552,
+"cyr": 30302,
+"lat": 618,
 "chars": 696,
 "cover": true,
-"cpage": "c272-03.jpg"
+"cpage": "c272-03.jpg",
+"ocr": true
 },
 {
 "id": "277",
@@ -1722,11 +1772,12 @@
 "size": 6058190,
 "magic": "%PDF-",
 "pages": 207,
-"cyr": 0,
-"lat": 4761,
+"cyr": 195967,
+"lat": 5640,
 "chars": 6003,
 "cover": true,
-"cpage": "c277-001.jpg"
+"cpage": "c277-001.jpg",
+"ocr": true
 },
 {
 "id": "13279",
@@ -1790,11 +1841,12 @@
 "size": 5748460,
 "magic": "%PDF-",
 "pages": 216,
-"cyr": 0,
-"lat": 4968,
+"cyr": 196737,
+"lat": 6043,
 "chars": 6264,
 "cover": true,
-"cpage": "c278-003.jpg"
+"cpage": "c278-003.jpg",
+"ocr": true
 },
 {
 "id": "11909",
@@ -1841,11 +1893,12 @@
 "size": 4685710,
 "magic": "%PDF-",
 "pages": 110,
-"cyr": 0,
-"lat": 2530,
+"cyr": 165452,
+"lat": 3106,
 "chars": 3190,
 "cover": true,
-"cpage": "c282-003.jpg"
+"cpage": "c282-003.jpg",
+"ocr": true
 },
 {
 "id": "5889",
@@ -1892,11 +1945,12 @@
 "size": 1478222,
 "magic": "%PDF-",
 "pages": 21,
-"cyr": 0,
-"lat": 483,
+"cyr": 43,
+"lat": 6996,
 "chars": 609,
 "cover": true,
-"cpage": "c4948-01.jpg"
+"cpage": "c4948-01.jpg",
+"ocr": true
 },
 {
 "id": "5890",
@@ -1994,11 +2048,12 @@
 "size": 6527099,
 "magic": "%PDF-",
 "pages": 185,
-"cyr": 0,
-"lat": 4255,
+"cyr": 343352,
+"lat": 4924,
 "chars": 5365,
 "cover": true,
-"cpage": "c286-001.jpg"
+"cpage": "c286-001.jpg",
+"ocr": true
 },
 {
 "id": "287",
@@ -2011,11 +2066,12 @@
 "size": 3548588,
 "magic": "%PDF-",
 "pages": 108,
-"cyr": 0,
-"lat": 2484,
+"cyr": 178458,
+"lat": 2907,
 "chars": 3132,
 "cover": true,
-"cpage": "c287-001.jpg"
+"cpage": "c287-001.jpg",
+"ocr": true
 },
 {
 "id": "12614",
@@ -2062,11 +2118,12 @@
 "size": 4067810,
 "magic": "%PDF-",
 "pages": 132,
-"cyr": 0,
-"lat": 3036,
+"cyr": 156820,
+"lat": 3632,
 "chars": 3828,
 "cover": true,
-"cpage": "c303-001.jpg"
+"cpage": "c303-001.jpg",
+"ocr": true
 },
 {
 "id": "5892",
@@ -2079,11 +2136,12 @@
 "size": 5715876,
 "magic": "%PDF-",
 "pages": 176,
-"cyr": 0,
-"lat": 4048,
+"cyr": 217684,
+"lat": 4520,
 "chars": 5104,
 "cover": true,
-"cpage": "c5892-003.jpg"
+"cpage": "c5892-003.jpg",
+"ocr": true
 },
 {
 "id": "309",
@@ -2096,11 +2154,12 @@
 "size": 2489687,
 "magic": "%PDF-",
 "pages": 144,
-"cyr": 0,
-"lat": 3312,
+"cyr": 57102,
+"lat": 3656,
 "chars": 4176,
 "cover": true,
-"cpage": "c309-003.jpg"
+"cpage": "c309-003.jpg",
+"ocr": true
 },
 {
 "id": "310",
@@ -2113,11 +2172,12 @@
 "size": 3600605,
 "magic": "%PDF-",
 "pages": 192,
-"cyr": 0,
-"lat": 4416,
+"cyr": 6112,
+"lat": 85125,
 "chars": 5568,
 "cover": true,
-"cpage": "c310-003.jpg"
+"cpage": "c310-003.jpg",
+"ocr": true
 },
 {
 "id": "313",
@@ -2130,11 +2190,12 @@
 "size": 5131613,
 "magic": "%PDF-",
 "pages": 109,
-"cyr": 0,
-"lat": 2507,
+"cyr": 212587,
+"lat": 2893,
 "chars": 3161,
 "cover": true,
-"cpage": "c313-001.jpg"
+"cpage": "c313-001.jpg",
+"ocr": true
 },
 {
 "id": "315",
@@ -2147,11 +2208,12 @@
 "size": 5515142,
 "magic": "%PDF-",
 "pages": 160,
-"cyr": 0,
-"lat": 3680,
+"cyr": 174456,
+"lat": 4155,
 "chars": 4640,
 "cover": true,
-"cpage": "c315-003.jpg"
+"cpage": "c315-003.jpg",
+"ocr": true
 },
 {
 "id": "316",
@@ -2164,11 +2226,12 @@
 "size": 4752597,
 "magic": "%PDF-",
 "pages": 168,
-"cyr": 0,
-"lat": 3864,
+"cyr": 160185,
+"lat": 4699,
 "chars": 4872,
 "cover": true,
-"cpage": "c316-003.jpg"
+"cpage": "c316-003.jpg",
+"ocr": true
 },
 {
 "id": "317",
@@ -2181,11 +2244,12 @@
 "size": 4710434,
 "magic": "%PDF-",
 "pages": 156,
-"cyr": 0,
-"lat": 3588,
+"cyr": 985,
+"lat": 194128,
 "chars": 4524,
 "cover": true,
-"cpage": "c317-003.jpg"
+"cpage": "c317-003.jpg",
+"ocr": true
 },
 {
 "id": "318",
@@ -2215,11 +2279,12 @@
 "size": 12084565,
 "magic": "%PDF-",
 "pages": 288,
-"cyr": 0,
-"lat": 6624,
+"cyr": 422274,
+"lat": 7718,
 "chars": 8352,
 "cover": true,
-"cpage": "c320-003.jpg"
+"cpage": "c320-003.jpg",
+"ocr": true
 },
 {
 "id": "5893",
@@ -2266,11 +2331,12 @@
 "size": 3975234,
 "magic": "%PDF-",
 "pages": 112,
-"cyr": 0,
-"lat": 2576,
+"cyr": 144702,
+"lat": 3267,
 "chars": 3248,
 "cover": true,
-"cpage": "c321-002.jpg"
+"cpage": "c321-002.jpg",
+"ocr": true
 },
 {
 "id": "322",
@@ -2300,11 +2366,12 @@
 "size": 4078015,
 "magic": "%PDF-",
 "pages": 88,
-"cyr": 0,
-"lat": 2024,
+"cyr": 135635,
+"lat": 2506,
 "chars": 2552,
 "cover": true,
-"cpage": "c5894-03.jpg"
+"cpage": "c5894-03.jpg",
+"ocr": true
 },
 {
 "id": "11097",
@@ -2385,11 +2452,12 @@
 "size": 2769250,
 "magic": "%PDF-",
 "pages": 80,
-"cyr": 0,
-"lat": 1840,
+"cyr": 327,
+"lat": 66103,
 "chars": 2320,
 "cover": true,
-"cpage": "c3997-03.jpg"
+"cpage": "c3997-03.jpg",
+"ocr": true
 },
 {
 "id": "11125",
@@ -2436,11 +2504,12 @@
 "size": 6409612,
 "magic": "%PDF-",
 "pages": 156,
-"cyr": 0,
-"lat": 3588,
+"cyr": 223808,
+"lat": 4210,
 "chars": 4524,
 "cover": true,
-"cpage": "c3958-002.jpg"
+"cpage": "c3958-002.jpg",
+"ocr": true
 },
 {
 "id": "11900",
@@ -2549,11 +2618,12 @@
 "size": 4069988,
 "magic": "%PDF-",
 "pages": 94,
-"cyr": 0,
-"lat": 2162,
+"cyr": 134629,
+"lat": 3026,
 "chars": 2726,
 "cover": true,
-"cpage": "c9373-02.jpg"
+"cpage": "c9373-02.jpg",
+"ocr": true
 },
 {
 "id": "4057",
@@ -2583,11 +2653,12 @@
 "size": 4655302,
 "magic": "%PDF-",
 "pages": 106,
-"cyr": 0,
-"lat": 2438,
+"cyr": 162844,
+"lat": 2961,
 "chars": 3074,
 "cover": true,
-"cpage": "c3971-001.jpg"
+"cpage": "c3971-001.jpg",
+"ocr": true
 },
 {
 "id": "3973",
@@ -2600,11 +2671,12 @@
 "size": 4158069,
 "magic": "%PDF-",
 "pages": 95,
-"cyr": 0,
-"lat": 2185,
+"cyr": 142832,
+"lat": 2635,
 "chars": 2755,
 "cover": true,
-"cpage": "c3973-01.jpg"
+"cpage": "c3973-01.jpg",
+"ocr": true
 },
 {
 "id": "4097",
@@ -2617,11 +2689,12 @@
 "size": 2969685,
 "magic": "%PDF-",
 "pages": 69,
-"cyr": 0,
-"lat": 1587,
+"cyr": 89447,
+"lat": 2189,
 "chars": 2001,
 "cover": true,
-"cpage": "c4097-01.jpg"
+"cpage": "c4097-01.jpg",
+"ocr": true
 },
 {
 "id": "3970",
@@ -2634,11 +2707,12 @@
 "size": 5975370,
 "magic": "%PDF-",
 "pages": 139,
-"cyr": 0,
-"lat": 3197,
+"cyr": 214496,
+"lat": 3861,
 "chars": 4031,
 "cover": true,
-"cpage": "c3970-003.jpg"
+"cpage": "c3970-003.jpg",
+"ocr": true
 },
 {
 "id": "5886",
@@ -2651,11 +2725,12 @@
 "size": 9756195,
 "magic": "%PDF-",
 "pages": 273,
-"cyr": 0,
-"lat": 6279,
+"cyr": 384177,
+"lat": 7834,
 "chars": 7917,
 "cover": true,
-"cpage": "c5886-003.jpg"
+"cpage": "c5886-003.jpg",
+"ocr": true
 },
 {
 "id": "250",
@@ -2668,11 +2743,12 @@
 "size": 6307495,
 "magic": "%PDF-",
 "pages": 168,
-"cyr": 0,
-"lat": 3864,
+"cyr": 226293,
+"lat": 4434,
 "chars": 4872,
 "cover": true,
-"cpage": "c250-003.jpg"
+"cpage": "c250-003.jpg",
+"ocr": true
 },
 {
 "id": "251",
@@ -2685,11 +2761,12 @@
 "size": 2374518,
 "magic": "%PDF-",
 "pages": 60,
-"cyr": 0,
-"lat": 1380,
+"cyr": 73364,
+"lat": 1457,
 "chars": 1740,
 "cover": true,
-"cpage": "c251-02.jpg"
+"cpage": "c251-02.jpg",
+"ocr": true
 },
 {
 "id": "258",
@@ -2719,11 +2796,12 @@
 "size": 10980364,
 "magic": "%PDF-",
 "pages": 256,
-"cyr": 0,
-"lat": 5888,
+"cyr": 465028,
+"lat": 7352,
 "chars": 7424,
 "cover": true,
-"cpage": "c267-002.jpg"
+"cpage": "c267-002.jpg",
+"ocr": true
 },
 {
 "id": "268",
@@ -2736,11 +2814,12 @@
 "size": 3553951,
 "magic": "%PDF-",
 "pages": 68,
-"cyr": 0,
-"lat": 1564,
+"cyr": 128986,
+"lat": 1945,
 "chars": 1972,
 "cover": true,
-"cpage": "c268-03.jpg"
+"cpage": "c268-03.jpg",
+"ocr": true
 },
 {
 "id": "271",
@@ -2753,11 +2832,12 @@
 "size": 2441298,
 "magic": "%PDF-",
 "pages": 80,
-"cyr": 0,
-"lat": 0,
+"cyr": 86260,
+"lat": 294,
 "chars": 80,
 "cover": true,
-"cpage": "c271-01.jpg"
+"cpage": "c271-01.jpg",
+"ocr": true
 },
 {
 "id": "274",
@@ -2770,11 +2850,12 @@
 "size": 11421050,
 "magic": "%PDF-",
 "pages": 290,
-"cyr": 0,
-"lat": 6670,
+"cyr": 464657,
+"lat": 7121,
 "chars": 8410,
 "cover": true,
-"cpage": "c274-003.jpg"
+"cpage": "c274-003.jpg",
+"ocr": true
 },
 {
 "id": "276",
@@ -2787,11 +2868,12 @@
 "size": 14537923,
 "magic": "%PDF-",
 "pages": 415,
-"cyr": 0,
-"lat": 9545,
+"cyr": 1772,
+"lat": 528608,
 "chars": 12035,
 "cover": true,
-"cpage": "c276-001.jpg"
+"cpage": "c276-001.jpg",
+"ocr": true
 },
 {
 "id": "281",
@@ -2804,11 +2886,12 @@
 "size": 11229782,
 "magic": "%PDF-",
 "pages": 215,
-"cyr": 0,
-"lat": 4945,
+"cyr": 345466,
+"lat": 6244,
 "chars": 6235,
 "cover": true,
-"cpage": "c281-003.jpg"
+"cpage": "c281-003.jpg",
+"ocr": true
 },
 {
 "id": "11904",
@@ -2906,11 +2989,12 @@
 "size": 13685161,
 "magic": "%PDF-",
 "pages": 384,
-"cyr": 0,
-"lat": 8832,
+"cyr": 551680,
+"lat": 11028,
 "chars": 11136,
 "cover": true,
-"cpage": "c8436-002.jpg"
+"cpage": "c8436-002.jpg",
+"ocr": true
 },
 {
 "id": "4300",
@@ -2923,11 +3007,12 @@
 "size": 12335148,
 "magic": "%PDF-",
 "pages": 384,
-"cyr": 0,
-"lat": 8832,
+"cyr": 4263,
+"lat": 502208,
 "chars": 11136,
 "cover": true,
-"cpage": "c4300-002.jpg"
+"cpage": "c4300-002.jpg",
+"ocr": true
 },
 {
 "id": "319",
@@ -2940,11 +3025,12 @@
 "size": 17226745,
 "magic": "%PDF-",
 "pages": 460,
-"cyr": 0,
-"lat": 10580,
+"cyr": 587803,
+"lat": 11816,
 "chars": 13340,
 "cover": true,
-"cpage": "c319-003.jpg"
+"cpage": "c319-003.jpg",
+"ocr": true
 },
 {
 "id": "7552",
@@ -2957,11 +3043,12 @@
 "size": 18750860,
 "magic": "%PDF-",
 "pages": 562,
-"cyr": 0,
-"lat": 12926,
+"cyr": 2520,
+"lat": 189108,
 "chars": 16298,
 "cover": true,
-"cpage": "c7552-003.jpg"
+"cpage": "c7552-003.jpg",
+"ocr": true
 },
 {
 "id": "7554",
@@ -2991,11 +3078,12 @@
 "size": 8308506,
 "magic": "%PDF-",
 "pages": 256,
-"cyr": 0,
-"lat": 5888,
+"cyr": 597,
+"lat": 374291,
 "chars": 7424,
 "cover": true,
-"cpage": "c5367-003.jpg"
+"cpage": "c5367-003.jpg",
+"ocr": true
 },
 {
 "id": "314",
@@ -3008,11 +3096,12 @@
 "size": 2420393,
 "magic": "%PDF-",
 "pages": 49,
-"cyr": 0,
-"lat": 1127,
+"cyr": 95456,
+"lat": 1281,
 "chars": 1421,
 "cover": true,
-"cpage": "c314-01.jpg"
+"cpage": "c314-01.jpg",
+"ocr": true
 },
 {
 "id": "13729",
@@ -3042,11 +3131,12 @@
 "size": 7635545,
 "magic": "%PDF-",
 "pages": 147,
-"cyr": 0,
-"lat": 3381,
+"cyr": 283805,
+"lat": 3739,
 "chars": 4263,
 "cover": true,
-"cpage": "c3949-001.jpg"
+"cpage": "c3949-001.jpg",
+"ocr": true
 },
 {
 "id": "3950",
@@ -3059,11 +3149,12 @@
 "size": 8486745,
 "magic": "%PDF-",
 "pages": 162,
-"cyr": 0,
-"lat": 3726,
+"cyr": 305998,
+"lat": 4321,
 "chars": 4698,
 "cover": true,
-"cpage": "c3950-001.jpg"
+"cpage": "c3950-001.jpg",
+"ocr": true
 },
 {
 "id": "3951",
@@ -3076,11 +3167,12 @@
 "size": 6640157,
 "magic": "%PDF-",
 "pages": 124,
-"cyr": 0,
-"lat": 2852,
+"cyr": 243241,
+"lat": 3528,
 "chars": 3596,
 "cover": true,
-"cpage": "c3951-001.jpg"
+"cpage": "c3951-001.jpg",
+"ocr": true
 },
 {
 "id": "13914",
@@ -3144,11 +3236,12 @@
 "size": 4702652,
 "magic": "%PDF-",
 "pages": 85,
-"cyr": 0,
-"lat": 1955,
+"cyr": 160901,
+"lat": 2562,
 "chars": 2465,
 "cover": true,
-"cpage": "c3953-02.jpg"
+"cpage": "c3953-02.jpg",
+"ocr": true
 },
 {
 "id": "3966",
@@ -3161,11 +3254,12 @@
 "size": 7324903,
 "magic": "%PDF-",
 "pages": 268,
-"cyr": 0,
-"lat": 6164,
+"cyr": 295248,
+"lat": 7592,
 "chars": 7772,
 "cover": true,
-"cpage": "c3966-003.jpg"
+"cpage": "c3966-003.jpg",
+"ocr": true
 },
 {
 "id": "13916",
@@ -3195,11 +3289,12 @@
 "size": 17332772,
 "magic": "%PDF-",
 "pages": 446,
-"cyr": 0,
-"lat": 10258,
+"cyr": 621852,
+"lat": 10010,
 "chars": 12934,
 "cover": true,
-"cpage": "c3967-003.jpg"
+"cpage": "c3967-003.jpg",
+"ocr": true
 },
 {
 "id": "3968",
@@ -3212,11 +3307,12 @@
 "size": 10163396,
 "magic": "%PDF-",
 "pages": 224,
-"cyr": 0,
-"lat": 5152,
+"cyr": 380964,
+"lat": 6130,
 "chars": 6496,
 "cover": true,
-"cpage": "c3968-002.jpg"
+"cpage": "c3968-002.jpg",
+"ocr": true
 },
 {
 "id": "3969",
@@ -3229,11 +3325,12 @@
 "size": 9553500,
 "magic": "%PDF-",
 "pages": 264,
-"cyr": 0,
-"lat": 6072,
+"cyr": 385565,
+"lat": 6507,
 "chars": 7656,
 "cover": true,
-"cpage": "c3969-001.jpg"
+"cpage": "c3969-001.jpg",
+"ocr": true
 },
 {
 "id": "3983",
@@ -3416,11 +3513,12 @@
 "size": 7086925,
 "magic": "%PDF-",
 "pages": 182,
-"cyr": 0,
-"lat": 4186,
+"cyr": 335584,
+"lat": 5331,
 "chars": 5278,
 "cover": true,
-"cpage": "c4022-002.jpg"
+"cpage": "c4022-002.jpg",
+"ocr": true
 },
 {
 "id": "4024",
@@ -3433,11 +3531,12 @@
 "size": 2412378,
 "magic": "%PDF-",
 "pages": 63,
-"cyr": 0,
-"lat": 1449,
+"cyr": 69012,
+"lat": 1789,
 "chars": 1827,
 "cover": true,
-"cpage": "c4024-01.jpg"
+"cpage": "c4024-01.jpg",
+"ocr": true
 },
 {
 "id": "4332",
@@ -3467,11 +3566,12 @@
 "size": 16090310,
 "magic": "%PDF-",
 "pages": 413,
-"cyr": 0,
-"lat": 9499,
+"cyr": 626197,
+"lat": 11370,
 "chars": 11977,
 "cover": true,
-"cpage": "c4046-001.jpg"
+"cpage": "c4046-001.jpg",
+"ocr": true
 },
 {
 "id": "13752",
@@ -3518,11 +3618,12 @@
 "size": 6675505,
 "magic": "%PDF-",
 "pages": 159,
-"cyr": 0,
-"lat": 3657,
+"cyr": 214068,
+"lat": 4978,
 "chars": 4611,
 "cover": true,
-"cpage": "c4057-003.jpg"
+"cpage": "c4057-003.jpg",
+"ocr": true
 },
 {
 "id": "4059",
@@ -3535,11 +3636,12 @@
 "size": 9535486,
 "magic": "%PDF-",
 "pages": 245,
-"cyr": 0,
-"lat": 5635,
+"cyr": 369456,
+"lat": 8213,
 "chars": 7105,
 "cover": true,
-"cpage": "c4059-002.jpg"
+"cpage": "c4059-002.jpg",
+"ocr": true
 },
 {
 "id": "13522",
@@ -3569,11 +3671,12 @@
 "size": 13659333,
 "magic": "%PDF-",
 "pages": 319,
-"cyr": 0,
-"lat": 7337,
+"cyr": 529341,
+"lat": 9466,
 "chars": 9251,
 "cover": true,
-"cpage": "c4079-003.jpg"
+"cpage": "c4079-003.jpg",
+"ocr": true
 },
 {
 "id": "4121",
@@ -3586,11 +3689,12 @@
 "size": 7627669,
 "magic": "%PDF-",
 "pages": 216,
-"cyr": 0,
-"lat": 4968,
+"cyr": 297157,
+"lat": 5838,
 "chars": 6264,
 "cover": true,
-"cpage": "c4121-001.jpg"
+"cpage": "c4121-001.jpg",
+"ocr": true
 },
 {
 "id": "4127",
@@ -3603,11 +3707,12 @@
 "size": 22334345,
 "magic": "%PDF-",
 "pages": 432,
-"cyr": 0,
-"lat": 9936,
+"cyr": 848516,
+"lat": 9803,
 "chars": 12528,
 "cover": true,
-"cpage": "c4127-003.jpg"
+"cpage": "c4127-003.jpg",
+"ocr": true
 },
 {
 "id": "4338",
@@ -3620,11 +3725,12 @@
 "size": 15004800,
 "magic": "%PDF-",
 "pages": 368,
-"cyr": 0,
-"lat": 8464,
+"cyr": 579522,
+"lat": 10157,
 "chars": 10672,
 "cover": true,
-"cpage": "c4338-002.jpg"
+"cpage": "c4338-002.jpg",
+"ocr": true
 },
 {
 "id": "4151",
@@ -3637,11 +3743,12 @@
 "size": 7233592,
 "magic": "%PDF-",
 "pages": 176,
-"cyr": 0,
-"lat": 4048,
+"cyr": 282610,
+"lat": 5994,
 "chars": 5104,
 "cover": true,
-"cpage": "c4151-003.jpg"
+"cpage": "c4151-003.jpg",
+"ocr": true
 },
 {
 "id": "4153",
@@ -3654,11 +3761,12 @@
 "size": 18687536,
 "magic": "%PDF-",
 "pages": 416,
-"cyr": 0,
-"lat": 9568,
+"cyr": 599177,
+"lat": 12107,
 "chars": 12064,
 "cover": true,
-"cpage": "c4153-001.jpg"
+"cpage": "c4153-001.jpg",
+"ocr": true
 },
 {
 "id": "13782",
@@ -3705,11 +3813,12 @@
 "size": 8434512,
 "magic": "%PDF-",
 "pages": 236,
-"cyr": 0,
-"lat": 5428,
+"cyr": 333111,
+"lat": 6961,
 "chars": 6844,
 "cover": true,
-"cpage": "c4094-003.jpg"
+"cpage": "c4094-003.jpg",
+"ocr": true
 },
 {
 "id": "207",
@@ -3739,11 +3848,12 @@
 "size": 5166851,
 "magic": "%PDF-",
 "pages": 183,
-"cyr": 0,
-"lat": 4209,
+"cyr": 151071,
+"lat": 4859,
 "chars": 5307,
 "cover": true,
-"cpage": "c2430-002.jpg"
+"cpage": "c2430-002.jpg",
+"ocr": true
 },
 {
 "id": "13685",
@@ -3790,11 +3900,12 @@
 "size": 6794317,
 "magic": "%PDF-",
 "pages": 186,
-"cyr": 0,
-"lat": 4278,
+"cyr": 222272,
+"lat": 4739,
 "chars": 5394,
 "cover": true,
-"cpage": "c1790-001.jpg"
+"cpage": "c1790-001.jpg",
+"ocr": true
 },
 {
 "id": "1791",
@@ -3807,11 +3918,12 @@
 "size": 6655581,
 "magic": "%PDF-",
 "pages": 223,
-"cyr": 0,
-"lat": 5129,
+"cyr": 254747,
+"lat": 5456,
 "chars": 6467,
 "cover": true,
-"cpage": "c1791-001.jpg"
+"cpage": "c1791-001.jpg",
+"ocr": true
 },
 {
 "id": "2842",
@@ -3824,11 +3936,12 @@
 "size": 10881150,
 "magic": "%PDF-",
 "pages": 250,
-"cyr": 0,
-"lat": 5750,
+"cyr": 390932,
+"lat": 7184,
 "chars": 7250,
 "cover": true,
-"cpage": "c2842-003.jpg"
+"cpage": "c2842-003.jpg",
+"ocr": true
 },
 {
 "id": "10958",
@@ -3858,11 +3971,12 @@
 "size": 5361529,
 "magic": "%PDF-",
 "pages": 128,
-"cyr": 0,
-"lat": 2944,
+"cyr": 207737,
+"lat": 3971,
 "chars": 3712,
 "cover": true,
-"cpage": "c5267-003.jpg"
+"cpage": "c5267-003.jpg",
+"ocr": true
 },
 {
 "id": "5264",
@@ -3875,11 +3989,12 @@
 "size": 4108979,
 "magic": "%PDF-",
 "pages": 128,
-"cyr": 0,
-"lat": 2944,
+"cyr": 159523,
+"lat": 3541,
 "chars": 3712,
 "cover": true,
-"cpage": "c5264-003.jpg"
+"cpage": "c5264-003.jpg",
+"ocr": true
 },
 {
 "id": "431",
@@ -3892,11 +4007,12 @@
 "size": 6364989,
 "magic": "%PDF-",
 "pages": 133,
-"cyr": 0,
-"lat": 3059,
+"cyr": 203977,
+"lat": 3872,
 "chars": 3857,
 "cover": true,
-"cpage": "c431-002.jpg"
+"cpage": "c431-002.jpg",
+"ocr": true
 },
 {
 "id": "624",
@@ -3909,11 +4025,12 @@
 "size": 9993656,
 "magic": "%PDF-",
 "pages": 275,
-"cyr": 0,
-"lat": 6325,
+"cyr": 372400,
+"lat": 7965,
 "chars": 7975,
 "cover": true,
-"cpage": "c624-003.jpg"
+"cpage": "c624-003.jpg",
+"ocr": true
 },
 {
 "id": "343",
@@ -3926,11 +4043,12 @@
 "size": 5018446,
 "magic": "%PDF-",
 "pages": 114,
-"cyr": 0,
-"lat": 2622,
+"cyr": 184374,
+"lat": 3463,
 "chars": 3306,
 "cover": true,
-"cpage": "c343-002.jpg"
+"cpage": "c343-002.jpg",
+"ocr": true
 },
 {
 "id": "351",
@@ -3994,11 +4112,12 @@
 "size": 2526168,
 "magic": "%PDF-",
 "pages": 47,
-"cyr": 0,
-"lat": 1081,
+"cyr": 71919,
+"lat": 1500,
 "chars": 1363,
 "cover": true,
-"cpage": "c432-02.jpg"
+"cpage": "c432-02.jpg",
+"ocr": true
 },
 {
 "id": "429",
@@ -4011,11 +4130,12 @@
 "size": 5887193,
 "magic": "%PDF-",
 "pages": 142,
-"cyr": 0,
-"lat": 3266,
+"cyr": 189848,
+"lat": 3964,
 "chars": 4118,
 "cover": true,
-"cpage": "c429-002.jpg"
+"cpage": "c429-002.jpg",
+"ocr": true
 },
 {
 "id": "347",
@@ -4028,11 +4148,12 @@
 "size": 6221707,
 "magic": "%PDF-",
 "pages": 149,
-"cyr": 0,
-"lat": 3427,
+"cyr": 236991,
+"lat": 4545,
 "chars": 4321,
 "cover": true,
-"cpage": "c347-001.jpg"
+"cpage": "c347-001.jpg",
+"ocr": true
 },
 {
 "id": "641",
@@ -4062,11 +4183,12 @@
 "size": 17656374,
 "magic": "%PDF-",
 "pages": 494,
-"cyr": 0,
-"lat": 11362,
+"cyr": 3560,
+"lat": 585581,
 "chars": 14326,
 "cover": true,
-"cpage": "c633-001.jpg"
+"cpage": "c633-001.jpg",
+"ocr": true
 },
 {
 "id": "746",
@@ -4079,11 +4201,12 @@
 "size": 12856856,
 "magic": "%PDF-",
 "pages": 400,
-"cyr": 0,
-"lat": 9200,
+"cyr": 2109,
+"lat": 515031,
 "chars": 11600,
 "cover": true,
-"cpage": "c746-003.jpg"
+"cpage": "c746-003.jpg",
+"ocr": true
 },
 {
 "id": "453",
@@ -4164,11 +4287,12 @@
 "size": 2399943,
 "magic": "%PDF-",
 "pages": 52,
-"cyr": 0,
-"lat": 1196,
+"cyr": 82007,
+"lat": 1613,
 "chars": 1508,
 "cover": true,
-"cpage": "c578-01.jpg"
+"cpage": "c578-01.jpg",
+"ocr": true
 },
 {
 "id": "4358",
@@ -4181,11 +4305,12 @@
 "size": 7746982,
 "magic": "%PDF-",
 "pages": 197,
-"cyr": 0,
-"lat": 4531,
+"cyr": 294024,
+"lat": 5612,
 "chars": 5713,
 "cover": true,
-"cpage": "c4358-003.jpg"
+"cpage": "c4358-003.jpg",
+"ocr": true
 },
 {
 "id": "4045",
@@ -4198,11 +4323,12 @@
 "size": 16160865,
 "magic": "%PDF-",
 "pages": 406,
-"cyr": 0,
-"lat": 9338,
+"cyr": 598700,
+"lat": 11262,
 "chars": 11774,
 "cover": true,
-"cpage": "c4045-001.jpg"
+"cpage": "c4045-001.jpg",
+"ocr": true
 },
 {
 "id": "4009",
@@ -4215,11 +4341,12 @@
 "size": 19954843,
 "magic": "%PDF-",
 "pages": 510,
-"cyr": 0,
-"lat": 11730,
+"cyr": 652073,
+"lat": 10916,
 "chars": 14790,
 "cover": true,
-"cpage": "c4009-002.jpg"
+"cpage": "c4009-002.jpg",
+"ocr": true
 },
 {
 "id": "4010",
@@ -4232,11 +4359,12 @@
 "size": 18377929,
 "magic": "%PDF-",
 "pages": 395,
-"cyr": 0,
-"lat": 9085,
+"cyr": 676589,
+"lat": 11996,
 "chars": 11455,
 "cover": true,
-"cpage": "c4010-002.jpg"
+"cpage": "c4010-002.jpg",
+"ocr": true
 },
 {
 "id": "4119",
@@ -4249,11 +4377,12 @@
 "size": 12759343,
 "magic": "%PDF-",
 "pages": 285,
-"cyr": 0,
-"lat": 6555,
+"cyr": 474706,
+"lat": 7655,
 "chars": 8265,
 "cover": true,
-"cpage": "c4119-002.jpg"
+"cpage": "c4119-002.jpg",
+"ocr": true
 },
 {
 "id": "13943",
@@ -4283,11 +4412,12 @@
 "size": 3733425,
 "magic": "%PDF-",
 "pages": 66,
-"cyr": 0,
-"lat": 1518,
+"cyr": 132037,
+"lat": 1975,
 "chars": 1914,
 "cover": true,
-"cpage": "c3952-01.jpg"
+"cpage": "c3952-01.jpg",
+"ocr": true
 },
 {
 "id": "3954",
@@ -4300,11 +4430,12 @@
 "size": 3345885,
 "magic": "%PDF-",
 "pages": 57,
-"cyr": 0,
-"lat": 1311,
+"cyr": 117252,
+"lat": 1904,
 "chars": 1653,
 "cover": true,
-"cpage": "c3954-02.jpg"
+"cpage": "c3954-02.jpg",
+"ocr": true
 },
 {
 "id": "4060",
@@ -4368,11 +4499,12 @@
 "size": 11797282,
 "magic": "%PDF-",
 "pages": 320,
-"cyr": 0,
-"lat": 7360,
+"cyr": 475903,
+"lat": 8650,
 "chars": 9280,
 "cover": true,
-"cpage": "c4093-003.jpg"
+"cpage": "c4093-003.jpg",
+"ocr": true
 },
 {
 "id": "13918",
@@ -4419,11 +4551,12 @@
 "size": 11258751,
 "magic": "%PDF-",
 "pages": 304,
-"cyr": 0,
-"lat": 6992,
+"cyr": 433348,
+"lat": 8325,
 "chars": 8816,
 "cover": true,
-"cpage": "c3955-003.jpg"
+"cpage": "c3955-003.jpg",
+"ocr": true
 },
 {
 "id": "4018",
@@ -4436,11 +4569,12 @@
 "size": 5590643,
 "magic": "%PDF-",
 "pages": 128,
-"cyr": 0,
-"lat": 2944,
+"cyr": 231705,
+"lat": 3809,
 "chars": 3712,
 "cover": true,
-"cpage": "c4018-001.jpg"
+"cpage": "c4018-001.jpg",
+"ocr": true
 },
 {
 "id": "4117",
@@ -4470,11 +4604,12 @@
 "size": 2805500,
 "magic": "%PDF-",
 "pages": 71,
-"cyr": 0,
-"lat": 1633,
+"cyr": 104759,
+"lat": 1790,
 "chars": 2059,
 "cover": true,
-"cpage": "c4156-02.jpg"
+"cpage": "c4156-02.jpg",
+"ocr": true
 },
 {
 "id": "4104",
@@ -4487,11 +4622,12 @@
 "size": 2725587,
 "magic": "%PDF-",
 "pages": 69,
-"cyr": 0,
-"lat": 1587,
+"cyr": 100782,
+"lat": 1831,
 "chars": 2001,
 "cover": true,
-"cpage": "c4104-03.jpg"
+"cpage": "c4104-03.jpg",
+"ocr": true
 },
 {
 "id": "5916",
@@ -4504,11 +4640,12 @@
 "size": 15340294,
 "magic": "%PDF-",
 "pages": 411,
-"cyr": 0,
-"lat": 9453,
+"cyr": 615641,
+"lat": 10537,
 "chars": 11919,
 "cover": true,
-"cpage": "c5916-003.jpg"
+"cpage": "c5916-003.jpg",
+"ocr": true
 }
 ],
 "bad": []
