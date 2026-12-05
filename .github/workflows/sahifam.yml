@@ -103,6 +103,14 @@ jobs:
           gh release create "sahifam-v1.0.${{ github.run_number }}" out/Sahifam.apk out/Sahifam.aab \
             --title "Sahifam v1.0.${{ github.run_number }}" --notes "Sahifam — 3–14 yoshli bolalar uchun kitoblar. Android: Sahifam.apk. Play Market: Sahifam.aab." \
             --latest=false --repo "$GITHUB_REPOSITORY"
+      - name: Tez yuklash havolasi (jsDelivr)
+        run: |
+          H=$(git config --get http.https://github.com/.extraheader)
+          mkdir -p /tmp/apk && cp out/Sahifam.apk /tmp/apk/ && cd /tmp/apk && git init -q
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Sahifam APK ${{ github.run_number }}"
+          git -c http.extraheader="$H" push -qf "https://github.com/${GITHUB_REPOSITORY}" HEAD:refs/heads/sahifam-apk
+          sleep 5; curl -s "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@sahifam-apk/Sahifam.apk" | head -c 300
     permissions: { contents: write }
 
   live:
