@@ -6,6 +6,7 @@ on:
 jobs:
   r:
     runs-on: ubuntu-latest
+    permissions: { contents: write }
     steps:
       - uses: actions/checkout@v4
       - run: pip install --break-system-packages -q requests && python3 tools/royxat.py
