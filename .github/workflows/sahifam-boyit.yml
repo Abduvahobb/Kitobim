@@ -1,0 +1,17 @@
+name: Sahifam boyitish (EPUB, audio)
+on:
+  push:
+    branches: [sahifam-skan]
+    paths: ['tools/boyit.py', '.github/workflows/sahifam-boyit.yml']
+jobs:
+  b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --break-system-packages -q requests && python3 tools/boyit.py
+      - run: |
+          H=$(git config --get http.https://github.com/.extraheader)
+          mkdir /tmp/r && cp -r out/epub out/audio.json /tmp/r/ && cd /tmp/r && git init -q && git config user.name bot && git config user.email bot@x
+          git add -A && git commit -qm b && git -c http.extraheader="$H" push -qf "https://github.com/${GITHUB_REPOSITORY}" HEAD:refs/heads/sahifam-boyit
