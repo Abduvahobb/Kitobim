@@ -33,7 +33,7 @@ for g,ids in G.items():
                 best=None
                 for z in sorted(os.listdir('/tmp')):
                     if z.startswith(f'c{i}-') and z.endswith('.jpg'):
-                        g=Image.open('/tmp/'+z).convert('L'); st=ImageStat.Stat(g); sc=st.stddev[0]*(1.0 if st.mean[0]<245 else .3)
+                        gim=Image.open('/tmp/'+z).convert('L'); st=ImageStat.Stat(gim); sc=st.stddev[0]*(1.0 if st.mean[0]<245 else .3)
                         if best is None or sc>best[0]+8: best=(sc,z)
                 if best:
                     os.replace('/tmp/'+best[1],f'out/covers/{i}.jpg'); info['cover']=True; info['cpage']=best[1]
