@@ -1,0 +1,14 @@
+name: Sahifam kitob skaneri
+on:
+  push:
+    branches: [sahifam-skan]
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --break-system-packages -q requests
+      - run: python3 tools/skan.py || python3 tools/skan1.py
+      - uses: actions/upload-artifact@v4
+        with: {name: skan, path: out}
