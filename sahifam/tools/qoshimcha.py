@@ -77,6 +77,20 @@ for aid, x in aud.items():
     extra['books'].append({'id': 'a' + aid, 'g': g, 'title': t2, 'author': '', 'kind': 'audio', 'audio': x['final'],
                            'mb': round(x.get('len', 0) / 1048576, 1), 'dl': x.get('dl', 0), 'cover': False,
                            'n': int(num.group(1)) if num else 9999})
+# Ingliz va rus tilidagi kitoblar (mualliflik huquqidan chiqqan)
+JUNKRU = re.compile(r'редакци|Википроект|Википеди|Фото, аудио|^ ?Данные|Цитаты и|См\.\s*также|Энциклопеди|Лаборатория|дореформенной')
+tm = os.path.join(src, 'tillar/meta.json')
+if os.path.exists(tm):
+    for x in json.load(open(tm)):
+        if x['id'] == 'en17396':
+            continue
+        t = open(os.path.join(src, 'tillar', x['id'] + '.txt'), encoding='utf-8').read()
+        paras = [p for p in t.split('\n\n') if not re.match(r'^\s*\[Illustration', p) and not p.startswith('Produced by') and not JUNKRU.search(p)]
+        t = '\n\n'.join(paras)
+        open(f"texts/{x['id']}.txt", 'w', encoding='utf-8').write(t)
+        title = x['title'].replace(' (illustrated)', '')
+        extra['books'].append({'id': x['id'], 'g': x['g'], 'title': title, 'author': x['author'], 'kind': 'text', 'tx': 'lat',
+                               'lang': x['lang'], 'latin': True, 'dl': 0, 'pages': 0, 'mb': 0, 'cover': False, 'chars': len(t)})
 json.dump(extra, open('texts/extra.json', 'w'), ensure_ascii=False)
 from collections import Counter
 print('match', len(extra['match']), 'new', Counter((b['kind'], b['g']) for b in extra['books']))

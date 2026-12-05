@@ -138,6 +138,7 @@ jobs:
           cp "$JS" /tmp/live/app.js
           sed 's#url(\./#url(./assets/#g' "$CSS" > /tmp/live/app.css
           cp sahifam/public/catalog.json /tmp/live/catalog.json
+          cp sahifam/public/quiz.json sahifam/public/lugat.json /tmp/live/ 2>/dev/null || true
           cp sahifam/public/covers/* /tmp/live/covers/ 2>/dev/null || true
           mkdir -p /tmp/live/text && cp sahifam/texts/*.txt /tmp/live/text/ 2>/dev/null || true
           H=$(git config --get http.https://github.com/.extraheader)

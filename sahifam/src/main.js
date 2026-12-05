@@ -11,6 +11,7 @@ import { openReader, ensureSaved, esc } from './reader.js';
 import { APP, AUTHOR, GROUPS, REMOTE_CATALOG, LIVE_CDN } from './config.js';
 import { getJson } from './net.js';
 import { get as idbGet, set as idbSet } from 'idb-keyval';
+import { drawCertificate, saveImage } from './cert.js';
 
 const $app = document.getElementById('app');
 const G = Object.fromEntries(GROUPS.map((g) => [g.id, g]));
@@ -166,6 +167,150 @@ function toast(msg) {
   document.body.appendChild(el); setTimeout(() => el.remove(), 2600);
 }
 
+
+// ---------- Yutuqlar: tugatilgan kitoblar, stikerlar, oylik musobaqa ----------
+const DONE = 'sahifam:done';
+const STICKERS = ['🦊', '🐻', '🐰', '🐼', '🦁', '🐯', '🐸', '🐵', '🦉', '🐢', '🐳', '🦄', '🐝', '🦋', '🐞', '🐧', '🐨', '🐮', '🐷', '🐔', '🦒', '🐘', '🦓', '🐿️', '🦔', '🐬', '🦜', '🐙', '🦕', '🐲', '🌻', '🌈', '⭐', '🚀', '🏆', '👑'];
+const LEVELS = [{ n: 5, label: 'Bronza', color: '#C98A4B' }, { n: 10, label: 'Kumush', color: '#9AA6B8' }, { n: 20, label: 'Oltin', color: '#E8A200' }];
+const OY = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
+function doneMap() { try { return JSON.parse(localStorage.getItem(DONE) || '{}'); } catch (e) { return {}; } }
+function markDone(id, kind) {
+  const d = doneMap(); if (d[id]) return false;
+  d[id] = { t: Date.now(), k: kind };
+  try { localStorage.setItem(DONE, JSON.stringify(d)); } catch (e) {}
+  const n = Object.keys(d).length;
+  setTimeout(() => celebrate(STICKERS[(n - 1) % STICKERS.length], kind === 'quiz' ? 'Viktorina yechildi!' : kind === 'audio' ? 'Ertak tinglandi!' : 'Kitob tugatildi!'), 300);
+  return true;
+}
+function monthCount() {
+  const now = new Date(); const d = doneMap();
+  return Object.values(d).filter((v) => { const t = new Date(v.t); return t.getMonth() === now.getMonth() && t.getFullYear() === now.getFullYear(); }).length;
+}
+function celebrate(emoji, text) {
+  const el = document.createElement('div'); el.className = 'celebrate';
+  el.innerHTML = `<div class="cel-card"><div class="cel-e">${emoji}</div><b>${text}</b><span>Yangi stiker albomingga qo‘shildi</span></div>`;
+  document.body.appendChild(el); requestAnimationFrame(() => el.classList.add('in'));
+  el.onclick = () => el.remove(); setTimeout(() => el.remove(), 2600);
+}
+function challengeCard() {
+  const n = monthCount(); const now = new Date();
+  const next = LEVELS.find((l) => n < l.n) || LEVELS[LEVELS.length - 1];
+  const got = LEVELS.filter((l) => n >= l.n);
+  const pctv = Math.min(100, Math.round((n / LEVELS[2].n) * 100));
+  return `<section class="chal">
+    <div class="chal-h"><b>${OY[now.getMonth()][0].toUpperCase() + OY[now.getMonth()].slice(1)} musobaqasi</b><span>${n} / ${LEVELS[2].n}</span></div>
+    <div class="chal-bar"><i style="width:${pctv}%"></i>${LEVELS.map((l) => `<em class="${n >= l.n ? 'on' : ''}" style="left:${(l.n / LEVELS[2].n) * 100}%;--mc:${l.color}" title="${l.label}">${l.n}</em>`).join('')}</div>
+    <p>${n >= LEVELS[2].n ? 'Barakalla! Oltin medalni qo‘lga kiritding! 🏆' : `Kitob o‘qi, ertak tingla, viktorina yech — <b>${next.label}</b> medalgacha ${next.n - n} ta qoldi.`}</p>
+    ${got.length ? `<button class="btn small" data-medal="${got[got.length - 1].label}">${got[got.length - 1].label} medal faxriy yorlig‘i</button>` : ''}
+  </section>`;
+}
+async function showCert(c) {
+  const url = await drawCertificate(c);
+  const el = document.createElement('div'); el.className = 'sheet-wrap in cert-wrap';
+  el.innerHTML = `<div class="sheet cert-sheet" style="transform:none"><button class="icon-btn close" aria-label="Yopish">${I.close()}</button>
+    <img class="cert-img" src="${url}" alt="Sertifikat"><div class="sh-btns"><button class="btn big" data-c="save">Sertifikatni saqlash / ulashish</button></div></div>`;
+  document.body.appendChild(el);
+  el.querySelector('.close').onclick = () => el.remove();
+  el.onclick = (e) => { if (e.target === el) el.remove(); };
+  el.querySelector('[data-c="save"]').onclick = () => saveImage(url, 'Sahifam-sertifikat-' + c.id + '.png').catch(() => toast('Saqlab bo‘lmadi'));
+}
+const certId = () => 'S-' + Date.now().toString(36).toUpperCase().slice(-6);
+const today2 = () => { const d = new Date(); return d.getDate() + '-' + OY[d.getMonth()] + ', ' + d.getFullYear(); };
+
+// ---------- Viktorina ----------
+let QUIZ = null;
+async function quizData() {
+  if (QUIZ) return QUIZ;
+  try { QUIZ = await (await fetch('./quiz.json')).json(); } catch (e) { QUIZ = {}; }
+  try { const r = await fetch(CDN + '/quiz.json'); if (r.ok) QUIZ = Object.assign(QUIZ, await r.json()); } catch (e) {}
+  return QUIZ;
+}
+async function openQuiz(b) {
+  const all = (await quizData())[b.id]; if (!all) return;
+  const g = G[b.g]; let i = 0, score = 0;
+  const host = document.createElement('div'); host.className = 'quiz'; host.style.setProperty('--gc', g.color); host.style.setProperty('--gs', g.soft);
+  document.body.appendChild(host);
+  const close = () => { host.remove(); render(); };
+  function step() {
+    if (i >= all.length) return finish();
+    const q = all[i];
+    host.innerHTML = `<div class="reader-top"><button class="icon-btn" data-q="close" aria-label="Yopish">${I.close()}</button><div class="ttl"><b>Viktorina</b><span>${esc(b.title)}</span></div><span style="width:44px"></span></div>
+      <div class="qz-body"><div class="qz-dots">${all.map((_, k) => `<i class="${k < i ? 'd' : k === i ? 'c' : ''}"></i>`).join('')}</div>
+      <p class="qz-n">${i + 1}-savol</p><h2>${esc(q.q)}</h2>
+      <div class="qz-ans">${q.a.map((a, k) => `<button class="qz-a" data-k="${k}"><span>${'ABCD'[k]}</span>${esc(a)}</button>`).join('')}</div></div>`;
+    host.querySelector('[data-q="close"]').onclick = close;
+    host.querySelectorAll('.qz-a').forEach((bt) => bt.onclick = () => {
+      const k = +bt.dataset.k; const ok = k === q.c; if (ok) score++;
+      host.querySelectorAll('.qz-a').forEach((x) => { x.disabled = true; if (+x.dataset.k === q.c) x.classList.add('ok'); });
+      if (!ok) bt.classList.add('no');
+      setTimeout(() => { i++; step(); }, ok ? 700 : 1400);
+    });
+  }
+  function finish() {
+    const pass = score >= 4;
+    if (pass) markDone('quiz:' + b.id, 'quiz');
+    try { const r = JSON.parse(localStorage.getItem('sahifam:quiz') || '{}'); r[b.id] = Math.max(r[b.id] || 0, score); localStorage.setItem('sahifam:quiz', JSON.stringify(r)); } catch (e) {}
+    host.innerHTML = `<div class="reader-top"><button class="icon-btn" data-q="close" aria-label="Yopish">${I.close()}</button><div class="ttl"><b>Natija</b><span>${esc(b.title)}</span></div><span style="width:44px"></span></div>
+      <div class="qz-body center"><div class="qz-stars">${'★'.repeat(score)}<s>${'★'.repeat(all.length - score)}</s></div>
+      <h2>${score} / ${all.length}</h2><p>${pass ? 'Ajoyib! Kitobni diqqat bilan o‘qibsan. Sertifikatingni ol!' : 'Yaxshi urinish! Kitobni yana bir bor o‘qib, qayta urinib ko‘r.'}</p>
+      <div class="sh-btns">${pass ? '<button class="btn big" data-q="cert">🎓 Sertifikatni olish</button>' : '<button class="btn big" data-q="again">Qayta urinish</button>'}<button class="btn ghost" data-q="close2">Yopish</button></div></div>`;
+    host.querySelector('[data-q="close"]').onclick = close; host.querySelector('[data-q="close2"]').onclick = close;
+    const a = host.querySelector('[data-q="again"]'); if (a) a.onclick = () => { i = 0; score = 0; step(); };
+    const c = host.querySelector('[data-q="cert"]');
+    if (c) c.onclick = () => showCert({ name: user().name, line: `“${b.title}”${b.author ? ' (' + b.author + ')' : ''} kitobini o‘qib, viktorinani muvaffaqiyatli yechgani uchun`, score, total: all.length, date: today2(), id: certId() });
+  }
+  step();
+}
+
+// ---------- Lug'at ----------
+let LUG = null;
+async function lugat() {
+  if (!LUG) { try { LUG = await (await fetch('./lugat.json')).json(); } catch (e) { try { LUG = await (await fetch(CDN + '/lugat.json')).json(); } catch (x) { LUG = {}; } } }
+  return LUG;
+}
+function wordAt(x, y) {
+  let r = null;
+  if (document.caretRangeFromPoint) r = document.caretRangeFromPoint(x, y);
+  else if (document.caretPositionFromPoint) { const p = document.caretPositionFromPoint(x, y); if (p) { r = document.createRange(); r.setStart(p.offsetNode, p.offset); } }
+  if (!r || !r.startContainer || r.startContainer.nodeType !== 3) return '';
+  const t = r.startContainer.textContent; let a = r.startOffset, b2 = r.startOffset;
+  const W = /[A-Za-zʻ‘’'ʼ\-]/;
+  while (a > 0 && W.test(t[a - 1])) a--; while (b2 < t.length && W.test(t[b2])) b2++;
+  return t.slice(a, b2);
+}
+async function explain(word, x, y) {
+  const L = await lugat(); let w = word.toLowerCase().replace(/['’ʼ`]/g, '‘').replace(/^-|-$/g, '');
+  let hit = null;
+  for (let n = w.length; n >= 3 && !hit; n--) if (L[w.slice(0, n)]) hit = w.slice(0, n);
+  document.querySelectorAll('.bubble').forEach((e) => e.remove());
+  if (!hit) return;
+  const el = document.createElement('div'); el.className = 'bubble';
+  el.innerHTML = `<b>${esc(hit)}</b><span>${esc(L[hit])}</span>`;
+  document.body.appendChild(el);
+  const bw = Math.min(300, window.innerWidth - 24);
+  el.style.width = bw + 'px'; el.style.left = Math.max(12, Math.min(window.innerWidth - bw - 12, x - bw / 2)) + 'px';
+  el.style.top = (y > window.innerHeight * 0.6 ? y - el.offsetHeight - 16 : y + 24) + 'px';
+  setTimeout(() => el.remove(), 5000);
+}
+
+// ---------- Bo'limni telefonga saqlash ----------
+async function saveGroup(g) {
+  const list = catalog.books.filter((b) => b.g === g && b.kind !== 'audio');
+  const bar = document.createElement('div'); bar.className = 'toast upd'; document.body.appendChild(bar);
+  let ok = 0;
+  for (let k = 0; k < list.length; k++) {
+    const b = list[k]; bar.textContent = `Saqlanmoqda: ${k + 1} / ${list.length}`;
+    try {
+      if (b.latin || b.kind === 'text') {
+        const key = 'text:' + b.id;
+        if (!(await idbGet(key))) { let r = await fetch(CDN + '/text/' + b.id + '.txt').catch(() => null); if (!r || !r.ok) r = await fetch(LIVE_CDN + '/text/' + b.id + '.txt'); if (r.ok) await idbSet(key, await r.text()); }
+      } else await ensureSaved(b);
+      ok++;
+    } catch (e) { /* keyingisiga o'tamiz */ }
+  }
+  bar.textContent = `${ok} ta kitob telefonga saqlandi ✓`; setTimeout(() => bar.remove(), 3000);
+}
+
 // ---------- Ekranlar ----------
 let route = 'home';
 let sel = null;        // tanlangan yosh bo'limi
@@ -206,7 +351,8 @@ function scrHome() {
   const books = catalog.books;
   const ids = byId();
   const recent = store.recent().filter((p) => ids[p.id]).slice(0, 1).map((p) => ids[p.id]);
-  const mine = books.filter((b) => b.g === g && b.kind !== 'audio');
+  const mine = books.filter((b) => b.g === g && b.kind !== 'audio' && !b.lang);
+  const langs = books.filter((b) => b.lang);
   const aud = books.filter((b) => b.g === g && b.kind === 'audio');
   const nBooks = books.filter((b) => b.kind !== 'audio').length;
   const top = books.filter((b) => b.kind !== 'audio').sort((a, b) => (b.dl || 0) - (a.dl || 0)).slice(0, 12);
@@ -237,16 +383,19 @@ function scrHome() {
       <blockquote>Kitob o‘qiydigan odam teran va sog‘lom fikrlaydi.</blockquote>
       <figcaption><b>Shavkat Mirziyoyev</b><span>O‘zbekiston Respublikasi Prezidenti</span></figcaption>
     </figure>
+    ${challengeCard()}
     <section class="ribbons" aria-label="Yosh bo‘limlari">
       ${GROUPS.map((x) => `<button class="rib ${x.id === g ? 'on' : ''}" data-sel="${x.id}" style="--gc:${x.color};--gs:${x.soft}"><b>${x.age}</b><span>yosh</span></button>`).join('')}
     </section>
     <section class="grp-h" style="--gc:${grp.color}">
-      <h2>${grp.title}</h2><p>${grp.sub} · ${mine.length} ta kitob${aud.length ? ' · ' + aud.length + ' ta ovozli ertak' : ''}</p>
+      <div class="grp-row"><div><h2>${grp.title}</h2><p>${grp.sub} · ${mine.length} ta kitob${aud.length ? ' · ' + aud.length + ' ta ovozli ertak' : ''}</p></div>
+      <button class="dl-btn" data-savegrp="${g}" aria-label="Bo‘limni telefonga saqlash">${I.download(20)}<span>Saqlash</span></button></div>
     </section>
     ${aud.length ? `<section class="shelf audio-shelf"><div class="shelf-h"><h2>🎧 Ovozli ertaklar</h2><span class="hint">Tinglaymiz</span></div><div class="row">${aud.map(card).join('')}</div></section>
     <section class="shelf-h only"><h2>📚 Kitoblar</h2></section>` : ''}
     <div class="grid">${mine.map(card).join('')}</div>
     ${shelf('Eng ko‘p o‘qilganlar', top)}
+    ${shelf('🌍 Ingliz va rus tilida', langs)}
     <footer class="credit">Kitoblar manbasi: Ziyouz.com kutubxonasi<br>${APP.name} ${APP.version} · Muallif: ${esc(AUTHOR.name)}</footer>
   </main>${nav('home')}`;
 }
@@ -254,13 +403,14 @@ function scrHome() {
 function scrSearch() {
   const norm = (s) => String(s).toLowerCase().replace(/[‘’ʻʼ'`]/g, '');
   const q = norm(query);
-  let res = catalog.books.filter((b) => (!qGroup || (qGroup === 'lat' ? b.latin || b.script === 'lotin' : b.g === qGroup)) && (!q || norm(b.title + ' ' + (b.author || '')).includes(q)));
+  let res = catalog.books.filter((b) => (!qGroup || (qGroup === 'en' || qGroup === 'ru' ? b.lang === qGroup : b.g === qGroup && !b.lang)) && (!q || norm(b.title + ' ' + (b.author || '')).includes(q)));
   $app.innerHTML = `<main class="page">
     <header class="bar-h"><h1>Qidirish</h1></header>
     <div class="search"><span>${I.search()}</span><input id="q" type="search" placeholder="Kitob yoki muallif nomi" value="${esc(query)}"></div>
     <div class="chips">
       <button class="chip ${!qGroup ? 'on' : ''}" data-qg="">Hammasi</button>
-      <button class="chip ${qGroup === 'lat' ? 'on' : ''}" data-qg="lat">Lotin yozuvida</button>
+      <button class="chip ${qGroup === 'en' ? 'on' : ''}" data-qg="en">Inglizcha</button>
+      <button class="chip ${qGroup === 'ru' ? 'on' : ''}" data-qg="ru">Ruscha</button>
       ${GROUPS.map((g) => `<button class="chip ${qGroup === g.id ? 'on' : ''}" data-qg="${g.id}" style="--gc:${g.color}">${g.age} yosh</button>`).join('')}
     </div>
     <p class="count">${res.length} ta kitob</p>
@@ -287,6 +437,10 @@ function scrShelf() {
       <div><b>${st.started}</b><span>boshlangan</span></div>
       <div><b>${st.done}</b><span>tugatilgan</span></div>
       <div><b>${st.pages}</b><span>sahifa</span></div>
+    </section>
+    <section class="album"><h2>Stikerlar albomim <span>${Object.keys(doneMap()).length} / ${STICKERS.length}</span></h2>
+      <div class="al-grid">${STICKERS.map((e, k) => `<i class="${k < Object.keys(doneMap()).length ? 'on' : ''}">${k < Object.keys(doneMap()).length ? e : '?'}</i>`).join('')}</div>
+      <p class="al-hint">Har bir tugatilgan kitob, tinglangan ertak va yechilgan viktorina uchun yangi stiker olasan.</p>
     </section>
     <section class="badges"><h2>Yutuqlarim</h2>
       <div class="bd-row">${badges.map(([n, l, ok]) => `<div class="bd ${ok ? 'ok' : ''}"><i>${ok ? '★' : '☆'}</i><span>${l}</span></div>`).join('')}</div>
@@ -376,9 +530,17 @@ function openBook(id) {
       <button class="btn ghost" data-a="read">Asl kitobni ochish (PDF)</button>` : `<button class="btn big" data-a="read">${p && p.page ? 'Davom ettirish' : 'O‘qishni boshlash'}</button>`}
       ${b.kind === 'text' ? '' : `<button class="btn ghost" data-a="save">${store.isSaved(b.id) ? 'Telefonda saqlangan ✓' : 'Telefonga saqlash'}</button>`}
     </div>
-    <p class="src">Manba: Ziyouz.com kutubxonasi</p>
+    <div data-quiz></div>
+    <p class="src">${b.lang === 'en' ? 'Manba: Project Gutenberg' : b.lang === 'ru' ? 'Manba: Vikiteka (ru.wikisource.org)' : 'Manba: Ziyouz.com kutubxonasi'}</p>
   </div>`;
   document.body.appendChild(sheet);
+  quizData().then((Q) => {
+    if (!Q[b.id]) return;
+    const best = (() => { try { return JSON.parse(localStorage.getItem('sahifam:quiz') || '{}')[b.id]; } catch (e) { return 0; } })();
+    const h = sheet.querySelector('[data-quiz]');
+    h.innerHTML = `<button class="quiz-btn">🧩 Viktorina — 5 savol${best ? ` <em>eng yaxshi natija: ${best}/5</em>` : ''}</button>`;
+    h.querySelector('button').onclick = () => { close(); openQuiz(b); };
+  });
   requestAnimationFrame(() => sheet.classList.add('in'));
   const close = () => { sheet.classList.remove('in'); setTimeout(() => sheet.remove(), 220); };
   sheet.onclick = (e) => { if (e.target === sheet) close(); };
@@ -403,7 +565,11 @@ function read(b) {
   markDay();
   const host = document.createElement('div');
   document.body.appendChild(host);
-  openReader(host, Object.assign({ color: G[b.g].color }, b), b.title, t, () => { host.remove(); render(); }, toast);
+  openReader(host, Object.assign({ color: G[b.g].color }, b), b.title, t, () => {
+    host.remove();
+    const p = store.progress(b.id); if (p && p.pages && p.page >= p.pages - 1) markDone(b.id, 'book');
+    render();
+  }, toast);
 }
 
 // Ovozli ertak pleyeri
@@ -416,6 +582,12 @@ function openAudio(b) {
   host.className = 'player';
   document.body.appendChild(host);
   const audio = new Audio(); audio.preload = 'metadata';
+  let sleepMin = 0, sleepT = 0;
+  const setSleep = () => {
+    sleepMin = { 0: 10, 10: 20, 20: 30, 30: 0 }[sleepMin]; clearTimeout(sleepT);
+    if (sleepMin) sleepT = setTimeout(() => { let v = 1; const f = setInterval(() => { v -= 0.1; audio.volume = Math.max(0, v); if (v <= 0) { clearInterval(f); audio.pause(); audio.volume = 1; toast('Xayrli tun! 🌙'); } }, 400); }, sleepMin * 60000);
+    const e = host.querySelector('[data-p="sleep"]'); if (e) e.textContent = '🌙 Uyqu taymeri: ' + (sleepMin ? sleepMin + ' daqiqa' : 'o‘chiq');
+  };
   let saveT = 0;
   function show() {
     const cur = list[idx]; const g = G[cur.g];
@@ -432,6 +604,7 @@ function openAudio(b) {
           <button class="pl-play" data-p="play" aria-label="Tinglash">▶</button>
           <button class="icon-btn" data-p="next" aria-label="Keyingi">${I.right(30)}</button>
         </div>
+        <button class="sleep" data-p="sleep">🌙 Uyqu taymeri: ${sleepMin ? sleepMin + ' daqiqa' : 'o‘chiq'}</button>
         <p class="pl-msg" data-p="msg"></p>
       </div>`;
     const q = (k) => host.querySelector('[data-p="' + k + '"]');
@@ -441,7 +614,8 @@ function openAudio(b) {
     q('prev').onclick = () => { if (idx > 0) { idx--; show(); audio.play().catch(() => {}); } };
     q('next').onclick = () => { if (idx < list.length - 1) { idx++; show(); audio.play().catch(() => {}); } };
     q('seek').oninput = (e) => { if (audio.duration) audio.currentTime = (e.target.value / 1000) * audio.duration; };
-    q('close').onclick = () => { audio.pause(); audio.src = ''; host.remove(); render(); };
+    q('close').onclick = () => { clearTimeout(sleepT); audio.pause(); audio.src = ''; host.remove(); render(); };
+    q('sleep').onclick = setSleep;
   }
   audio.addEventListener('play', () => { const e = host.querySelector('[data-p="play"]'); if (e) e.textContent = '❚❚'; });
   audio.addEventListener('pause', () => { const e = host.querySelector('[data-p="play"]'); if (e) e.textContent = '▶'; });
@@ -454,7 +628,7 @@ function openAudio(b) {
     if (t1) t1.textContent = fmt(audio.currentTime);
     clearTimeout(saveT); saveT = setTimeout(() => store.setAudioPos(list[idx].id, audio.currentTime), 1000);
   });
-  audio.addEventListener('ended', () => { store.setAudioPos(list[idx].id, 0); if (idx < list.length - 1) { idx++; show(); audio.play().catch(() => {}); } });
+  audio.addEventListener('ended', () => { store.setAudioPos(list[idx].id, 0); markDone(list[idx].id, 'audio'); if (idx < list.length - 1) { idx++; show(); audio.play().catch(() => {}); } });
   show();
   audio.play().catch(() => {});
 }
@@ -468,7 +642,8 @@ async function readText(b) {
   let fs = 19; try { fs = +localStorage.getItem(FKEY) || 19; } catch (e) {}
   host.innerHTML = `<div class="reader-top">
       <button class="icon-btn" data-t="close" aria-label="Orqaga">${I.back()}</button>
-      <div class="ttl"><b>${esc(b.title)}</b><span data-t="pct">${b.kind === 'text' ? 'Kitob' : 'Lotin yozuvida'}</span></div>
+      <div class="ttl"><b>${esc(b.title)}</b><span data-t="pct">${b.lang === 'en' ? 'Ingliz tilida' : b.lang === 'ru' ? 'Rus tilida' : b.kind === 'text' ? 'Kitob' : 'Lotin yozuvida'}</span></div>
+      <button class="icon-btn" data-t="night" aria-label="Tungi rejim">🌙</button>
       <button class="icon-btn" data-t="minus" aria-label="Kichikroq harf">A−</button>
       <button class="icon-btn" data-t="plus" aria-label="Kattaroq harf">A+</button>
     </div>
@@ -500,9 +675,15 @@ async function readText(b) {
   body.addEventListener('scroll', () => {
     const max = body.scrollHeight - body.clientHeight; if (max <= 0) return;
     const pc = Math.round((body.scrollTop / max) * 100);
-    host.querySelector('[data-t="pct"]').textContent = 'Lotin yozuvida · ' + pc + '%';
+    host.querySelector('[data-t="pct"]').textContent = (b.lang === 'en' ? 'Ingliz tilida' : b.lang === 'ru' ? 'Rus tilida' : 'Lotin yozuvida') + ' · ' + pc + '%';
     clearTimeout(t0); t0 = setTimeout(() => store.setProgress(b.id, { page: pc, pages: 100, mode: 'text', title: b.title }), 400);
+    if (pc >= 96) markDone(b.id, 'book');
   });
+  const NKEY = 'sahifam:night';
+  const setNight = (on) => { host.classList.toggle('night', on); try { localStorage.setItem(NKEY, on ? '1' : ''); } catch (e) {} };
+  try { setNight(!!localStorage.getItem(NKEY)); } catch (e) {}
+  host.querySelector('[data-t="night"]').onclick = () => setNight(!host.classList.contains('night'));
+  body.addEventListener('click', (e) => { const w = wordAt(e.clientX, e.clientY); if (w && w.length > 2) explain(w, e.clientX, e.clientY); });
   host.querySelector('[data-t="minus"]').onclick = () => { fs = Math.max(14, fs - 2); setFs(); };
   host.querySelector('[data-t="plus"]').onclick = () => { fs = Math.min(30, fs + 2); setFs(); };
   host.querySelector('[data-t="close"]').onclick = () => { host.remove(); render(); };
@@ -512,6 +693,11 @@ async function readText(b) {
 function bind() {
   $app.querySelectorAll('[data-go]').forEach((b) => b.onclick = () => { route = b.dataset.go; render(); window.scrollTo(0, 0); });
   $app.querySelectorAll('[data-sel]').forEach((b) => b.onclick = () => { sel = b.dataset.sel; render(); });
+  $app.querySelectorAll('[data-savegrp]').forEach((b) => b.onclick = () => saveGroup(b.dataset.savegrp));
+  $app.querySelectorAll('[data-medal]').forEach((b) => b.onclick = () => {
+    const l = LEVELS.find((x) => x.label === b.dataset.medal); const now = new Date();
+    showCert({ name: user().name, line: `${OY[now.getMonth()]} oyidagi “Yosh kitobxon” musobaqasida ${monthCount()} ta kitob va ertak bilan ${l.label.toLowerCase()} medalga sazovor bo‘lgani uchun`, medal: l, score: 0, total: 0, date: today2(), id: certId() });
+  });
 }
 
 function render() {

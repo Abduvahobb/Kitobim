@@ -231,3 +231,71 @@ h1, h2 { font-family: var(--display); font-weight: 600; margin: 0; letter-spacin
 .pl-ctl { display: flex; align-items: center; gap: 26px; margin-top: 6px; }
 .pl-play { width: 84px; height: 84px; border-radius: 50%; border: 0; background: var(--gc); color: #fff; font-size: 30px; box-shadow: 0 10px 24px -8px var(--gc); }
 .pl-msg { min-height: 1.4em; color: var(--muted); margin: 0; }
+
+/* Oylik musobaqa */
+.chal { margin: 14px 16px 0; background: var(--card); border-radius: 22px; padding: 16px 16px 14px; box-shadow: var(--sh-1); }
+.chal-h { display: flex; justify-content: space-between; align-items: baseline; }
+.chal-h b { font-family: var(--display); font-weight: 600; font-size: 19px; }
+.chal-h span { font-weight: 800; color: var(--p); }
+.chal-bar { position: relative; height: 14px; background: var(--p-l); border-radius: 8px; margin: 14px 4px 18px; }
+.chal-bar i { position: absolute; left: 0; top: 0; bottom: 0; background: linear-gradient(90deg, var(--p), #8E74F2); border-radius: 8px; }
+.chal-bar em { position: absolute; top: 50%; transform: translate(-50%, -50%); width: 28px; height: 28px; border-radius: 50%; background: #fff; border: 3px solid var(--line-2); font-style: normal; font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center; color: var(--muted); }
+.chal-bar em.on { background: var(--mc); border-color: var(--mc); color: #fff; }
+.chal p { margin: 0; font-size: 14px; color: var(--muted); }
+.chal .btn.small { height: 40px; margin-top: 10px; font-size: 14px; padding: 0 14px; }
+/* Bo'limni saqlash */
+.grp-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.dl-btn { flex-shrink: 0; border: 2px solid var(--line-2); background: #fff; border-radius: 14px; padding: 6px 10px; display: flex; align-items: center; gap: 6px; font-weight: 800; font-size: 13px; color: var(--gc); }
+/* Kitob oynasidagi viktorina tugmasi */
+.quiz-btn { width: 100%; margin-top: 10px; border: 2px dashed var(--gc); background: var(--gs); color: var(--ink); border-radius: 16px; padding: 12px; font-weight: 800; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.quiz-btn em { font-style: normal; font-size: 12px; color: var(--muted); font-weight: 700; }
+/* Viktorina */
+.quiz { position: fixed; inset: 0; z-index: 45; background: linear-gradient(180deg, var(--gs), #fff 55%); display: flex; flex-direction: column; }
+.quiz .reader-top { background: transparent; border: 0; }
+.qz-body { flex: 1; overflow: auto; padding: 8px 18px calc(24px + env(safe-area-inset-bottom)); max-width: 560px; width: 100%; margin: 0 auto; }
+.qz-body.center { text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+.qz-dots { display: flex; gap: 6px; justify-content: center; margin: 4px 0 18px; }
+.qz-dots i { width: 34px; height: 8px; border-radius: 4px; background: var(--line); }
+.qz-dots i.d { background: var(--gc); opacity: .5; } .qz-dots i.c { background: var(--gc); }
+.qz-n { margin: 0; color: var(--gc); font-weight: 800; font-size: 14px; }
+.qz-body h2 { font-size: 24px; line-height: 1.25; margin: 6px 0 18px; }
+.qz-ans { display: flex; flex-direction: column; gap: 10px; }
+.qz-a { display: flex; align-items: center; gap: 12px; text-align: left; border: 2px solid var(--line-2); background: #fff; border-radius: 18px; padding: 14px; font-weight: 700; font-size: 16px; transition: transform .1s; }
+.qz-a span { width: 32px; height: 32px; flex-shrink: 0; border-radius: 10px; background: var(--gs); color: var(--gc); font-family: var(--display); font-weight: 600; display: flex; align-items: center; justify-content: center; }
+.qz-a:active { transform: scale(.98); }
+.qz-a.ok { border-color: #1FA66A; background: #E6F7EE; } .qz-a.ok span { background: #1FA66A; color: #fff; }
+.qz-a.no { border-color: #E0475B; background: #FDECEE; } .qz-a.no span { background: #E0475B; color: #fff; }
+.qz-stars { font-size: 46px; color: var(--sun-d); letter-spacing: 4px; } .qz-stars s { text-decoration: none; color: var(--line-2); }
+.qz-body.center h2 { font-size: 40px; margin: 0; }
+.qz-body.center p { color: var(--muted); max-width: 320px; }
+.qz-body .sh-btns { width: 100%; max-width: 360px; }
+/* Sertifikat */
+.cert-sheet .cert-img { width: 100%; border-radius: 12px; box-shadow: var(--sh-1); margin-top: 26px; }
+/* Bayram oynasi (yangi stiker) */
+.celebrate { pointer-events: none; position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center; background: rgba(30,24,56,0); transition: background .2s; }
+.celebrate.in { background: rgba(30,24,56,.45); }
+.cel-card { background: #fff; border-radius: 28px; padding: 26px 30px; text-align: center; display: flex; flex-direction: column; gap: 4px; transform: scale(.6); transition: transform .25s cubic-bezier(.2,1.6,.4,1); }
+.celebrate.in .cel-card { transform: scale(1); }
+.cel-e { font-size: 76px; line-height: 1.1; }
+.cel-card b { font-family: var(--display); font-weight: 600; font-size: 22px; }
+.cel-card span { color: var(--muted); font-size: 14px; }
+/* Stikerlar albomi */
+.album { margin: 16px 16px 0; background: var(--card); border-radius: 22px; padding: 16px; box-shadow: var(--sh-1); }
+.album h2 { font-size: 20px; display: flex; justify-content: space-between; align-items: baseline; }
+.album h2 span { font-family: var(--body); font-size: 14px; color: var(--p); font-weight: 800; }
+.al-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-top: 12px; }
+.al-grid i { aspect-ratio: 1; border-radius: 14px; background: var(--bg); border: 2px dashed var(--line-2); display: flex; align-items: center; justify-content: center; font-style: normal; font-size: 24px; color: var(--line-2); font-weight: 800; }
+.al-grid i.on { background: #FFF8E6; border: 2px solid var(--sun); }
+.al-hint { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+/* Uyqu taymeri */
+.sleep { margin-top: 8px; border: 2px solid var(--line-2); background: #fff; border-radius: 999px; padding: 8px 16px; font-weight: 800; color: var(--ink); }
+/* Tungi rejim */
+.treader.night { background: #15122A; }
+.treader.night .reader-top { background: #1E1A38; border-color: #2E2950; color: #E9E5FF; }
+.treader.night .reader-top .ttl span { color: #A9A2D6; }
+.treader.night .tbody { color: #DCD6F7; }
+.treader.night .tbody p.note { background: #26214A; color: #A9A2D6; }
+/* Lug'at pufakchasi */
+.bubble { position: fixed; z-index: 70; background: var(--ink); color: #fff; border-radius: 14px; padding: 10px 12px; box-shadow: var(--sh-2); display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.35; }
+.bubble b { color: var(--sun); font-family: var(--display); font-weight: 600; font-size: 16px; }
+.cert-wrap { z-index: 80; }
