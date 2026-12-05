@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node tools/worker.mjs && vite build",
+    "build": "node tools/worker.mjs && vite build && node tools/live.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

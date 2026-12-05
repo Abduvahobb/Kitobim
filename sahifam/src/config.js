@@ -3,12 +3,13 @@ export const APP = { name: 'Sahifam', version: '1.0.0' };
 
 // Kitoblar ro'yxati ilova ichida bor (public/catalog.json). Yangi kitoblar qo'shilsa,
 // ilovani qayta o'rnatmasdan shu manzildan olinadi.
-export const REMOTE_CATALOG = 'https://cdn.jsdelivr.net/gh/Abduvahobb/Kitobim@sahifam/sahifam/public/catalog.json';
+export const REMOTE_CATALOG = 'https://cdn.jsdelivr.net/gh/Abduvahobb/Kitobim@sahifam-live/catalog.json';
+export const LIVE_CDN = 'https://cdn.jsdelivr.net/gh/Abduvahobb/Kitobim@sahifam-live';
 
 export const AUTHOR = {
   name: 'Vahobjonov Abduvahob',
   full: 'Vahobjonov Abduvahob Rustamjon o‘g‘li',
-  phone: '+998 98 007 69 56',
+  phone: '+998 91 911 10 12',
   telegram: 'Vakhobov47'
 };
 

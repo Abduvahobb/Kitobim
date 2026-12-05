@@ -191,3 +191,6 @@ h1, h2 { font-family: var(--display); font-weight: 600; margin: 0; letter-spacin
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .toast { position: fixed; left: 50%; bottom: 100px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 11px 18px; border-radius: 14px; font-size: 14px; z-index: 50; max-width: 90%; box-shadow: var(--sh-2); }
 @media (prefers-reduced-motion: reduce) { .sheet, .sheet-wrap, .btn { transition: none; } }
+
+.toast.upd { display: flex; align-items: center; gap: 12px; }
+.toast.upd button { border: 0; background: var(--sun); color: var(--ink); font-weight: 800; border-radius: 10px; padding: 6px 12px; }

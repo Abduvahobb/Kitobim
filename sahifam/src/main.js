@@ -8,7 +8,7 @@ import './style.css';
 import { store } from './store.js';
 import { I } from './icons.js';
 import { openReader, ensureSaved, esc } from './reader.js';
-import { APP, AUTHOR, GROUPS, REMOTE_CATALOG } from './config.js';
+import { APP, AUTHOR, GROUPS, REMOTE_CATALOG, LIVE_CDN } from './config.js';
 import { getJson } from './net.js';
 
 const $app = document.getElementById('app');
@@ -99,7 +99,7 @@ function cover(b, cls = '') {
   const g = G[b.g] || GROUPS[0];
   const img = coverUrl(b);
   return `<div class="cover ${cls}" style="--gc:${g.color};--gs:${g.soft}">
-    ${img ? `<img src="${img}" alt="" loading="lazy" decoding="async">` : art(b)}
+    ${img ? `<img src="${img}" alt="" loading="lazy" decoding="async" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='${LIVE_CDN}/covers/${b.id}.jpg'}">` : art(b)}
     <span class="fold"></span>
   </div>`;
 }
@@ -288,7 +288,7 @@ function scrAuthor() {
       <p>1–11-sinf darsliklari va testlar <b>Darsligim</b> ilovasida.</p>
       <a class="btn ghost" href="https://is.gd/darsligimuz" target="_blank" rel="noopener">Darsligim’ni yuklab olish</a>
     </section>
-    <footer class="credit">${APP.name} ${APP.version}</footer>
+    <footer class="credit">${APP.name} ${APP.version} · yangilanish ${APP.build || ''}</footer>
   </main>${nav('author')}`;
 }
 
@@ -379,5 +379,18 @@ $app.addEventListener('click', (e) => {
   if (b) openBook(b.dataset.book);
 });
 
+// Ilova kodi yangilanishi (qayta o'rnatmasdan): yuklovchi (tools/live.mjs) yangi kodni olib kelsa
+const LIVE = window.__LIVE || 0;
+APP.build = LIVE;
+window.addEventListener('sahifam-update', () => {
+  if (document.querySelector('.reader')) return;
+  const el = document.createElement('div'); el.className = 'toast upd';
+  el.innerHTML = 'Ilovaning yangi ko‘rinishi tayyor <button>Yangilash</button>';
+  el.querySelector('button').onclick = () => location.reload();
+  document.body.appendChild(el); setTimeout(() => el.remove(), 12000);
+});
+
 loadCatalog().then(render);
 render();
+// Shu kod muvaffaqiyatli ishga tushdi — yuklovchi buni eslab qoladi
+try { localStorage.setItem('sahifam:live-ok', String(LIVE)); } catch (e) { /* */ }

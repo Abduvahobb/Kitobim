@@ -17,6 +17,7 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - name: Veb-ilova va Android loyihasi
         run: |
+          export LIVE_VERSION=$(git log -1 --format=%ct)
           npm ci || npm install
           npm run build
           npm i --no-save --no-audit --no-fund @capacitor/core@6.2.0 @capacitor/cli@6.2.0 @capacitor/android@6.2.0 @capacitor/filesystem@6 @capacitor/share@6
@@ -103,6 +104,43 @@ jobs:
             --title "Sahifam v1.0.${{ github.run_number }}" --notes "Sahifam — 3–14 yoshli bolalar uchun kitoblar. Android: Sahifam.apk. Play Market: Sahifam.aab." \
             --latest=false --repo "$GITHUB_REPOSITORY"
     permissions: { contents: write }
+
+  live:
+    # Ilovani qayta o'rnatmasdan yangilash: kod, dizayn, matnlar va kitoblar ro'yxati jsDelivr orqali
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Qurish
+        working-directory: sahifam
+        run: |
+          export LIVE_VERSION=$(git log -1 --format=%ct)
+          npm ci || npm install
+          npm run build
+      - name: sahifam-live branchiga joylash
+        run: |
+          set -e
+          V=$(cat sahifam/dist/live-version.txt)
+          JS=$(ls sahifam/dist/assets/index-*.js); CSS=$(ls sahifam/dist/assets/index-*.css)
+          rm -rf /tmp/live && mkdir -p /tmp/live/covers
+          cp "$JS" /tmp/live/app.js
+          sed 's#url(\./#url(./assets/#g' "$CSS" > /tmp/live/app.css
+          cp sahifam/public/catalog.json /tmp/live/catalog.json
+          cp sahifam/public/covers/* /tmp/live/covers/ 2>/dev/null || true
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan live-tmp && git rm -rqf . && cp -r /tmp/live/* . 
+          git add -A && git commit -qm "Sahifam jonli yangilanish $V (fayllar)"
+          SHA=$(git rev-parse HEAD)
+          CDN="https://cdn.jsdelivr.net/gh/${GITHUB_REPOSITORY}@$SHA"
+          echo "{\"v\":$V,\"js\":\"$CDN/app.js\",\"css\":\"$CDN/app.css\"}" > live.json
+          git add live.json && git commit -qm "Sahifam jonli yangilanish $V"
+          git push -qf origin HEAD:sahifam-live
+          cat live.json
+          for f in live.json catalog.json; do curl -s "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@sahifam-live/$f" | head -c 200; echo; done
 
   emu:
     runs-on: ubuntu-latest
