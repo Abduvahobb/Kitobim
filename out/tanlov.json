@@ -11,7 +11,11 @@
 "size": 1159035,
 "magic": "%PDF-",
 "pages": 48,
-"cover": true
+"cyr": 0,
+"lat": 1104,
+"chars": 1392,
+"cover": true,
+"cpage": "c249-03.jpg"
 },
 {
 "id": "296",
@@ -24,7 +28,11 @@
 "size": 1108047,
 "magic": "%PDF-",
 "pages": 64,
-"cover": true
+"cyr": 0,
+"lat": 1472,
+"chars": 1856,
+"cover": true,
+"cpage": "c296-01.jpg"
 },
 {
 "id": "304",
@@ -37,7 +45,11 @@
 "size": 951603,
 "magic": "%PDF-",
 "pages": 24,
-"cover": true
+"cyr": 0,
+"lat": 552,
+"chars": 696,
+"cover": true,
+"cpage": "c304-01.jpg"
 },
 {
 "id": "305",
@@ -50,7 +62,11 @@
 "size": 1038450,
 "magic": "%PDF-",
 "pages": 24,
-"cover": true
+"cyr": 0,
+"lat": 552,
+"chars": 696,
+"cover": true,
+"cpage": "c305-01.jpg"
 },
 {
 "id": "306",
@@ -63,7 +79,11 @@
 "size": 1725478,
 "magic": "%PDF-",
 "pages": 96,
-"cover": true
+"cyr": 0,
+"lat": 2208,
+"chars": 2784,
+"cover": true,
+"cpage": "c306-03.jpg"
 },
 {
 "id": "307",
@@ -76,7 +96,11 @@
 "size": 1309200,
 "magic": "%PDF-",
 "pages": 64,
-"cover": true
+"cyr": 0,
+"lat": 1472,
+"chars": 1856,
+"cover": true,
+"cpage": "c307-03.jpg"
 },
 {
 "id": "308",
@@ -89,7 +113,11 @@
 "size": 1967559,
 "magic": "%PDF-",
 "pages": 144,
-"cover": true
+"cyr": 0,
+"lat": 3312,
+"chars": 4176,
+"cover": true,
+"cpage": "c308-003.jpg"
 },
 {
 "id": "285",
@@ -102,7 +130,11 @@
 "size": 843622,
 "magic": "%PDF-",
 "pages": 32,
-"cover": true
+"cyr": 0,
+"lat": 736,
+"chars": 928,
+"cover": true,
+"cpage": "c285-01.jpg"
 },
 {
 "id": "289",
@@ -115,7 +147,11 @@
 "size": 916301,
 "magic": "%PDF-",
 "pages": 32,
-"cover": true
+"cyr": 0,
+"lat": 736,
+"chars": 928,
+"cover": true,
+"cpage": "c289-02.jpg"
 },
 {
 "id": "291",
@@ -128,7 +164,11 @@
 "size": 5555785,
 "magic": "%PDF-",
 "pages": 160,
-"cover": true
+"cyr": 0,
+"lat": 3680,
+"chars": 4640,
+"cover": true,
+"cpage": "c291-002.jpg"
 },
 {
 "id": "290",
@@ -141,7 +181,11 @@
 "size": 3888773,
 "magic": "%PDF-",
 "pages": 272,
-"cover": true
+"cyr": 0,
+"lat": 6256,
+"chars": 7888,
+"cover": true,
+"cpage": "c290-003.jpg"
 },
 {
 "id": "292",
@@ -154,7 +198,11 @@
 "size": 6232128,
 "magic": "%PDF-",
 "pages": 384,
-"cover": true
+"cyr": 0,
+"lat": 8832,
+"chars": 11136,
+"cover": true,
+"cpage": "c292-002.jpg"
 },
 {
 "id": "293",
@@ -167,7 +215,11 @@
 "size": 2553944,
 "magic": "%PDF-",
 "pages": 160,
-"cover": true
+"cyr": 0,
+"lat": 3680,
+"chars": 4640,
+"cover": true,
+"cpage": "c293-001.jpg"
 },
 {
 "id": "9403",
@@ -180,7 +232,11 @@
 "size": 1132436,
 "magic": "%PDF-",
 "pages": 32,
-"cover": true
+"cyr": 0,
+"lat": 736,
+"chars": 928,
+"cover": true,
+"cpage": "c9403-01.jpg"
 },
 {
 "id": "260",
@@ -193,7 +249,11 @@
 "size": 442282,
 "magic": "%PDF-",
 "pages": 16,
-"cover": true
+"cyr": 0,
+"lat": 368,
+"chars": 464,
+"cover": true,
+"cpage": "c260-01.jpg"
 },
 {
 "id": "5887",
@@ -206,7 +266,11 @@
 "size": 649974,
 "magic": "%PDF-",
 "pages": 56,
-"cover": true
+"cyr": 0,
+"lat": 18423,
+"chars": 25900,
+"cover": true,
+"cpage": "c5887-01.jpg"
 },
 {
 "id": "11096",
@@ -219,7 +283,11 @@
 "size": 720720,
 "magic": "%PDF-",
 "pages": 24,
-"cover": true
+"cyr": 4,
+"lat": 6335,
+"chars": 10161,
+"cover": true,
+"cpage": "c11096-01.jpg"
 },
 {
 "id": "11912",
@@ -232,7 +300,11 @@
 "size": 776775,
 "magic": "%PDF-",
 "pages": 24,
-"cover": true
+"cyr": 11275,
+"lat": 552,
+"chars": 15003,
+"cover": true,
+"cpage": "c11912-03.jpg"
 },
 {
 "id": "11913",
@@ -245,7 +317,11 @@
 "size": 835864,
 "magic": "%PDF-",
 "pages": 28,
-"cover": true
+"cyr": 4758,
+"lat": 644,
+"chars": 7214,
+"cover": true,
+"cpage": "c11913-02.jpg"
 },
 {
 "id": "11914",
@@ -258,7 +334,11 @@
 "size": 4170220,
 "magic": "%PDF-",
 "pages": 20,
-"cover": true
+"cyr": 4936,
+"lat": 463,
+"chars": 7395,
+"cover": true,
+"cpage": "c11914-02.jpg"
 },
 {
 "id": "11915",
@@ -271,7 +351,11 @@
 "size": 8512696,
 "magic": "%PDF-",
 "pages": 31,
-"cover": true
+"cyr": 7839,
+"lat": 730,
+"chars": 11278,
+"cover": true,
+"cpage": "c11915-02.jpg"
 },
 {
 "id": "13672",
@@ -284,7 +368,11 @@
 "size": 1530916,
 "magic": "%PDF-",
 "pages": 95,
-"cover": true
+"cyr": 40226,
+"lat": 2188,
+"chars": 55562,
+"cover": true,
+"cpage": "c13672-01.jpg"
 },
 {
 "id": "312",
@@ -297,7 +385,11 @@
 "size": 1260480,
 "magic": "%PDF-",
 "pages": 80,
-"cover": true
+"cyr": 0,
+"lat": 1840,
+"chars": 2320,
+"cover": true,
+"cpage": "c312-03.jpg"
 },
 {
 "id": "311",
@@ -310,7 +402,11 @@
 "size": 855209,
 "magic": "%PDF-",
 "pages": 32,
-"cover": true
+"cyr": 0,
+"lat": 736,
+"chars": 928,
+"cover": true,
+"cpage": "c311-01.jpg"
 },
 {
 "id": "298",
@@ -323,7 +419,11 @@
 "size": 993010,
 "magic": "%PDF-",
 "pages": 40,
-"cover": true
+"cyr": 0,
+"lat": 920,
+"chars": 1160,
+"cover": true,
+"cpage": "c298-02.jpg"
 },
 {
 "id": "299",
@@ -336,7 +436,11 @@
 "size": 2044340,
 "magic": "%PDF-",
 "pages": 96,
-"cover": true
+"cyr": 0,
+"lat": 2208,
+"chars": 2784,
+"cover": true,
+"cpage": "c299-02.jpg"
 },
 {
 "id": "300",
@@ -349,7 +453,11 @@
 "size": 1526744,
 "magic": "%PDF-",
 "pages": 24,
-"cover": true
+"cyr": 0,
+"lat": 552,
+"chars": 696,
+"cover": true,
+"cpage": "c300-01.jpg"
 },
 {
 "id": "11100",
@@ -362,7 +470,11 @@
 "size": 1379003,
 "magic": "%PDF-",
 "pages": 56,
-"cover": true
+"cyr": 0,
+"lat": 27357,
+"chars": 41815,
+"cover": true,
+"cpage": "c11100-01.jpg"
 },
 {
 "id": "11101",
@@ -375,7 +487,11 @@
 "size": 1251783,
 "magic": "%PDF-",
 "pages": 77,
-"cover": true
+"cyr": 2,
+"lat": 43746,
+"chars": 55630,
+"cover": true,
+"cpage": "c11101-03.jpg"
 },
 {
 "id": "13988",
@@ -388,7 +504,11 @@
 "size": 956711,
 "magic": "%PDF-",
 "pages": 32,
-"cover": true
+"cyr": 10994,
+"lat": 884,
+"chars": 19504,
+"cover": true,
+"cpage": "c13988-01.jpg"
 },
 {
 "id": "294",
@@ -401,7 +521,11 @@
 "size": 3185955,
 "magic": "%PDF-",
 "pages": 144,
-"cover": true
+"cyr": 0,
+"lat": 3312,
+"chars": 4176,
+"cover": true,
+"cpage": "c294-002.jpg"
 },
 {
 "id": "295",
@@ -414,7 +538,11 @@
 "size": 4407559,
 "magic": "%PDF-",
 "pages": 208,
-"cover": true
+"cyr": 0,
+"lat": 4784,
+"chars": 6032,
+"cover": true,
+"cpage": "c295-003.jpg"
 },
 {
 "id": "5891",
@@ -427,7 +555,11 @@
 "size": 3108342,
 "magic": "%PDF-",
 "pages": 206,
-"cover": true
+"cyr": 100674,
+"lat": 4788,
+"chars": 137200,
+"cover": true,
+"cpage": "c5891-002.jpg"
 },
 {
 "id": "4296",
@@ -440,7 +572,11 @@
 "size": 1883181,
 "magic": "%PDF-",
 "pages": 20,
-"cover": true
+"cyr": 1,
+"lat": 9239,
+"chars": 12245,
+"cover": true,
+"cpage": "c4296-01.jpg"
 },
 {
 "id": "13673",
@@ -453,7 +589,11 @@
 "size": 929691,
 "magic": "%PDF-",
 "pages": 40,
-"cover": true
+"cyr": 0,
+"lat": 22169,
+"chars": 31621,
+"cover": true,
+"cpage": "c13673-02.jpg"
 },
 {
 "id": "11903",
@@ -466,7 +606,11 @@
 "size": 2304822,
 "magic": "%PDF-",
 "pages": 64,
-"cover": true
+"cyr": 55464,
+"lat": 1472,
+"chars": 71915,
+"cover": true,
+"cpage": "c11903-01.jpg"
 },
 {
 "id": "297",
@@ -479,7 +623,11 @@
 "size": 1295919,
 "magic": "%PDF-",
 "pages": 32,
-"cover": true
+"cyr": 0,
+"lat": 736,
+"chars": 928,
+"cover": true,
+"cpage": "c297-03.jpg"
 },
 {
 "id": "10799",
@@ -492,7 +640,11 @@
 "size": 2055516,
 "magic": "%PDF-",
 "pages": 96,
-"cover": true
+"cyr": 50145,
+"lat": 2219,
+"chars": 71761,
+"cover": true,
+"cpage": "c10799-01.jpg"
 },
 {
 "id": "1810",
@@ -505,7 +657,11 @@
 "size": 340552,
 "magic": "%PDF-",
 "pages": 65,
-"cover": true
+"cyr": 58863,
+"lat": 792,
+"chars": 78960,
+"cover": true,
+"cpage": "c1810-01.jpg"
 },
 {
 "id": "13987",
@@ -518,7 +674,11 @@
 "size": 2480469,
 "magic": "%PDF-",
 "pages": 144,
-"cover": true
+"cyr": 53210,
+"lat": 3815,
+"chars": 90856,
+"cover": true,
+"cpage": "c13987-003.jpg"
 },
 {
 "id": "11095",
@@ -531,7 +691,11 @@
 "size": 3537069,
 "magic": "%PDF-",
 "pages": 112,
-"cover": true
+"cyr": 0,
+"lat": 50737,
+"chars": 67438,
+"cover": true,
+"cpage": "c11095-003.jpg"
 },
 {
 "id": "12612",
@@ -544,7 +708,11 @@
 "size": 2684144,
 "magic": "%PDF-",
 "pages": 112,
-"cover": true
+"cyr": 48907,
+"lat": 2635,
+"chars": 70929,
+"cover": true,
+"cpage": "c12612-001.jpg"
 },
 {
 "id": "5888",
@@ -557,7 +725,11 @@
 "size": 13313450,
 "magic": "%PDF-",
 "pages": 320,
-"cover": true
+"cyr": 0,
+"lat": 7360,
+"chars": 9280,
+"cover": true,
+"cpage": "c5888-003.jpg"
 },
 {
 "id": "270",
@@ -570,7 +742,11 @@
 "size": 6908262,
 "magic": "%PDF-",
 "pages": 173,
-"cover": true
+"cyr": 0,
+"lat": 3979,
+"chars": 5017,
+"cover": true,
+"cpage": "c270-002.jpg"
 },
 {
 "id": "288",
@@ -583,7 +759,11 @@
 "size": 2162895,
 "magic": "%PDF-",
 "pages": 40,
-"cover": true
+"cyr": 0,
+"lat": 920,
+"chars": 1160,
+"cover": true,
+"cpage": "c288-01.jpg"
 },
 {
 "id": "301",
@@ -596,7 +776,11 @@
 "size": 196728,
 "magic": "%PDF-",
 "pages": 7,
-"cover": true
+"cyr": 19518,
+"lat": 97,
+"chars": 23852,
+"cover": true,
+"cpage": "c301-1.jpg"
 },
 {
 "id": "262",
@@ -609,7 +793,11 @@
 "size": 206568,
 "magic": "%PDF-",
 "pages": 12,
-"cover": true
+"cyr": 30497,
+"lat": 144,
+"chars": 37484,
+"cover": true,
+"cpage": "c262-01.jpg"
 },
 {
 "id": "12613",
@@ -622,7 +810,11 @@
 "size": 14701168,
 "magic": "%PDF-",
 "pages": 576,
-"cover": true
+"cyr": 1089871,
+"lat": 13322,
+"chars": 1355679,
+"cover": true,
+"cpage": "c12613-001.jpg"
 },
 {
 "id": "4949",
@@ -646,7 +838,11 @@
 "size": 749881,
 "magic": "%PDF-",
 "pages": 368,
-"cover": true
+"cyr": 0,
+"lat": 511253,
+"chars": 637995,
+"cover": true,
+"cpage": "c4299-003.jpg"
 },
 {
 "id": "1816",
@@ -659,7 +855,11 @@
 "size": 9504549,
 "magic": "%PDF-",
 "pages": 256,
-"cover": true
+"cyr": 0,
+"lat": 5888,
+"chars": 7424,
+"cover": true,
+"cpage": "c1816-002.jpg"
 },
 {
 "id": "6045",
@@ -672,7 +872,11 @@
 "size": 12902013,
 "magic": "%PDF-",
 "pages": 302,
-"cover": true
+"cyr": 0,
+"lat": 6946,
+"chars": 8758,
+"cover": true,
+"cpage": "c6045-003.jpg"
 },
 {
 "id": "6046",
@@ -685,7 +889,11 @@
 "size": 8400409,
 "magic": "%PDF-",
 "pages": 222,
-"cover": true
+"cyr": 0,
+"lat": 5106,
+"chars": 6438,
+"cover": true,
+"cpage": "c6046-002.jpg"
 },
 {
 "id": "1856",
@@ -698,7 +906,11 @@
 "size": 10712978,
 "magic": "%PDF-",
 "pages": 325,
-"cover": true
+"cyr": 0,
+"lat": 7475,
+"chars": 9425,
+"cover": true,
+"cpage": "c1856-001.jpg"
 },
 {
 "id": "9427",
@@ -711,7 +923,11 @@
 "size": 6118666,
 "magic": "%PDF-",
 "pages": 190,
-"cover": true
+"cyr": 297446,
+"lat": 7309,
+"chars": 416885,
+"cover": true,
+"cpage": "c9427-003.jpg"
 },
 {
 "id": "6047",
@@ -724,7 +940,11 @@
 "size": 6415681,
 "magic": "%PDF-",
 "pages": 160,
-"cover": true
+"cyr": 0,
+"lat": 3680,
+"chars": 4640,
+"cover": true,
+"cpage": "c6047-002.jpg"
 },
 {
 "id": "2841",
@@ -737,7 +957,11 @@
 "size": 4008710,
 "magic": "%PDF-",
 "pages": 96,
-"cover": true
+"cyr": 0,
+"lat": 2208,
+"chars": 2784,
+"cover": true,
+"cpage": "c2841-02.jpg"
 },
 {
 "id": "9426",
@@ -750,7 +974,11 @@
 "size": 4320315,
 "magic": "%PDF-",
 "pages": 224,
-"cover": true
+"cyr": 37,
+"lat": 260137,
+"chars": 373809,
+"cover": true,
+"cpage": "c9426-003.jpg"
 },
 {
 "id": "11919",
@@ -763,7 +991,11 @@
 "size": 11381577,
 "magic": "%PDF-",
 "pages": 304,
-"cover": true
+"cyr": 462518,
+"lat": 7129,
+"chars": 588134,
+"cover": true,
+"cpage": "c11919-002.jpg"
 },
 {
 "id": "13468",
@@ -776,7 +1008,11 @@
 "size": 3662921,
 "magic": "%PDF-",
 "pages": 126,
-"cover": true
+"cyr": 169389,
+"lat": 2908,
+"chars": 216331,
+"cover": true,
+"cpage": "c13468-001.jpg"
 },
 {
 "id": "5948",
@@ -789,7 +1025,11 @@
 "size": 10967998,
 "magic": "%PDF-",
 "pages": 296,
-"cover": true
+"cyr": 0,
+"lat": 6808,
+"chars": 8584,
+"cover": true,
+"cpage": "c5948-003.jpg"
 },
 {
 "id": "2840",
@@ -802,7 +1042,11 @@
 "size": 15713402,
 "magic": "%PDF-",
 "pages": 327,
-"cover": true
+"cyr": 0,
+"lat": 7521,
+"chars": 9483,
+"cover": true,
+"cpage": "c2840-001.jpg"
 },
 {
 "id": "10798",
@@ -815,7 +1059,11 @@
 "size": 11262720,
 "magic": "%PDF-",
 "pages": 294,
-"cover": true
+"cyr": 438493,
+"lat": 6776,
+"chars": 546045,
+"cover": true,
+"cpage": "c10798-001.jpg"
 },
 {
 "id": "4322",
@@ -828,7 +1076,11 @@
 "size": 1926087,
 "magic": "%PDF-",
 "pages": 52,
-"cover": true
+"cyr": 0,
+"lat": 1196,
+"chars": 1508,
+"cover": true,
+"cpage": "c4322-03.jpg"
 },
 {
 "id": "280",
@@ -841,7 +1093,11 @@
 "size": 170952,
 "magic": "%PDF-",
 "pages": 5,
-"cover": true
+"cyr": 10605,
+"lat": 75,
+"chars": 13399,
+"cover": true,
+"cpage": "c280-1.jpg"
 },
 {
 "id": "4947",
@@ -854,7 +1110,11 @@
 "size": 277675,
 "magic": "%PDF-",
 "pages": 27,
-"cover": true
+"cyr": 297,
+"lat": 34327,
+"chars": 42898,
+"cover": true,
+"cpage": "c4947-01.jpg"
 },
 {
 "id": "13280",
@@ -867,7 +1127,11 @@
 "size": 6503264,
 "magic": "%PDF-",
 "pages": 208,
-"cover": true
+"cyr": 292212,
+"lat": 4794,
+"chars": 373730,
+"cover": true,
+"cpage": "c13280-003.jpg"
 },
 {
 "id": "2869",
@@ -880,7 +1144,11 @@
 "size": 2561738,
 "magic": "%PDF-",
 "pages": 176,
-"cover": true
+"cyr": 0,
+"lat": 4048,
+"chars": 5104,
+"cover": true,
+"cpage": "c2869-002.jpg"
 },
 {
 "id": "2868",
@@ -893,7 +1161,11 @@
 "size": 1506700,
 "magic": "%PDF-",
 "pages": 64,
-"cover": true
+"cyr": 0,
+"lat": 1472,
+"chars": 1856,
+"cover": true,
+"cpage": "c2868-03.jpg"
 },
 {
 "id": "2851",
@@ -906,7 +1178,11 @@
 "size": 2744982,
 "magic": "%PDF-",
 "pages": 132,
-"cover": true
+"cyr": 0,
+"lat": 3036,
+"chars": 3828,
+"cover": true,
+"cpage": "c2851-002.jpg"
 },
 {
 "id": "1777",
@@ -919,7 +1195,11 @@
 "size": 8559696,
 "magic": "%PDF-",
 "pages": 249,
-"cover": true
+"cyr": 0,
+"lat": 5727,
+"chars": 7221,
+"cover": true,
+"cpage": "c1777-002.jpg"
 },
 {
 "id": "1592",
@@ -932,7 +1212,11 @@
 "size": 13115028,
 "magic": "%PDF-",
 "pages": 464,
-"cover": true
+"cyr": 0,
+"lat": 10672,
+"chars": 13456,
+"cover": true,
+"cpage": "c1592-003.jpg"
 },
 {
 "id": "12827",
@@ -945,7 +1229,11 @@
 "size": 2176255,
 "magic": "%PDF-",
 "pages": 64,
-"cover": true
+"cyr": 53915,
+"lat": 1475,
+"chars": 68378,
+"cover": true,
+"cpage": "c12827-03.jpg"
 },
 {
 "id": "4291",
@@ -958,7 +1246,11 @@
 "size": 3671761,
 "magic": "%PDF-",
 "pages": 294,
-"cover": true
+"cyr": 469988,
+"lat": 6863,
+"chars": 585156,
+"cover": true,
+"cpage": "c4291-001.jpg"
 },
 {
 "id": "4297",
@@ -971,7 +1263,11 @@
 "size": 3965623,
 "magic": "%PDF-",
 "pages": 118,
-"cover": true
+"cyr": 493,
+"lat": 99542,
+"chars": 129833,
+"cover": true,
+"cpage": "c4297-001.jpg"
 },
 {
 "id": "254",
@@ -984,7 +1280,11 @@
 "size": 711250,
 "magic": "%PDF-",
 "pages": 97,
-"cover": true
+"cyr": 186130,
+"lat": 1164,
+"chars": 228812,
+"cover": true,
+"cpage": "c254-01.jpg"
 },
 {
 "id": "256",
@@ -997,7 +1297,11 @@
 "size": 251064,
 "magic": "%PDF-",
 "pages": 43,
-"cover": true
+"cyr": 24189,
+"lat": 516,
+"chars": 31454,
+"cover": true,
+"cpage": "c256-01.jpg"
 },
 {
 "id": "253",
@@ -1010,7 +1314,11 @@
 "size": 316016,
 "magic": "%PDF-",
 "pages": 23,
-"cover": true
+"cyr": 59594,
+"lat": 277,
+"chars": 72892,
+"cover": true,
+"cpage": "c253-01.jpg"
 },
 {
 "id": "13682",
@@ -1023,7 +1331,11 @@
 "size": 2994722,
 "magic": "%PDF-",
 "pages": 111,
-"cover": true
+"cyr": 155384,
+"lat": 2561,
+"chars": 197156,
+"cover": true,
+"cpage": "c13682-003.jpg"
 },
 {
 "id": "10902",
@@ -1036,7 +1348,11 @@
 "size": 4339972,
 "magic": "%PDF-",
 "pages": 152,
-"cover": true
+"cyr": 149997,
+"lat": 3510,
+"chars": 192516,
+"cover": true,
+"cpage": "c10902-003.jpg"
 },
 {
 "id": "2851",
@@ -1049,7 +1365,28 @@
 "size": 2744982,
 "magic": "%PDF-",
 "pages": 132,
-"cover": true
+"cyr": 0,
+"lat": 3036,
+"chars": 3828,
+"cover": true,
+"cpage": "c2851-002.jpg"
+},
+{
+"id": "10909",
+"g": "e57",
+"title": "Akram Aylisli. Madina amma ertaklari (qissalar)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=10909:akram-aylisli-madina-amma-ertaklari-qissalar",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Akram%20Aylisli.%20Madina%20amma%20ertaklari%20(qissalar).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 8576128,
+"magic": "%PDF-",
+"pages": 192,
+"cyr": 302146,
+"lat": 4417,
+"chars": 372764,
+"cover": true,
+"cpage": "c10909-003.jpg"
 },
 {
 "id": "11093",
@@ -1062,7 +1399,11 @@
 "size": 2930730,
 "magic": "%PDF-",
 "pages": 104,
-"cover": true
+"cyr": 0,
+"lat": 95358,
+"chars": 138551,
+"cover": true,
+"cpage": "c11093-001.jpg"
 },
 {
 "id": "13741",
@@ -1075,7 +1416,11 @@
 "size": 2392814,
 "magic": "%PDF-",
 "pages": 64,
-"cover": true
+"cyr": 6,
+"lat": 63401,
+"chars": 81165,
+"cover": true,
+"cpage": "c13741-01.jpg"
 },
 {
 "id": "11094",
@@ -1088,7 +1433,11 @@
 "size": 3713390,
 "magic": "%PDF-",
 "pages": 240,
-"cover": true
+"cyr": 0,
+"lat": 123681,
+"chars": 184783,
+"cover": true,
+"cpage": "c11094-001.jpg"
 },
 {
 "id": "9402",
@@ -1101,7 +1450,11 @@
 "size": 2041316,
 "magic": "%PDF-",
 "pages": 76,
-"cover": true
+"cyr": 0,
+"lat": 1748,
+"chars": 2204,
+"cover": true,
+"cpage": "c9402-01.jpg"
 },
 {
 "id": "4290",
@@ -1114,7 +1467,11 @@
 "size": 746802,
 "magic": "%PDF-",
 "pages": 48,
-"cover": true
+"cyr": 0,
+"lat": 58532,
+"chars": 73876,
+"cover": true,
+"cpage": "c4290-03.jpg"
 },
 {
 "id": "4292",
@@ -1127,7 +1484,11 @@
 "size": 1817330,
 "magic": "%PDF-",
 "pages": 32,
-"cover": true
+"cyr": 17515,
+"lat": 737,
+"chars": 26265,
+"cover": true,
+"cpage": "c4292-01.jpg"
 },
 {
 "id": "4294",
@@ -1140,7 +1501,11 @@
 "size": 1712755,
 "magic": "%PDF-",
 "pages": 229,
-"cover": true
+"cyr": 95801,
+"lat": 5352,
+"chars": 127946,
+"cover": true,
+"cpage": "c4294-001.jpg"
 },
 {
 "id": "4295",
@@ -1153,7 +1518,11 @@
 "size": 1278969,
 "magic": "%PDF-",
 "pages": 130,
-"cover": true
+"cyr": 50016,
+"lat": 2995,
+"chars": 78228,
+"cover": true,
+"cpage": "c4295-001.jpg"
 },
 {
 "id": "252",
@@ -1166,7 +1535,11 @@
 "size": 2169814,
 "magic": "%PDF-",
 "pages": 56,
-"cover": true
+"cyr": 0,
+"lat": 1288,
+"chars": 1624,
+"cover": true,
+"cpage": "c252-01.jpg"
 },
 {
 "id": "255",
@@ -1179,7 +1552,11 @@
 "size": 654233,
 "magic": "%PDF-",
 "pages": 68,
-"cover": true
+"cyr": 172682,
+"lat": 819,
+"chars": 211415,
+"cover": true,
+"cpage": "c255-01.jpg"
 },
 {
 "id": "4298",
@@ -1192,7 +1569,11 @@
 "size": 1476819,
 "magic": "%PDF-",
 "pages": 39,
-"cover": true
+"cyr": 14716,
+"lat": 917,
+"chars": 21373,
+"cover": true,
+"cpage": "c4298-01.jpg"
 },
 {
 "id": "257",
@@ -1205,7 +1586,11 @@
 "size": 9766516,
 "magic": "%PDF-",
 "pages": 226,
-"cover": true
+"cyr": 0,
+"lat": 5198,
+"chars": 6554,
+"cover": true,
+"cpage": "c257-003.jpg"
 },
 {
 "id": "259",
@@ -1218,7 +1603,11 @@
 "size": 114387,
 "magic": "%PDF-",
 "pages": 11,
-"cover": true
+"cyr": 15836,
+"lat": 134,
+"chars": 19327,
+"cover": true,
+"cpage": "c259-01.jpg"
 },
 {
 "id": "263",
@@ -1231,7 +1620,11 @@
 "size": 2350670,
 "magic": "%PDF-",
 "pages": 56,
-"cover": true
+"cyr": 0,
+"lat": 1288,
+"chars": 1624,
+"cover": true,
+"cpage": "c263-03.jpg"
 },
 {
 "id": "264",
@@ -1244,7 +1637,11 @@
 "size": 4383293,
 "magic": "%PDF-",
 "pages": 90,
-"cover": true
+"cyr": 0,
+"lat": 2070,
+"chars": 2610,
+"cover": true,
+"cpage": "c264-03.jpg"
 },
 {
 "id": "265",
@@ -1257,7 +1654,11 @@
 "size": 3786067,
 "magic": "%PDF-",
 "pages": 82,
-"cover": true
+"cyr": 0,
+"lat": 1886,
+"chars": 2378,
+"cover": true,
+"cpage": "c265-01.jpg"
 },
 {
 "id": "266",
@@ -1270,7 +1671,11 @@
 "size": 3613260,
 "magic": "%PDF-",
 "pages": 78,
-"cover": true
+"cyr": 0,
+"lat": 1794,
+"chars": 2262,
+"cover": true,
+"cpage": "c266-02.jpg"
 },
 {
 "id": "269",
@@ -1283,7 +1688,11 @@
 "size": 4683011,
 "magic": "%PDF-",
 "pages": 240,
-"cover": true
+"cyr": 0,
+"lat": 5520,
+"chars": 6960,
+"cover": true,
+"cpage": "c269-002.jpg"
 },
 {
 "id": "272",
@@ -1296,7 +1705,11 @@
 "size": 1004547,
 "magic": "%PDF-",
 "pages": 24,
-"cover": true
+"cyr": 0,
+"lat": 552,
+"chars": 696,
+"cover": true,
+"cpage": "c272-03.jpg"
 },
 {
 "id": "277",
@@ -1309,7 +1722,11 @@
 "size": 6058190,
 "magic": "%PDF-",
 "pages": 207,
-"cover": true
+"cyr": 0,
+"lat": 4761,
+"chars": 6003,
+"cover": true,
+"cpage": "c277-001.jpg"
 },
 {
 "id": "13279",
@@ -1322,7 +1739,11 @@
 "size": 9946425,
 "magic": "%PDF-",
 "pages": 303,
-"cover": true
+"cyr": 426844,
+"lat": 6988,
+"chars": 536789,
+"cover": true,
+"cpage": "c13279-001.jpg"
 },
 {
 "id": "11905",
@@ -1335,7 +1756,11 @@
 "size": 2131567,
 "magic": "%PDF-",
 "pages": 42,
-"cover": true
+"cyr": 39900,
+"lat": 969,
+"chars": 52350,
+"cover": true,
+"cpage": "c11905-03.jpg"
 },
 {
 "id": "11907",
@@ -1348,7 +1773,11 @@
 "size": 2190158,
 "magic": "%PDF-",
 "pages": 56,
-"cover": true
+"cyr": 52496,
+"lat": 1289,
+"chars": 67821,
+"cover": true,
+"cpage": "c11907-03.jpg"
 },
 {
 "id": "278",
@@ -1361,7 +1790,11 @@
 "size": 5748460,
 "magic": "%PDF-",
 "pages": 216,
-"cover": true
+"cyr": 0,
+"lat": 4968,
+"chars": 6264,
+"cover": true,
+"cpage": "c278-003.jpg"
 },
 {
 "id": "11909",
@@ -1374,7 +1807,11 @@
 "size": 3012739,
 "magic": "%PDF-",
 "pages": 72,
-"cover": true
+"cyr": 83629,
+"lat": 1657,
+"chars": 107287,
+"cover": true,
+"cpage": "c11909-03.jpg"
 },
 {
 "id": "279",
@@ -1387,7 +1824,11 @@
 "size": 499489,
 "magic": "%PDF-",
 "pages": 50,
-"cover": true
+"cyr": 138711,
+"lat": 629,
+"chars": 167446,
+"cover": true,
+"cpage": "c279-01.jpg"
 },
 {
 "id": "282",
@@ -1400,7 +1841,11 @@
 "size": 4685710,
 "magic": "%PDF-",
 "pages": 110,
-"cover": true
+"cyr": 0,
+"lat": 2530,
+"chars": 3190,
+"cover": true,
+"cpage": "c282-003.jpg"
 },
 {
 "id": "5889",
@@ -1413,7 +1858,11 @@
 "size": 2384487,
 "magic": "%PDF-",
 "pages": 24,
-"cover": true
+"cyr": 0,
+"lat": 12155,
+"chars": 16008,
+"cover": true,
+"cpage": "c5889-03.jpg"
 },
 {
 "id": "11098",
@@ -1426,7 +1875,11 @@
 "size": 3689181,
 "magic": "%PDF-",
 "pages": 112,
-"cover": true
+"cyr": 0,
+"lat": 175482,
+"chars": 222807,
+"cover": true,
+"cpage": "c11098-003.jpg"
 },
 {
 "id": "4948",
@@ -1439,7 +1892,11 @@
 "size": 1478222,
 "magic": "%PDF-",
 "pages": 21,
-"cover": true
+"cyr": 0,
+"lat": 483,
+"chars": 609,
+"cover": true,
+"cpage": "c4948-01.jpg"
 },
 {
 "id": "5890",
@@ -1452,7 +1909,11 @@
 "size": 928562,
 "magic": "%PDF-",
 "pages": 40,
-"cover": true
+"cyr": 16476,
+"lat": 924,
+"chars": 23659,
+"cover": true,
+"cpage": "c5890-01.jpg"
 },
 {
 "id": "283",
@@ -1465,7 +1926,11 @@
 "size": 199794,
 "magic": "%PDF-",
 "pages": 21,
-"cover": true
+"cyr": 31600,
+"lat": 502,
+"chars": 39133,
+"cover": true,
+"cpage": "c283-01.jpg"
 },
 {
 "id": "284",
@@ -1478,7 +1943,11 @@
 "size": 480254,
 "magic": "%PDF-",
 "pages": 74,
-"cover": true
+"cyr": 110410,
+"lat": 1742,
+"chars": 137176,
+"cover": true,
+"cpage": "c284-01.jpg"
 },
 {
 "id": "11099",
@@ -1491,7 +1960,11 @@
 "size": 4611315,
 "magic": "%PDF-",
 "pages": 156,
-"cover": true
+"cyr": 0,
+"lat": 174574,
+"chars": 218523,
+"cover": true,
+"cpage": "c11099-001.jpg"
 },
 {
 "id": "13785",
@@ -1504,7 +1977,11 @@
 "size": 12071308,
 "magic": "%PDF-",
 "pages": 304,
-"cover": true
+"cyr": 542405,
+"lat": 17,
+"chars": 666000,
+"cover": true,
+"cpage": "c13785-003.jpg"
 },
 {
 "id": "286",
@@ -1517,7 +1994,11 @@
 "size": 6527099,
 "magic": "%PDF-",
 "pages": 185,
-"cover": true
+"cyr": 0,
+"lat": 4255,
+"chars": 5365,
+"cover": true,
+"cpage": "c286-001.jpg"
 },
 {
 "id": "287",
@@ -1530,7 +2011,11 @@
 "size": 3548588,
 "magic": "%PDF-",
 "pages": 108,
-"cover": true
+"cyr": 0,
+"lat": 2484,
+"chars": 3132,
+"cover": true,
+"cpage": "c287-001.jpg"
 },
 {
 "id": "12614",
@@ -1543,7 +2028,11 @@
 "size": 7078675,
 "magic": "%PDF-",
 "pages": 224,
-"cover": true
+"cyr": 314280,
+"lat": 5163,
+"chars": 397761,
+"cover": true,
+"cpage": "c12614-002.jpg"
 },
 {
 "id": "13281",
@@ -1556,7 +2045,11 @@
 "size": 6581678,
 "magic": "%PDF-",
 "pages": 192,
-"cover": true
+"cyr": 286540,
+"lat": 4483,
+"chars": 362335,
+"cover": true,
+"cpage": "c13281-002.jpg"
 },
 {
 "id": "303",
@@ -1569,7 +2062,11 @@
 "size": 4067810,
 "magic": "%PDF-",
 "pages": 132,
-"cover": true
+"cyr": 0,
+"lat": 3036,
+"chars": 3828,
+"cover": true,
+"cpage": "c303-001.jpg"
 },
 {
 "id": "5892",
@@ -1582,7 +2079,11 @@
 "size": 5715876,
 "magic": "%PDF-",
 "pages": 176,
-"cover": true
+"cyr": 0,
+"lat": 4048,
+"chars": 5104,
+"cover": true,
+"cpage": "c5892-003.jpg"
 },
 {
 "id": "309",
@@ -1595,7 +2096,11 @@
 "size": 2489687,
 "magic": "%PDF-",
 "pages": 144,
-"cover": true
+"cyr": 0,
+"lat": 3312,
+"chars": 4176,
+"cover": true,
+"cpage": "c309-003.jpg"
 },
 {
 "id": "310",
@@ -1608,7 +2113,11 @@
 "size": 3600605,
 "magic": "%PDF-",
 "pages": 192,
-"cover": true
+"cyr": 0,
+"lat": 4416,
+"chars": 5568,
+"cover": true,
+"cpage": "c310-003.jpg"
 },
 {
 "id": "313",
@@ -1621,7 +2130,11 @@
 "size": 5131613,
 "magic": "%PDF-",
 "pages": 109,
-"cover": true
+"cyr": 0,
+"lat": 2507,
+"chars": 3161,
+"cover": true,
+"cpage": "c313-001.jpg"
 },
 {
 "id": "315",
@@ -1634,7 +2147,11 @@
 "size": 5515142,
 "magic": "%PDF-",
 "pages": 160,
-"cover": true
+"cyr": 0,
+"lat": 3680,
+"chars": 4640,
+"cover": true,
+"cpage": "c315-003.jpg"
 },
 {
 "id": "316",
@@ -1647,7 +2164,11 @@
 "size": 4752597,
 "magic": "%PDF-",
 "pages": 168,
-"cover": true
+"cyr": 0,
+"lat": 3864,
+"chars": 4872,
+"cover": true,
+"cpage": "c316-003.jpg"
 },
 {
 "id": "317",
@@ -1660,7 +2181,11 @@
 "size": 4710434,
 "magic": "%PDF-",
 "pages": 156,
-"cover": true
+"cyr": 0,
+"lat": 3588,
+"chars": 4524,
+"cover": true,
+"cpage": "c317-003.jpg"
 },
 {
 "id": "318",
@@ -1673,7 +2198,11 @@
 "size": 1013868,
 "magic": "%PDF-",
 "pages": 197,
-"cover": true
+"cyr": 293093,
+"lat": 4659,
+"chars": 362421,
+"cover": true,
+"cpage": "c318-001.jpg"
 },
 {
 "id": "320",
@@ -1686,7 +2215,11 @@
 "size": 12084565,
 "magic": "%PDF-",
 "pages": 288,
-"cover": true
+"cyr": 0,
+"lat": 6624,
+"chars": 8352,
+"cover": true,
+"cpage": "c320-003.jpg"
 },
 {
 "id": "5893",
@@ -1699,7 +2232,11 @@
 "size": 1789970,
 "magic": "%PDF-",
 "pages": 80,
-"cover": true
+"cyr": 80954,
+"lat": 1848,
+"chars": 103281,
+"cover": true,
+"cpage": "c5893-01.jpg"
 },
 {
 "id": "13263",
@@ -1712,7 +2249,11 @@
 "size": 1002141,
 "magic": "%PDF-",
 "pages": 32,
-"cover": true
+"cyr": 16996,
+"lat": 741,
+"chars": 23802,
+"cover": true,
+"cpage": "c13263-03.jpg"
 },
 {
 "id": "321",
@@ -1725,7 +2266,11 @@
 "size": 3975234,
 "magic": "%PDF-",
 "pages": 112,
-"cover": true
+"cyr": 0,
+"lat": 2576,
+"chars": 3248,
+"cover": true,
+"cpage": "c321-002.jpg"
 },
 {
 "id": "322",
@@ -1738,7 +2283,11 @@
 "size": 207032,
 "magic": "%PDF-",
 "pages": 14,
-"cover": true
+"cyr": 40703,
+"lat": 195,
+"chars": 49212,
+"cover": true,
+"cpage": "c322-01.jpg"
 },
 {
 "id": "5894",
@@ -1751,7 +2300,11 @@
 "size": 4078015,
 "magic": "%PDF-",
 "pages": 88,
-"cover": true
+"cyr": 0,
+"lat": 2024,
+"chars": 2552,
+"cover": true,
+"cpage": "c5894-03.jpg"
 },
 {
 "id": "11097",
@@ -1764,7 +2317,11 @@
 "size": 1169103,
 "magic": "%PDF-",
 "pages": 64,
-"cover": true
+"cyr": 22,
+"lat": 37656,
+"chars": 48610,
+"cover": true,
+"cpage": "c11097-02.jpg"
 },
 {
 "id": "13278",
@@ -1777,7 +2334,11 @@
 "size": 4992924,
 "magic": "%PDF-",
 "pages": 143,
-"cover": true
+"cyr": 184134,
+"lat": 3296,
+"chars": 233851,
+"cover": true,
+"cpage": "c13278-001.jpg"
 },
 {
 "id": "261",
@@ -1790,7 +2351,11 @@
 "size": 362848,
 "magic": "%PDF-",
 "pages": 35,
-"cover": true
+"cyr": 86965,
+"lat": 468,
+"chars": 108903,
+"cover": true,
+"cpage": "c261-01.jpg"
 },
 {
 "id": "13730",
@@ -1803,7 +2368,11 @@
 "size": 13162321,
 "magic": "%PDF-",
 "pages": 368,
-"cover": true
+"cyr": 608769,
+"lat": 8802,
+"chars": 759629,
+"cover": true,
+"cpage": "c13730-003.jpg"
 },
 {
 "id": "3997",
@@ -1816,7 +2385,11 @@
 "size": 2769250,
 "magic": "%PDF-",
 "pages": 80,
-"cover": true
+"cyr": 0,
+"lat": 1840,
+"chars": 2320,
+"cover": true,
+"cpage": "c3997-03.jpg"
 },
 {
 "id": "11125",
@@ -1829,7 +2402,11 @@
 "size": 4251447,
 "magic": "%PDF-",
 "pages": 164,
-"cover": true
+"cyr": 7,
+"lat": 234245,
+"chars": 293894,
+"cover": true,
+"cpage": "c11125-003.jpg"
 },
 {
 "id": "13935",
@@ -1842,7 +2419,11 @@
 "size": 14789768,
 "magic": "%PDF-",
 "pages": 157,
-"cover": true
+"cyr": 115312,
+"lat": 3842,
+"chars": 148472,
+"cover": true,
+"cpage": "c13935-001.jpg"
 },
 {
 "id": "3958",
@@ -1855,7 +2436,11 @@
 "size": 6409612,
 "magic": "%PDF-",
 "pages": 156,
-"cover": true
+"cyr": 0,
+"lat": 3588,
+"chars": 4524,
+"cover": true,
+"cpage": "c3958-002.jpg"
 },
 {
 "id": "11900",
@@ -1868,7 +2453,11 @@
 "size": 628575,
 "magic": "%PDF-",
 "pages": 16,
-"cover": true
+"cyr": 0,
+"lat": 6350,
+"chars": 8703,
+"cover": true,
+"cpage": "c11900-02.jpg"
 },
 {
 "id": "7553",
@@ -1881,7 +2470,11 @@
 "size": 1649883,
 "magic": "%PDF-",
 "pages": 24,
-"cover": true
+"cyr": 147,
+"lat": 11103,
+"chars": 16008,
+"cover": true,
+"cpage": "c7553-03.jpg"
 },
 {
 "id": "302",
@@ -1905,7 +2498,11 @@
 "size": 3151222,
 "magic": "%PDF-",
 "pages": 104,
-"cover": true
+"cyr": 0,
+"lat": 119181,
+"chars": 151011,
+"cover": true,
+"cpage": "c11356-003.jpg"
 },
 {
 "id": "417",
@@ -1918,7 +2515,11 @@
 "size": 291932,
 "magic": "%PDF-",
 "pages": 23,
-"cover": true
+"cyr": 60983,
+"lat": 288,
+"chars": 75688,
+"cover": true,
+"cpage": "c417-01.jpg"
 },
 {
 "id": "13937",
@@ -1931,7 +2532,11 @@
 "size": 5716727,
 "magic": "%PDF-",
 "pages": 118,
-"cover": true
+"cyr": 133092,
+"lat": 2823,
+"chars": 166672,
+"cover": true,
+"cpage": "c13937-003.jpg"
 },
 {
 "id": "9373",
@@ -1944,7 +2549,11 @@
 "size": 4069988,
 "magic": "%PDF-",
 "pages": 94,
-"cover": true
+"cyr": 0,
+"lat": 2162,
+"chars": 2726,
+"cover": true,
+"cpage": "c9373-02.jpg"
 },
 {
 "id": "4057",
@@ -1957,7 +2566,79 @@
 "size": 6675505,
 "magic": "%PDF-",
 "pages": 159,
-"cover": true
+"cyr": 0,
+"lat": 3657,
+"chars": 4611,
+"cover": true,
+"cpage": "c4057-003.jpg"
+},
+{
+"id": "3971",
+"g": "h710",
+"title": "Axiyor Hakimov. Poyga (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=3971:axiyor-hakimov-poyga-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Axiyor%20Hakimov.%20Poyga%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 4655302,
+"magic": "%PDF-",
+"pages": 106,
+"cyr": 0,
+"lat": 2438,
+"chars": 3074,
+"cover": true,
+"cpage": "c3971-001.jpg"
+},
+{
+"id": "3973",
+"g": "h710",
+"title": "Axiyor Hakimov. Shu'la (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=3973:axiyor-hakimov-shu-la-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Axiyor%20Hakimov.%20Shu'la%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 4158069,
+"magic": "%PDF-",
+"pages": 95,
+"cyr": 0,
+"lat": 2185,
+"chars": 2755,
+"cover": true,
+"cpage": "c3973-01.jpg"
+},
+{
+"id": "4097",
+"g": "h710",
+"title": "Nodar Dumbadze. Kukaracha (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=4097:nodar-dumbadze-kukaracha-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Nodar%20Dumbadze.%20Kukaracha%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 2969685,
+"magic": "%PDF-",
+"pages": 69,
+"cyr": 0,
+"lat": 1587,
+"chars": 2001,
+"cover": true,
+"cpage": "c4097-01.jpg"
+},
+{
+"id": "3970",
+"g": "h710",
+"title": "Axiyor Hakimov. Oqsoq bo'ri (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=3970:axiyor-hakimov-oqsoq-bo-ri-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Axiyor%20Hakimov.%20Oqsoq%20bo'ri%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 5975370,
+"magic": "%PDF-",
+"pages": 139,
+"cyr": 0,
+"lat": 3197,
+"chars": 4031,
+"cover": true,
+"cpage": "c3970-003.jpg"
 },
 {
 "id": "5886",
@@ -1970,7 +2651,11 @@
 "size": 9756195,
 "magic": "%PDF-",
 "pages": 273,
-"cover": true
+"cyr": 0,
+"lat": 6279,
+"chars": 7917,
+"cover": true,
+"cpage": "c5886-003.jpg"
 },
 {
 "id": "250",
@@ -1983,7 +2668,11 @@
 "size": 6307495,
 "magic": "%PDF-",
 "pages": 168,
-"cover": true
+"cyr": 0,
+"lat": 3864,
+"chars": 4872,
+"cover": true,
+"cpage": "c250-003.jpg"
 },
 {
 "id": "251",
@@ -1996,7 +2685,11 @@
 "size": 2374518,
 "magic": "%PDF-",
 "pages": 60,
-"cover": true
+"cyr": 0,
+"lat": 1380,
+"chars": 1740,
+"cover": true,
+"cpage": "c251-02.jpg"
 },
 {
 "id": "258",
@@ -2009,7 +2702,11 @@
 "size": 658047,
 "magic": "%PDF-",
 "pages": 78,
-"cover": true
+"cyr": 190747,
+"lat": 995,
+"chars": 237363,
+"cover": true,
+"cpage": "c258-01.jpg"
 },
 {
 "id": "267",
@@ -2022,7 +2719,11 @@
 "size": 10980364,
 "magic": "%PDF-",
 "pages": 256,
-"cover": true
+"cyr": 0,
+"lat": 5888,
+"chars": 7424,
+"cover": true,
+"cpage": "c267-002.jpg"
 },
 {
 "id": "268",
@@ -2035,7 +2736,11 @@
 "size": 3553951,
 "magic": "%PDF-",
 "pages": 68,
-"cover": true
+"cyr": 0,
+"lat": 1564,
+"chars": 1972,
+"cover": true,
+"cpage": "c268-03.jpg"
 },
 {
 "id": "271",
@@ -2048,7 +2753,11 @@
 "size": 2441298,
 "magic": "%PDF-",
 "pages": 80,
-"cover": true
+"cyr": 0,
+"lat": 0,
+"chars": 80,
+"cover": true,
+"cpage": "c271-01.jpg"
 },
 {
 "id": "274",
@@ -2061,7 +2770,11 @@
 "size": 11421050,
 "magic": "%PDF-",
 "pages": 290,
-"cover": true
+"cyr": 0,
+"lat": 6670,
+"chars": 8410,
+"cover": true,
+"cpage": "c274-003.jpg"
 },
 {
 "id": "276",
@@ -2074,7 +2787,11 @@
 "size": 14537923,
 "magic": "%PDF-",
 "pages": 415,
-"cover": true
+"cyr": 0,
+"lat": 9545,
+"chars": 12035,
+"cover": true,
+"cpage": "c276-001.jpg"
 },
 {
 "id": "281",
@@ -2087,7 +2804,11 @@
 "size": 11229782,
 "magic": "%PDF-",
 "pages": 215,
-"cover": true
+"cyr": 0,
+"lat": 4945,
+"chars": 6235,
+"cover": true,
+"cpage": "c281-003.jpg"
 },
 {
 "id": "11904",
@@ -2100,7 +2821,11 @@
 "size": 15158509,
 "magic": "%PDF-",
 "pages": 384,
-"cover": true
+"cyr": 572816,
+"lat": 8839,
+"chars": 721607,
+"cover": true,
+"cpage": "c11904-001.jpg"
 },
 {
 "id": "11906",
@@ -2113,7 +2838,11 @@
 "size": 10223287,
 "magic": "%PDF-",
 "pages": 320,
-"cover": true
+"cyr": 441198,
+"lat": 7384,
+"chars": 563459,
+"cover": true,
+"cpage": "c11906-003.jpg"
 },
 {
 "id": "11908",
@@ -2126,7 +2855,11 @@
 "size": 9009921,
 "magic": "%PDF-",
 "pages": 280,
-"cover": true
+"cyr": 304044,
+"lat": 6490,
+"chars": 386302,
+"cover": true,
+"cpage": "c11908-002.jpg"
 },
 {
 "id": "11910",
@@ -2139,7 +2872,11 @@
 "size": 8229781,
 "magic": "%PDF-",
 "pages": 256,
-"cover": true
+"cyr": 303046,
+"lat": 5922,
+"chars": 400892,
+"cover": true,
+"cpage": "c11910-003.jpg"
 },
 {
 "id": "11911",
@@ -2152,7 +2889,11 @@
 "size": 11088929,
 "magic": "%PDF-",
 "pages": 320,
-"cover": true
+"cyr": 461305,
+"lat": 7376,
+"chars": 576742,
+"cover": true,
+"cpage": "c11911-002.jpg"
 },
 {
 "id": "8436",
@@ -2165,7 +2906,11 @@
 "size": 13685161,
 "magic": "%PDF-",
 "pages": 384,
-"cover": true
+"cyr": 0,
+"lat": 8832,
+"chars": 11136,
+"cover": true,
+"cpage": "c8436-002.jpg"
 },
 {
 "id": "4300",
@@ -2178,7 +2923,11 @@
 "size": 12335148,
 "magic": "%PDF-",
 "pages": 384,
-"cover": true
+"cyr": 0,
+"lat": 8832,
+"chars": 11136,
+"cover": true,
+"cpage": "c4300-002.jpg"
 },
 {
 "id": "319",
@@ -2191,7 +2940,11 @@
 "size": 17226745,
 "magic": "%PDF-",
 "pages": 460,
-"cover": true
+"cyr": 0,
+"lat": 10580,
+"chars": 13340,
+"cover": true,
+"cpage": "c319-003.jpg"
 },
 {
 "id": "7552",
@@ -2204,7 +2957,11 @@
 "size": 18750860,
 "magic": "%PDF-",
 "pages": 562,
-"cover": true
+"cyr": 0,
+"lat": 12926,
+"chars": 16298,
+"cover": true,
+"cpage": "c7552-003.jpg"
 },
 {
 "id": "7554",
@@ -2217,7 +2974,11 @@
 "size": 23783666,
 "magic": "%PDF-",
 "pages": 128,
-"cover": true
+"cyr": 47,
+"lat": 92267,
+"chars": 123291,
+"cover": true,
+"cpage": "c7554-001.jpg"
 },
 {
 "id": "5367",
@@ -2230,7 +2991,11 @@
 "size": 8308506,
 "magic": "%PDF-",
 "pages": 256,
-"cover": true
+"cyr": 0,
+"lat": 5888,
+"chars": 7424,
+"cover": true,
+"cpage": "c5367-003.jpg"
 },
 {
 "id": "314",
@@ -2243,7 +3008,11 @@
 "size": 2420393,
 "magic": "%PDF-",
 "pages": 49,
-"cover": true
+"cyr": 0,
+"lat": 1127,
+"chars": 1421,
+"cover": true,
+"cpage": "c314-01.jpg"
 },
 {
 "id": "13729",
@@ -2256,7 +3025,11 @@
 "size": 11903262,
 "magic": "%PDF-",
 "pages": 288,
-"cover": true
+"cyr": 570664,
+"lat": 7232,
+"chars": 705569,
+"cover": true,
+"cpage": "c13729-003.jpg"
 },
 {
 "id": "3949",
@@ -2269,7 +3042,11 @@
 "size": 7635545,
 "magic": "%PDF-",
 "pages": 147,
-"cover": true
+"cyr": 0,
+"lat": 3381,
+"chars": 4263,
+"cover": true,
+"cpage": "c3949-001.jpg"
 },
 {
 "id": "3950",
@@ -2282,7 +3059,11 @@
 "size": 8486745,
 "magic": "%PDF-",
 "pages": 162,
-"cover": true
+"cyr": 0,
+"lat": 3726,
+"chars": 4698,
+"cover": true,
+"cpage": "c3950-001.jpg"
 },
 {
 "id": "3951",
@@ -2295,7 +3076,11 @@
 "size": 6640157,
 "magic": "%PDF-",
 "pages": 124,
-"cover": true
+"cyr": 0,
+"lat": 2852,
+"chars": 3596,
+"cover": true,
+"cpage": "c3951-001.jpg"
 },
 {
 "id": "13914",
@@ -2308,7 +3093,11 @@
 "size": 21737414,
 "magic": "%PDF-",
 "pages": 310,
-"cover": true
+"cyr": 509376,
+"lat": 7406,
+"chars": 636320,
+"cover": true,
+"cpage": "c13914-001.jpg"
 },
 {
 "id": "13751",
@@ -2321,7 +3110,11 @@
 "size": 4501517,
 "magic": "%PDF-",
 "pages": 784,
-"cover": true
+"cyr": 919195,
+"lat": 18357,
+"chars": 1163107,
+"cover": true,
+"cpage": "c13751-001.jpg"
 },
 {
 "id": "11930",
@@ -2334,7 +3127,11 @@
 "size": 4646599,
 "magic": "%PDF-",
 "pages": 136,
-"cover": true
+"cyr": 161272,
+"lat": 3219,
+"chars": 203937,
+"cover": true,
+"cpage": "c11930-003.jpg"
 },
 {
 "id": "3953",
@@ -2347,7 +3144,11 @@
 "size": 4702652,
 "magic": "%PDF-",
 "pages": 85,
-"cover": true
+"cyr": 0,
+"lat": 1955,
+"chars": 2465,
+"cover": true,
+"cpage": "c3953-02.jpg"
 },
 {
 "id": "3966",
@@ -2360,7 +3161,11 @@
 "size": 7324903,
 "magic": "%PDF-",
 "pages": 268,
-"cover": true
+"cyr": 0,
+"lat": 6164,
+"chars": 7772,
+"cover": true,
+"cpage": "c3966-003.jpg"
 },
 {
 "id": "13916",
@@ -2373,7 +3178,11 @@
 "size": 1769846,
 "magic": "%PDF-",
 "pages": 42,
-"cover": true
+"cyr": 41883,
+"lat": 1049,
+"chars": 53499,
+"cover": true,
+"cpage": "c13916-01.jpg"
 },
 {
 "id": "3967",
@@ -2386,7 +3195,11 @@
 "size": 17332772,
 "magic": "%PDF-",
 "pages": 446,
-"cover": true
+"cyr": 0,
+"lat": 10258,
+"chars": 12934,
+"cover": true,
+"cpage": "c3967-003.jpg"
 },
 {
 "id": "3968",
@@ -2399,7 +3212,11 @@
 "size": 10163396,
 "magic": "%PDF-",
 "pages": 224,
-"cover": true
+"cyr": 0,
+"lat": 5152,
+"chars": 6496,
+"cover": true,
+"cpage": "c3968-002.jpg"
 },
 {
 "id": "3969",
@@ -2412,7 +3229,11 @@
 "size": 9553500,
 "magic": "%PDF-",
 "pages": 264,
-"cover": true
+"cyr": 0,
+"lat": 6072,
+"chars": 7656,
+"cover": true,
+"cpage": "c3969-001.jpg"
 },
 {
 "id": "3983",
@@ -2425,7 +3246,11 @@
 "size": 399025,
 "magic": "%PDF-",
 "pages": 32,
-"cover": true
+"cyr": 88221,
+"lat": 384,
+"chars": 108384,
+"cover": true,
+"cpage": "c3983-01.jpg"
 },
 {
 "id": "3984",
@@ -2438,7 +3263,11 @@
 "size": 231151,
 "magic": "%PDF-",
 "pages": 22,
-"cover": true
+"cyr": 58378,
+"lat": 509,
+"chars": 72204,
+"cover": true,
+"cpage": "c3984-01.jpg"
 },
 {
 "id": "3986",
@@ -2451,7 +3280,11 @@
 "size": 538890,
 "magic": "%PDF-",
 "pages": 59,
-"cover": true
+"cyr": 167343,
+"lat": 1357,
+"chars": 205457,
+"cover": true,
+"cpage": "c3986-02.jpg"
 },
 {
 "id": "3993",
@@ -2464,7 +3297,11 @@
 "size": 619454,
 "magic": "%PDF-",
 "pages": 54,
-"cover": true
+"cyr": 153688,
+"lat": 649,
+"chars": 188271,
+"cover": true,
+"cpage": "c3993-01.jpg"
 },
 {
 "id": "3994",
@@ -2477,7 +3314,11 @@
 "size": 609270,
 "magic": "%PDF-",
 "pages": 51,
-"cover": true
+"cyr": 159337,
+"lat": 628,
+"chars": 196253,
+"cover": true,
+"cpage": "c3994-01.jpg"
 },
 {
 "id": "11121",
@@ -2490,7 +3331,11 @@
 "size": 3244502,
 "magic": "%PDF-",
 "pages": 80,
-"cover": true
+"cyr": 121806,
+"lat": 1845,
+"chars": 150280,
+"cover": true,
+"cpage": "c11121-03.jpg"
 },
 {
 "id": "10920",
@@ -2503,7 +3348,11 @@
 "size": 7724970,
 "magic": "%PDF-",
 "pages": 192,
-"cover": true
+"cyr": 307036,
+"lat": 4423,
+"chars": 380481,
+"cover": true,
+"cpage": "c10920-003.jpg"
 },
 {
 "id": "4003",
@@ -2516,7 +3365,11 @@
 "size": 611082,
 "magic": "%PDF-",
 "pages": 45,
-"cover": true
+"cyr": 129218,
+"lat": 714,
+"chars": 159790,
+"cover": true,
+"cpage": "c4003-01.jpg"
 },
 {
 "id": "4009",
@@ -2529,7 +3382,11 @@
 "size": 19954843,
 "magic": "%PDF-",
 "pages": 510,
-"cover": true
+"cyr": 0,
+"lat": 11730,
+"chars": 14790,
+"cover": true,
+"cpage": "c4009-002.jpg"
 },
 {
 "id": "4010",
@@ -2542,7 +3399,11 @@
 "size": 18377929,
 "magic": "%PDF-",
 "pages": 395,
-"cover": true
+"cyr": 0,
+"lat": 9085,
+"chars": 11455,
+"cover": true,
+"cpage": "c4010-002.jpg"
 },
 {
 "id": "4022",
@@ -2555,7 +3416,11 @@
 "size": 7086925,
 "magic": "%PDF-",
 "pages": 182,
-"cover": true
+"cyr": 0,
+"lat": 4186,
+"chars": 5278,
+"cover": true,
+"cpage": "c4022-002.jpg"
 },
 {
 "id": "4024",
@@ -2568,7 +3433,11 @@
 "size": 2412378,
 "magic": "%PDF-",
 "pages": 63,
-"cover": true
+"cyr": 0,
+"lat": 1449,
+"chars": 1827,
+"cover": true,
+"cpage": "c4024-01.jpg"
 },
 {
 "id": "4332",
@@ -2581,7 +3450,11 @@
 "size": 3670282,
 "magic": "%PDF-",
 "pages": 160,
-"cover": true
+"cyr": 14,
+"lat": 335100,
+"chars": 418692,
+"cover": true,
+"cpage": "c4332-003.jpg"
 },
 {
 "id": "4046",
@@ -2594,7 +3467,11 @@
 "size": 16090310,
 "magic": "%PDF-",
 "pages": 413,
-"cover": true
+"cyr": 0,
+"lat": 9499,
+"chars": 11977,
+"cover": true,
+"cpage": "c4046-001.jpg"
 },
 {
 "id": "13752",
@@ -2607,7 +3484,11 @@
 "size": 2462142,
 "magic": "%PDF-",
 "pages": 304,
-"cover": true
+"cyr": 350816,
+"lat": 7198,
+"chars": 436337,
+"cover": true,
+"cpage": "c13752-001.jpg"
 },
 {
 "id": "13927",
@@ -2620,7 +3501,11 @@
 "size": 6585115,
 "magic": "%PDF-",
 "pages": 177,
-"cover": true
+"cyr": 202445,
+"lat": 4417,
+"chars": 252009,
+"cover": true,
+"cpage": "c13927-001.jpg"
 },
 {
 "id": "4057",
@@ -2633,7 +3518,11 @@
 "size": 6675505,
 "magic": "%PDF-",
 "pages": 159,
-"cover": true
+"cyr": 0,
+"lat": 3657,
+"chars": 4611,
+"cover": true,
+"cpage": "c4057-003.jpg"
 },
 {
 "id": "4059",
@@ -2646,7 +3535,11 @@
 "size": 9535486,
 "magic": "%PDF-",
 "pages": 245,
-"cover": true
+"cyr": 0,
+"lat": 5635,
+"chars": 7105,
+"cover": true,
+"cpage": "c4059-002.jpg"
 },
 {
 "id": "13522",
@@ -2659,7 +3552,11 @@
 "size": 11929233,
 "magic": "%PDF-",
 "pages": 222,
-"cover": true
+"cyr": 311741,
+"lat": 5363,
+"chars": 389467,
+"cover": true,
+"cpage": "c13522-003.jpg"
 },
 {
 "id": "4079",
@@ -2672,7 +3569,11 @@
 "size": 13659333,
 "magic": "%PDF-",
 "pages": 319,
-"cover": true
+"cyr": 0,
+"lat": 7337,
+"chars": 9251,
+"cover": true,
+"cpage": "c4079-003.jpg"
 },
 {
 "id": "4121",
@@ -2685,7 +3586,11 @@
 "size": 7627669,
 "magic": "%PDF-",
 "pages": 216,
-"cover": true
+"cyr": 0,
+"lat": 4968,
+"chars": 6264,
+"cover": true,
+"cpage": "c4121-001.jpg"
 },
 {
 "id": "4127",
@@ -2698,7 +3603,11 @@
 "size": 22334345,
 "magic": "%PDF-",
 "pages": 432,
-"cover": true
+"cyr": 0,
+"lat": 9936,
+"chars": 12528,
+"cover": true,
+"cpage": "c4127-003.jpg"
 },
 {
 "id": "4338",
@@ -2711,7 +3620,11 @@
 "size": 15004800,
 "magic": "%PDF-",
 "pages": 368,
-"cover": true
+"cyr": 0,
+"lat": 8464,
+"chars": 10672,
+"cover": true,
+"cpage": "c4338-002.jpg"
 },
 {
 "id": "4151",
@@ -2724,7 +3637,11 @@
 "size": 7233592,
 "magic": "%PDF-",
 "pages": 176,
-"cover": true
+"cyr": 0,
+"lat": 4048,
+"chars": 5104,
+"cover": true,
+"cpage": "c4151-003.jpg"
 },
 {
 "id": "4153",
@@ -2737,7 +3654,11 @@
 "size": 18687536,
 "magic": "%PDF-",
 "pages": 416,
-"cover": true
+"cyr": 0,
+"lat": 9568,
+"chars": 12064,
+"cover": true,
+"cpage": "c4153-001.jpg"
 },
 {
 "id": "13782",
@@ -2750,7 +3671,11 @@
 "size": 10482665,
 "magic": "%PDF-",
 "pages": 302,
-"cover": true
+"cyr": 816165,
+"lat": 8399,
+"chars": 1492126,
+"cover": true,
+"cpage": "c13782-003.jpg"
 },
 {
 "id": "4118",
@@ -2763,7 +3688,11 @@
 "size": 288146,
 "magic": "%PDF-",
 "pages": 23,
-"cover": true
+"cyr": 62189,
+"lat": 293,
+"chars": 76065,
+"cover": true,
+"cpage": "c4118-01.jpg"
 },
 {
 "id": "4094",
@@ -2776,7 +3705,11 @@
 "size": 8434512,
 "magic": "%PDF-",
 "pages": 236,
-"cover": true
+"cyr": 0,
+"lat": 5428,
+"chars": 6844,
+"cover": true,
+"cpage": "c4094-003.jpg"
 },
 {
 "id": "207",
@@ -2789,7 +3722,11 @@
 "size": 262715,
 "magic": "%PDF-",
 "pages": 47,
-"cover": true
+"cyr": 517,
+"lat": 102554,
+"chars": 127973,
+"cover": true,
+"cpage": "c207-01.jpg"
 },
 {
 "id": "2430",
@@ -2802,7 +3739,11 @@
 "size": 5166851,
 "magic": "%PDF-",
 "pages": 183,
-"cover": true
+"cyr": 0,
+"lat": 4209,
+"chars": 5307,
+"cover": true,
+"cpage": "c2430-002.jpg"
 },
 {
 "id": "13685",
@@ -2815,7 +3756,11 @@
 "size": 2409237,
 "magic": "%PDF-",
 "pages": 139,
-"cover": true
+"cyr": 104399,
+"lat": 3221,
+"chars": 135285,
+"cover": true,
+"cpage": "c13685-001.jpg"
 },
 {
 "id": "2416",
@@ -2828,7 +3773,11 @@
 "size": 6527796,
 "magic": "%PDF-",
 "pages": 176,
-"cover": true
+"cyr": 258205,
+"lat": 4067,
+"chars": 325595,
+"cover": true,
+"cpage": "c2416-003.jpg"
 },
 {
 "id": "1790",
@@ -2841,7 +3790,11 @@
 "size": 6794317,
 "magic": "%PDF-",
 "pages": 186,
-"cover": true
+"cyr": 0,
+"lat": 4278,
+"chars": 5394,
+"cover": true,
+"cpage": "c1790-001.jpg"
 },
 {
 "id": "1791",
@@ -2854,7 +3807,11 @@
 "size": 6655581,
 "magic": "%PDF-",
 "pages": 223,
-"cover": true
+"cyr": 0,
+"lat": 5129,
+"chars": 6467,
+"cover": true,
+"cpage": "c1791-001.jpg"
 },
 {
 "id": "2842",
@@ -2867,7 +3824,11 @@
 "size": 10881150,
 "magic": "%PDF-",
 "pages": 250,
-"cover": true
+"cyr": 0,
+"lat": 5750,
+"chars": 7250,
+"cover": true,
+"cpage": "c2842-003.jpg"
 },
 {
 "id": "10958",
@@ -2880,7 +3841,11 @@
 "size": 10878351,
 "magic": "%PDF-",
 "pages": 272,
-"cover": true
+"cyr": 404775,
+"lat": 6434,
+"chars": 503873,
+"cover": true,
+"cpage": "c10958-002.jpg"
 },
 {
 "id": "5267",
@@ -2893,7 +3858,11 @@
 "size": 5361529,
 "magic": "%PDF-",
 "pages": 128,
-"cover": true
+"cyr": 0,
+"lat": 2944,
+"chars": 3712,
+"cover": true,
+"cpage": "c5267-003.jpg"
 },
 {
 "id": "5264",
@@ -2906,7 +3875,11 @@
 "size": 4108979,
 "magic": "%PDF-",
 "pages": 128,
-"cover": true
+"cyr": 0,
+"lat": 2944,
+"chars": 3712,
+"cover": true,
+"cpage": "c5264-003.jpg"
 },
 {
 "id": "431",
@@ -2919,7 +3892,11 @@
 "size": 6364989,
 "magic": "%PDF-",
 "pages": 133,
-"cover": true
+"cyr": 0,
+"lat": 3059,
+"chars": 3857,
+"cover": true,
+"cpage": "c431-002.jpg"
 },
 {
 "id": "624",
@@ -2932,7 +3909,11 @@
 "size": 9993656,
 "magic": "%PDF-",
 "pages": 275,
-"cover": true
+"cyr": 0,
+"lat": 6325,
+"chars": 7975,
+"cover": true,
+"cpage": "c624-003.jpg"
 },
 {
 "id": "343",
@@ -2945,7 +3926,11 @@
 "size": 5018446,
 "magic": "%PDF-",
 "pages": 114,
-"cover": true
+"cyr": 0,
+"lat": 2622,
+"chars": 3306,
+"cover": true,
+"cpage": "c343-002.jpg"
 },
 {
 "id": "351",
@@ -2958,7 +3943,11 @@
 "size": 1578186,
 "magic": "%PDF-",
 "pages": 209,
-"cover": true
+"cyr": 542212,
+"lat": 4864,
+"chars": 671672,
+"cover": true,
+"cpage": "c351-001.jpg"
 },
 {
 "id": "10834",
@@ -2971,7 +3960,11 @@
 "size": 10412053,
 "magic": "%PDF-",
 "pages": 256,
-"cover": true
+"cyr": 371757,
+"lat": 6473,
+"chars": 469317,
+"cover": true,
+"cpage": "c10834-003.jpg"
 },
 {
 "id": "6043",
@@ -2984,7 +3977,538 @@
 "size": 11869039,
 "magic": "%PDF-",
 "pages": 288,
-"cover": true
+"cyr": 855025,
+"lat": 6653,
+"chars": 1218013,
+"cover": true,
+"cpage": "c6043-003.jpg"
+},
+{
+"id": "432",
+"g": "s1014",
+"title": "G'afur G'ulom. Yodgor (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=432:g-afur-g-ulom-yodgor-qissa",
+"final": "https://n.ziyouz.com/books/uzbek_nasri/G'afur%20G'ulom.%20Yodgor%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 2526168,
+"magic": "%PDF-",
+"pages": 47,
+"cyr": 0,
+"lat": 1081,
+"chars": 1363,
+"cover": true,
+"cpage": "c432-02.jpg"
+},
+{
+"id": "429",
+"g": "s1014",
+"title": "G'afur G'ulom. Hikoyalar",
+"url": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=429:g-afur-g-ulom-hikoyalar",
+"final": "https://n.ziyouz.com/books/uzbek_nasri/G'afur%20G'ulom.%20Hikoyalar.pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 5887193,
+"magic": "%PDF-",
+"pages": 142,
+"cyr": 0,
+"lat": 3266,
+"chars": 4118,
+"cover": true,
+"cpage": "c429-002.jpg"
+},
+{
+"id": "347",
+"g": "s1014",
+"title": "Abdulla Qahhor. Sinchalak (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=347:abdulla-qahhor-sinchalak-qissa",
+"final": "https://n.ziyouz.com/books/uzbek_nasri/Abdulla%20Qahhor.%20Sinchalak%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 6221707,
+"magic": "%PDF-",
+"pages": 149,
+"cyr": 0,
+"lat": 3427,
+"chars": 4321,
+"cover": true,
+"cpage": "c347-001.jpg"
+},
+{
+"id": "641",
+"g": "s1014",
+"title": "Pirimqul Qodirov. Yulduzli tunlar (roman)",
+"url": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=641:pirimqul-qodirov-yulduzli-tunlar-roman",
+"final": "https://n.ziyouz.com/books/uzbek_nasri/Pirimqul%20Qodirov.%20Yulduzli%20tunlar%20(roman).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 2238097,
+"magic": "%PDF-",
+"pages": 304,
+"cyr": 833838,
+"lat": 7072,
+"chars": 1020361,
+"cover": true,
+"cpage": "c641-001.jpg"
+},
+{
+"id": "633",
+"g": "s1014",
+"title": "Oybek. Navoiy (roman)",
+"url": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=633:oybek-navoiy-roman",
+"final": "https://n.ziyouz.com/books/uzbek_nasri/Oybek.%20Navoiy%20(roman).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 17656374,
+"magic": "%PDF-",
+"pages": 494,
+"cyr": 0,
+"lat": 11362,
+"chars": 14326,
+"cover": true,
+"cpage": "c633-001.jpg"
+},
+{
+"id": "746",
+"g": "s1014",
+"title": "Xudoyberdi To'xtaboyev. Qasoskorning oltin boshi (roman)",
+"url": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=746:xudoyberdi-to-xtaboyev-qasoskorning-oltin-boshi-roman",
+"final": "https://n.ziyouz.com/books/uzbek_nasri/Xudoyberdi%20To'xtaboyev.%20Qasoskorning%20oltin%20boshi%20(roman).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 12856856,
+"magic": "%PDF-",
+"pages": 400,
+"cyr": 0,
+"lat": 9200,
+"chars": 11600,
+"cover": true,
+"cpage": "c746-003.jpg"
+},
+{
+"id": "453",
+"g": "s1014",
+"title": "Hojiakbar Shayxov. Sirli nur (hikoyalar)",
+"url": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=453:hojiakbar-shayxov-sirli-nur-hikoyalar",
+"final": "https://n.ziyouz.com/books/uzbek_nasri/Hojiakbar%20Shayxov.%20Sirli%20nur%20(hikoyalar).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 335365,
+"magic": "%PDF-",
+"pages": 29,
+"cyr": 80433,
+"lat": 360,
+"chars": 97632,
+"cover": true,
+"cpage": "c453-01.jpg"
+},
+{
+"id": "10964",
+"g": "s1014",
+"title": "Hojiakbar Shayxov, Tohir Malik. 7-SER (fantastik qissalar)",
+"url": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=10964:hojiakbar-shayxov-tohir-malik-7-ser-fantastik-qissalar",
+"final": "https://n.ziyouz.com/books/uzbek_nasri/Hojiakbar%20Shayxov,%20Tohir%20Malik.%207-SER%20(fantastik%20qissalar).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 4553714,
+"magic": "%PDF-",
+"pages": 151,
+"cyr": 163932,
+"lat": 3486,
+"chars": 207554,
+"cover": true,
+"cpage": "c10964-001.jpg"
+},
+{
+"id": "11876",
+"g": "s1014",
+"title": "Hojiakbar Shayxov. Tutash olamlar. Ikki jahon ovorasi (2001)",
+"url": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=11876:hojiakbar-shayxov-tutash-olamlar-ikki-jahon-ovorasi-2001",
+"final": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=11876:hojiakbar-shayxov-tutash-olamlar-ikki-jahon-ovorasi-2001",
+"ct": "application/pdf",
+"cd": "attachment; filename=\"Hojiakbar Shayxov. Tutash olamlar. Ikki jahon ovorasi (2001).pdf\"",
+"size": 11299698,
+"magic": "%PDF-",
+"pages": 384,
+"cyr": 621766,
+"lat": 8845,
+"chars": 776754,
+"cover": true,
+"cpage": "c11876-001.jpg"
+},
+{
+"id": "8070",
+"g": "s1014",
+"title": "Jaloliddin Rumiy. \"Masnaviy\"dan ibratli hikoyatlar",
+"url": "https://n.ziyouz.com/kutubxona/category/20-axloq-odobga-oid-kitoblar?download=8070:jaloliddin-rumiy-masnaviy-dan-ibratli-hikoyatlar",
+"final": "https://n.ziyouz.com/books/axloq_va_odob/Masnaviydan%20ibratli%20hikoyatlar.pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 680107,
+"magic": "%PDF-",
+"pages": 95,
+"cyr": 83434,
+"lat": 2186,
+"chars": 105889,
+"cover": true,
+"cpage": "c8070-01.jpg"
+},
+{
+"id": "578",
+"g": "s1014",
+"title": "Nurali Qobul. Sening bolalik osmoning (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=578:nurali-qobul-sening-bolalik-osmoning-qissa",
+"final": "https://n.ziyouz.com/books/uzbek_nasri/Nurali%20Qobul.%20Sening%20bolalik%20osmoning%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 2399943,
+"magic": "%PDF-",
+"pages": 52,
+"cyr": 0,
+"lat": 1196,
+"chars": 1508,
+"cover": true,
+"cpage": "c578-01.jpg"
+},
+{
+"id": "4358",
+"g": "s1014",
+"title": "Abdulhamid Cho'lpon. Hikoyalar, tarjimalar",
+"url": "https://n.ziyouz.com/kutubxona/category/41-o-zbek-nasri?download=4358:abdulhamid-cho-lpon-hikoyalar-tarjimalar",
+"final": "https://n.ziyouz.com/books/uzbek_nasri/Abdulhamid%20Cho'lpon.%20Hikoyalar,%20tarjimalar.pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 7746982,
+"magic": "%PDF-",
+"pages": 197,
+"cyr": 0,
+"lat": 4531,
+"chars": 5713,
+"cover": true,
+"cpage": "c4358-003.jpg"
+},
+{
+"id": "4045",
+"g": "s1014",
+"title": "Jyul Vern. Antifer tog'aning sarguzashtlari (roman)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=4045:jyul-vern-antifer-tog-aning-sarguzashtlari-roman",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Jyul%20Vern.%20Antifer%20tog'aning%20sarguzashtlari%20(roman).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 16160865,
+"magic": "%PDF-",
+"pages": 406,
+"cyr": 0,
+"lat": 9338,
+"chars": 11774,
+"cover": true,
+"cpage": "c4045-001.jpg"
+},
+{
+"id": "4009",
+"g": "s1014",
+"title": "Fenimor Kuper. Chingachguk fojiasi (roman)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=4009:fenimor-kuper-chingachguk-fojiasi-roman",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Fenimor%20Kuper.%20Chingachguk%20fojiasi%20(roman).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 19954843,
+"magic": "%PDF-",
+"pages": 510,
+"cyr": 0,
+"lat": 11730,
+"chars": 14790,
+"cover": true,
+"cpage": "c4009-002.jpg"
+},
+{
+"id": "4010",
+"g": "s1014",
+"title": "Fenimor Kuper. Izquvar (roman)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=4010:fenimor-kuper-izquvar-roman",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Fenimor%20Kuper.%20Izquvar%20(roman).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 18377929,
+"magic": "%PDF-",
+"pages": 395,
+"cyr": 0,
+"lat": 9085,
+"chars": 11455,
+"cover": true,
+"cpage": "c4010-002.jpg"
+},
+{
+"id": "4119",
+"g": "s1014",
+"title": "Robert Luis Stivenson. Katriona (roman)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=4119:robert-luis-stivenson-katriona-roman",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Robert%20Luis%20Stivenson.%20Katriona%20(roman).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 12759343,
+"magic": "%PDF-",
+"pages": 285,
+"cyr": 0,
+"lat": 6555,
+"chars": 8265,
+"cover": true,
+"cpage": "c4119-002.jpg"
+},
+{
+"id": "13943",
+"g": "s1014",
+"title": "Viktor Gyugo. Dengiz zahmatkashlari (1965)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=13943:viktor-gyugo-dengiz-zahmatkashlari-1965",
+"final": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=13943:viktor-gyugo-dengiz-zahmatkashlari-1965",
+"ct": "application/pdf",
+"cd": "attachment; filename=\"Viktor Gyugo. Dengiz zahmatkashlari (1965).pdf\"",
+"size": 22572135,
+"magic": "%PDF-",
+"pages": 516,
+"cyr": 790970,
+"lat": 13568,
+"chars": 984493,
+"cover": true,
+"cpage": "c13943-001.jpg"
+},
+{
+"id": "3952",
+"g": "s1014",
+"title": "Aleksandr Pushkin. Dubrovskiy (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=3952:aleksandr-pushkin-dubrovskiy-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Aleksandr%20Pushkin.%20Dubrovskiy%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 3733425,
+"magic": "%PDF-",
+"pages": 66,
+"cyr": 0,
+"lat": 1518,
+"chars": 1914,
+"cover": true,
+"cpage": "c3952-01.jpg"
+},
+{
+"id": "3954",
+"g": "s1014",
+"title": "Aleksandr Pushkin. Marhum Ivan Petrovich Belkin qissalari",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=3954:aleksandr-pushkin-marhum-ivan-petrovich-belkin-qissalari",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Aleksandr%20Pushkin.%20Marhum%20Ivan%20Petrovich%20Belkin%20qissalari.pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 3345885,
+"magic": "%PDF-",
+"pages": 57,
+"cyr": 0,
+"lat": 1311,
+"chars": 1653,
+"cover": true,
+"cpage": "c3954-02.jpg"
+},
+{
+"id": "4060",
+"g": "s1014",
+"title": "Lev Tolstoy. Hojimurod (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=4060:lev-tolstoy-hojimurod-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Lev%20Tolstoy.%20Hojimurod%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 922265,
+"magic": "%PDF-",
+"pages": 74,
+"cyr": 205215,
+"lat": 1726,
+"chars": 251345,
+"cover": true,
+"cpage": "c4060-01.jpg"
+},
+{
+"id": "3982",
+"g": "s1014",
+"title": "Chingiz Aytmatov. Alvido, ey Gulsari (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=3982:chingiz-aytmatov-alvido-ey-gulsari-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Chingiz%20Aytmatov.%20Alvido,%20ey%20Gulsari%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 968950,
+"magic": "%PDF-",
+"pages": 178,
+"cyr": 272689,
+"lat": 4163,
+"chars": 339496,
+"cover": true,
+"cpage": "c3982-002.jpg"
+},
+{
+"id": "3988",
+"g": "s1014",
+"title": "Chingiz Aytmatov. Jamila (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=3988:chingiz-aytmatov-jamila-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Chingiz%20Aytmatov.%20Jamila%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 401187,
+"magic": "%PDF-",
+"pages": 31,
+"cyr": 92189,
+"lat": 736,
+"chars": 113029,
+"cover": true,
+"cpage": "c3988-01.jpg"
+},
+{
+"id": "4093",
+"g": "s1014",
+"title": "Nikolay Bogdanov. Dovyurak qiz (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=4093:nikolay-bogdanov-dovyurak-qiz-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Nikolay%20Bogdanov.%20Dovyurak%20qiz%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 11797282,
+"magic": "%PDF-",
+"pages": 320,
+"cyr": 0,
+"lat": 7360,
+"chars": 9280,
+"cover": true,
+"cpage": "c4093-003.jpg"
+},
+{
+"id": "13918",
+"g": "s1014",
+"title": "Boris Polevoy. Chin inson haqida qissa (1951)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=13918:boris-polevoy-chin-inson-haqida-qissa-1951",
+"final": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=13918:boris-polevoy-chin-inson-haqida-qissa-1951",
+"ct": "application/pdf",
+"cd": "attachment; filename=\"Boris Polevoy. Chin inson haqida qissa (1951).pdf\"",
+"size": 22167177,
+"magic": "%PDF-",
+"pages": 404,
+"cyr": 572717,
+"lat": 11941,
+"chars": 717981,
+"cover": true,
+"cpage": "c13918-002.jpg"
+},
+{
+"id": "3977",
+"g": "s1014",
+"title": "Boris Vasilev. Tonglar edi sokin bu yerda (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=3977:boris-vasilev-tonglar-edi-sokin-bu-yerda-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Boris%20Vasilev.%20Tonglar%20edi%20sokin%20bu%20yerda%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 14384043,
+"magic": "%PDF-",
+"pages": 380,
+"cyr": 561008,
+"lat": 8748,
+"chars": 699064,
+"cover": true,
+"cpage": "c3977-003.jpg"
+},
+{
+"id": "3955",
+"g": "s1014",
+"title": "Aleksey Tolstoy. Injener Garinning mo'jizasi (roman)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=3955:aleksey-tolstoy-injener-garinning-mo-jizasi-roman",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Aleksey%20Tolstoy.%20Injener%20Garinning%20mo'jizasi%20(roman).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 11258751,
+"magic": "%PDF-",
+"pages": 304,
+"cyr": 0,
+"lat": 6992,
+"chars": 8816,
+"cover": true,
+"cpage": "c3955-003.jpg"
+},
+{
+"id": "4018",
+"g": "s1014",
+"title": "Gerbert Uells. Doktor Moro oroli (roman)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=4018:gerbert-uells-doktor-moro-oroli-roman",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Gerbert%20Uells.%20Doktor%20Moro%20oroli%20(roman).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 5590643,
+"magic": "%PDF-",
+"pages": 128,
+"cyr": 0,
+"lat": 2944,
+"chars": 3712,
+"cover": true,
+"cpage": "c4018-001.jpg"
+},
+{
+"id": "4117",
+"g": "s1014",
+"title": "Rey Bredberi. Marsga hujum (roman)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=4117:rey-bredberi-marsga-hujum-roman",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Rey%20Bredberi.%20Marsga%20hujum%20(roman).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 1018771,
+"magic": "%PDF-",
+"pages": 133,
+"cyr": 330287,
+"lat": 1632,
+"chars": 411291,
+"cover": true,
+"cpage": "c4117-001.jpg"
+},
+{
+"id": "4156",
+"g": "s1014",
+"title": "Vladimir Shcherbakov. Atlantida (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=4156:vladimir-shcherbakov-atlantida-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Vladimir%20Shcherbakov.%20Atlantida%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 2805500,
+"magic": "%PDF-",
+"pages": 71,
+"cyr": 0,
+"lat": 1633,
+"chars": 2059,
+"cover": true,
+"cpage": "c4156-02.jpg"
+},
+{
+"id": "4104",
+"g": "s1014",
+"title": "Olga Larionova. Qirollar afsonasi (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=4104:olga-larionova-qirollar-afsonasi-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Olga%20Larionova.%20Qirollar%20afsonasi%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 2725587,
+"magic": "%PDF-",
+"pages": 69,
+"cyr": 0,
+"lat": 1587,
+"chars": 2001,
+"cover": true,
+"cpage": "c4104-03.jpg"
+},
+{
+"id": "5916",
+"g": "s1014",
+"title": "Nikolay Trublaini. Kolumb shxunasi (qissa)",
+"url": "https://n.ziyouz.com/kutubxona/category/14-jahon-nasri?download=5916:nikolay-trublaini-kolumb-shxunasi-qissa",
+"final": "https://n.ziyouz.com/books/jahon_nasri/Nikolay%20Trublaini.%20Kolumb%20shxunasi%20(qissa).pdf",
+"ct": "application/pdf",
+"cd": "",
+"size": 15340294,
+"magic": "%PDF-",
+"pages": 411,
+"cyr": 0,
+"lat": 9453,
+"chars": 11919,
+"cover": true,
+"cpage": "c5916-003.jpg"
 }
 ],
 "bad": []
