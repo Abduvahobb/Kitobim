@@ -2,7 +2,7 @@ name: Sahifam kitob skaneri
 on:
   push:
     branches: [sahifam-skan]
-    paths: ['tools/skan*.py', '.github/workflows/sahifam-skan.yml']
+    paths: ['tools/skan*.py', 'tools/tanlov.py', '.github/workflows/sahifam-skan.yml']
 jobs:
   s:
     runs-on: ubuntu-latest
