@@ -26,6 +26,13 @@ const t = {
 let catalog = store.cachedCatalog() || { books: [] };
 const byId = () => Object.fromEntries(catalog.books.map((b) => [b.id, b]));
 
+// Matn va muqovalar uchun aniq (o'zgarmas) manzil: live.json dagi versiya papkasi
+let CDN = LIVE_CDN;
+try { CDN = localStorage.getItem('sahifam:cdn') || LIVE_CDN; } catch (e) {}
+fetch(LIVE_CDN + '/live.json?t=' + Date.now(), { cache: 'no-store' }).then((r) => r.json()).then((m) => {
+  if (m && m.js) { CDN = m.js.replace(/\/app\.js$/, ''); try { localStorage.setItem('sahifam:cdn', CDN); } catch (e) {} }
+}).catch(() => {});
+
 async function loadCatalog() {
   try {
     const r = await fetch('./catalog.json');
@@ -122,7 +129,7 @@ function cover(b, cls = '') {
   const g = G[b.g] || GROUPS[0];
   const img = coverUrl(b);
   return `<div class="cover ${cls}" style="--gc:${g.color};--gs:${g.soft}">
-    ${img ? `<img src="${img}" alt="" loading="lazy" decoding="async" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='${LIVE_CDN}/covers/${b.id}.jpg'}">` : art(b)}
+    ${img ? `<img src="${img}" alt="" loading="lazy" decoding="async" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='${CDN}/covers/${b.id}.jpg'}">` : art(b)}
     <span class="fold"></span>
   </div>`;
 }
@@ -475,7 +482,8 @@ async function readText(b) {
   try { text = await idbGet(key); } catch (e) {}
   if (!text) {
     try {
-      const r = await fetch(LIVE_CDN + '/text/' + b.id + '.txt');
+      let r = await fetch(CDN + '/text/' + b.id + '.txt').catch(() => null);
+      if (!r || !r.ok) r = await fetch(LIVE_CDN + '/text/' + b.id + '.txt');
       if (!r.ok) throw new Error(r.status);
       text = await r.text();
       try { await idbSet(key, text); } catch (e) {}
