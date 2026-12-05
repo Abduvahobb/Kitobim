@@ -1,0 +1,4 @@
+node_modules
+dist
+android
+public/pdf.worker.es2017.js

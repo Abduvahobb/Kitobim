@@ -1,0 +1,7 @@
+{
+  "appId": "uz.sahifam.app",
+  "appName": "Sahifam",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}
