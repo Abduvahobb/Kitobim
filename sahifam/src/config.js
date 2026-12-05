@@ -1,5 +1,5 @@
 // Sahifam sozlamalari
-export const APP = { name: 'Sahifam', version: '1.0.0' };
+export const APP = { name: 'Sahifam', version: '1.1.0' };
 
 // Kitoblar ro'yxati ilova ichida bor (public/catalog.json). Yangi kitoblar qo'shilsa,
 // ilovani qayta o'rnatmasdan shu manzildan olinadi.
