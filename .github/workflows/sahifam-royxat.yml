@@ -1,0 +1,15 @@
+name: Sahifam qo'shimcha ro'yxat
+on:
+  push:
+    branches: [sahifam-skan]
+    paths: ['tools/royxat.py', '.github/workflows/sahifam-royxat.yml']
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --break-system-packages -q requests && python3 tools/royxat.py
+      - run: |
+          H=$(git config --get http.https://github.com/.extraheader)
+          mkdir /tmp/r && cp out/royxat2.json /tmp/r/ && cd /tmp/r && git init -q && git config user.name bot && git config user.email bot@x
+          git add -A && git commit -qm r && git -c http.extraheader="$H" push -qf "https://github.com/${GITHUB_REPOSITORY}" HEAD:refs/heads/sahifam-royxat
