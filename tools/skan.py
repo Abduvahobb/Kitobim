@@ -19,6 +19,14 @@ for g,ids in G.items():
             if head[:5]==b'%PDF-':
                 p=subprocess.run(['pdfinfo',f],capture_output=True,text=True).stdout
                 m=re.search(r'Pages:\s+(\d+)',p); info['pages']=int(m.group(1)) if m else 0
+                # Matn qatlami: yozuvni aniqlash (kirill/lotin) va lotinchaga o'girish uchun
+                os.makedirs('out/text',exist_ok=True)
+                subprocess.run(['pdftotext','-enc','UTF-8',f,f'out/text/{i}.txt'],capture_output=True,timeout=300)
+                try:
+                    tx=open(f'out/text/{i}.txt',encoding='utf-8',errors='ignore').read()
+                except Exception: tx=''
+                cyr=sum(1 for ch in tx if '\u0400'<=ch<='\u04FF'); lat=sum(1 for ch in tx if 'a'<=ch.lower()<='z')
+                info['cyr']=cyr; info['lat']=lat; info['chars']=len(tx)
                 # 1–3-betlardan eng "rasmli"sini muqova qilamiz
                 subprocess.run(['pdftoppm','-f','1','-l','3','-scale-to','420','-jpeg','-jpegopt','quality=80',f,f'/tmp/c{i}'],capture_output=True,timeout=180)
                 from PIL import Image, ImageStat
