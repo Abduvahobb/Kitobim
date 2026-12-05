@@ -19,9 +19,18 @@ for g,ids in G.items():
             if head[:5]==b'%PDF-':
                 p=subprocess.run(['pdfinfo',f],capture_output=True,text=True).stdout
                 m=re.search(r'Pages:\s+(\d+)',p); info['pages']=int(m.group(1)) if m else 0
-                subprocess.run(['pdftoppm','-f','1','-l','1','-scale-to','360','-jpeg','-jpegopt','quality=72',f,f'/tmp/c{i}'],capture_output=True,timeout=120)
-                c=[z for z in os.listdir('/tmp') if z.startswith(f'c{i}-') or z==f'c{i}-1.jpg']
-                if c: os.replace('/tmp/'+c[0],f'out/covers/{i}.jpg'); info['cover']=True
+                # 1–3-betlardan eng "rasmli"sini muqova qilamiz
+                subprocess.run(['pdftoppm','-f','1','-l','3','-scale-to','420','-jpeg','-jpegopt','quality=80',f,f'/tmp/c{i}'],capture_output=True,timeout=180)
+                from PIL import Image, ImageStat
+                best=None
+                for z in sorted(os.listdir('/tmp')):
+                    if z.startswith(f'c{i}-') and z.endswith('.jpg'):
+                        g=Image.open('/tmp/'+z).convert('L'); st=ImageStat.Stat(g); sc=st.stddev[0]*(1.0 if st.mean[0]<245 else .3)
+                        if best is None or sc>best[0]+8: best=(sc,z)
+                if best:
+                    os.replace('/tmp/'+best[1],f'out/covers/{i}.jpg'); info['cover']=True; info['cpage']=best[1]
+                for z in os.listdir('/tmp'):
+                    if z.startswith(f'c{i}-'): os.remove('/tmp/'+z)
             res.append(info); print(g,i,info['magic'],sz,info.get('pages'),flush=True)
         except Exception as e:
             bad.append((i,str(e))); print('ERR',i,e,flush=True)
