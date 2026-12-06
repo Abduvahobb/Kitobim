@@ -20,3 +20,4 @@ export const GROUPS = [
   { id: 'h710', age: '7–10', title: 'Hikoyalar', sub: 'Qiziqarli hikoya va qissalar', color: '#1E9BE0', soft: '#E3F3FC' },
   { id: 's1014', age: '10–14', title: 'Sarguzashtlar', sub: 'Romanlar, klassika va dostonlar', color: '#5B3FD4', soft: '#ECE8FC' }
 ];
+

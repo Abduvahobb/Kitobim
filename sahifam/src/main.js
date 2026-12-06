@@ -30,21 +30,24 @@ const byId = () => Object.fromEntries(catalog.books.map((b) => [b.id, b]));
 // Matn va muqovalar uchun aniq (o'zgarmas) manzil: live.json dagi versiya papkasi
 let CDN = LIVE_CDN;
 try { CDN = localStorage.getItem('sahifam:cdn') || LIVE_CDN; } catch (e) {}
-fetch(LIVE_CDN + '/live.json?t=' + Date.now(), { cache: 'no-store' }).then((r) => r.json()).then((m) => {
-  if (m && m.js) { CDN = m.js.replace(/\/app\.js$/, ''); try { localStorage.setItem('sahifam:cdn', CDN); } catch (e) {} }
-}).catch(() => {});
-
 async function loadCatalog() {
   try {
     const r = await fetch('./catalog.json');
     const local = await r.json();
     if (!catalog.version || local.version >= catalog.version) catalog = local;
   } catch (e) { /* ilova ichidagi ro'yxat har doim bor */ }
-  getJson(REMOTE_CATALOG).then((remote) => {
-    if (remote && remote.books && remote.version > (catalog.version || 0)) {
-      catalog = remote; store.setCachedCatalog(remote); render();
-    }
-  }).catch(() => {});
+  // Eng yangi versiya manzili (jsDelivr'da branch keshlanadi, aniq versiya esa yo'q)
+  try {
+    const m = await (await fetch(LIVE_CDN + '/live.json?t=' + Date.now(), { cache: 'no-store' })).json();
+    if (m && m.js) { CDN = m.js.replace(/\/app\.js$/, ''); try { localStorage.setItem('sahifam:cdn', CDN); } catch (e) {} }
+  } catch (e) { /* internet yo'q */ }
+  for (const url of [CDN + '/catalog.json', REMOTE_CATALOG]) {
+    try {
+      const remote = await getJson(url);
+      if (remote && remote.books && remote.version > (catalog.version || 0)) { catalog = remote; store.setCachedCatalog(remote); render(); }
+      if (remote && remote.books) break;
+    } catch (e) { /* keyingisini sinaymiz */ }
+  }
 }
 
 const user = () => store.user;
@@ -170,7 +173,44 @@ function toast(msg) {
 
 // ---------- Yutuqlar: tugatilgan kitoblar, stikerlar, oylik musobaqa ----------
 const DONE = 'sahifam:done';
-const STICKERS = ['🦊', '🐻', '🐰', '🐼', '🦁', '🐯', '🐸', '🐵', '🦉', '🐢', '🐳', '🦄', '🐝', '🦋', '🐞', '🐧', '🐨', '🐮', '🐷', '🐔', '🦒', '🐘', '🦓', '🐿️', '🦔', '🐬', '🦜', '🐙', '🦕', '🐲', '🌻', '🌈', '⭐', '🚀', '🏆', '👑'];
+// Stikerlar: [rasm, nom, nodirlik 0-oddiy 1-noyob 2-afsonaviy, fon rangi, shakl]
+const STICKERS = [
+  ['🦊', 'Ziyrak tulki', 0, '#FF9F55', 'c'], ['🐻', 'Mehribon ayiq', 0, '#C98A5B', 'b'], ['🐰', 'Chaqqon quyon', 0, '#FFB3C7', 'c'], ['🐼', 'Panda', 0, '#9AD9C8', 's'],
+  ['🦁', 'Botir sher', 1, '#FFC23D', 'st'], ['🐯', 'Yo‘lbars', 1, '#FF8A3D', 'b'], ['🐸', 'Kulgich qurbaqa', 0, '#8EDB6A', 'c'], ['🐵', 'Maymuncha', 0, '#D9A066', 's'],
+  ['🦉', 'Donishmand boyo‘g‘li', 1, '#8C7AE6', 'h'], ['🐢', 'Sabrli toshbaqa', 0, '#6CC4A1', 'b'], ['🐳', 'Kit', 0, '#5AB4F0', 'c'], ['🦄', 'Sehrli yolqin', 2, '#F2A7F5', 'st'],
+  ['🐝', 'Mehnatkash ari', 0, '#FFD84D', 'h'], ['🦋', 'Kapalak', 0, '#B8A4FF', 'b'], ['🐞', 'Xonqizi', 0, '#FF7A7A', 'c'], ['🐧', 'Pingvin', 0, '#9EC9FF', 's'],
+  ['🐨', 'Koala', 0, '#B5C2CC', 'c'], ['🦒', 'Jirafa', 1, '#F5C26B', 'b'], ['🐘', 'Fil', 0, '#A7B6D6', 'h'], ['🦓', 'Zebra', 1, '#D2D6E0', 's'],
+  ['🐿️', 'Olmaxon', 0, '#E7A46A', 'c'], ['🦔', 'Tipratikan', 0, '#C9A98C', 'b'], ['🐬', 'Delfin', 1, '#62C6E8', 'c'], ['🦜', 'To‘tiqush', 1, '#7DDB8B', 'st'],
+  ['🐙', 'Sakkizoyoq', 0, '#FF9EC4', 'b'], ['🦕', 'Dinozavr', 2, '#8BD17C', 'h'], ['🐲', 'Ajdarho', 2, '#FF6B6B', 'st'], ['🦅', 'Burgut', 1, '#C2A67E', 's'],
+  ['🐫', 'Tuya', 0, '#E6C084', 'c'], ['🐎', 'Tulpor', 1, '#B08968', 'b'], ['🦚', 'Tovus', 2, '#4FC3B8', 'st'], ['🐺', 'Bo‘ri', 1, '#9AA5B5', 'h'],
+  ['🌻', 'Kungaboqar', 0, '#FFD54F', 'c'], ['🌈', 'Kamalak', 1, '#9FD3FF', 'b'], ['⭐', 'Yulduz', 0, '#FFE16B', 'st'], ['🚀', 'Raketa', 1, '#8F9BFF', 's'],
+  ['🏆', 'Kubok', 2, '#FFC23D', 'st'], ['👑', 'Toj', 2, '#FFD25C', 'h'], ['📚', 'Kitoblar', 0, '#A5B4FC', 'b'], ['🎈', 'Shar', 0, '#FF8FA3', 'c'],
+  ['🍉', 'Tarvuz', 0, '#7ED67A', 's'], ['🍎', 'Olma', 0, '#FF8A80', 'c'], ['🎨', 'Rassom', 1, '#FFB86B', 'b'], ['🎻', 'Skripka', 1, '#D7A36B', 'h'],
+  ['🌙', 'Oy', 1, '#B3A8FF', 'c'], ['☀️', 'Quyosh', 0, '#FFD84D', 'st'], ['🏰', 'Qasr', 2, '#C6B8FF', 's'], ['🧭', 'Kompas', 1, '#9ED3C8', 'h']
+];
+const RARE = ['Oddiy', 'Noyob', 'Afsonaviy'];
+// Yutilgan stikerlar: tasodifiy, lekin noyoblari kamroq tushadi
+function earned() { try { return JSON.parse(localStorage.getItem('sahifam:stik') || '[]'); } catch (e) { return []; } }
+// Eski versiyadagi yutuqlar yo'qolmasin: tugatilgan kitoblar soniga teng stiker beramiz
+try { if (localStorage.getItem('sahifam:stik') == null) { localStorage.setItem('sahifam:stik', '[]'); const n = Object.keys(JSON.parse(localStorage.getItem('sahifam:done') || '{}')).length; for (let k = 0; k < n; k++) earnSticker(); } } catch (e) {}
+function earnSticker() {
+  const have = new Set(earned()); const free = STICKERS.map((_, k) => k).filter((k) => !have.has(k));
+  if (!free.length) return null;
+  const w = free.map((k) => [10, 4, 1][STICKERS[k][2]]); let r = Math.random() * w.reduce((a, b) => a + b, 0);
+  let pick = free[0]; for (let k = 0; k < free.length; k++) { r -= w[k]; if (r <= 0) { pick = free[k]; break; } }
+  const list = earned(); list.push(pick); try { localStorage.setItem('sahifam:stik', JSON.stringify(list)); } catch (e) {}
+  return pick;
+}
+function stickerSvg(k, locked) {
+  const [e, , rare, col, sh] = STICKERS[k];
+  const shape = { c: '<circle cx="50" cy="50" r="44"/>', b: '<path d="M50 6c22 0 40 14 42 36 2 24-16 50-44 50S6 74 8 48C10 22 28 6 50 6z"/>',
+    s: '<rect x="8" y="8" width="84" height="84" rx="24"/>', h: '<path d="M50 4l40 23v46L50 96 10 73V27z"/>',
+    st: '<path d="M50 4l12 26 28 3-21 19 6 28-25-14-25 14 6-28L10 33l28-3z"/>' }[sh];
+  const ring = ['#FFFFFF', '#5AB4F0', '#FFC23D'][rare];
+  return `<svg viewBox="0 0 100 100" class="stk ${locked ? 'lock' : ''}" aria-hidden="true"><g fill="${locked ? '#E4E0F5' : col}" stroke="${locked ? '#D2CCEC' : ring}" stroke-width="6">${shape}</g>
+    ${rare === 2 && !locked ? '<g fill="#fff"><circle cx="20" cy="20" r="3"/><circle cx="82" cy="24" r="2.5"/><circle cx="78" cy="80" r="3"/></g>' : ''}
+    <text x="50" y="52" text-anchor="middle" dominant-baseline="central" font-size="44" ${locked ? 'opacity=".18" filter="grayscale(1)"' : ''}>${e}</text></svg>`;
+}
 const LEVELS = [{ n: 5, label: 'Bronza', color: '#C98A4B' }, { n: 10, label: 'Kumush', color: '#9AA6B8' }, { n: 20, label: 'Oltin', color: '#E8A200' }];
 const OY = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
 function doneMap() { try { return JSON.parse(localStorage.getItem(DONE) || '{}'); } catch (e) { return {}; } }
@@ -178,17 +218,19 @@ function markDone(id, kind) {
   const d = doneMap(); if (d[id]) return false;
   d[id] = { t: Date.now(), k: kind };
   try { localStorage.setItem(DONE, JSON.stringify(d)); } catch (e) {}
-  const n = Object.keys(d).length;
-  setTimeout(() => celebrate(STICKERS[(n - 1) % STICKERS.length], kind === 'quiz' ? 'Viktorina yechildi!' : kind === 'audio' ? 'Ertak tinglandi!' : 'Kitob tugatildi!'), 300);
+  const k = earnSticker();
+  syncScore();
+  setTimeout(() => celebrate(k, kind === 'quiz' ? 'Viktorina yechildi!' : kind === 'audio' ? 'Ertak tinglandi!' : 'Kitob tugatildi!'), 300);
   return true;
 }
 function monthCount() {
   const now = new Date(); const d = doneMap();
   return Object.values(d).filter((v) => { const t = new Date(v.t); return t.getMonth() === now.getMonth() && t.getFullYear() === now.getFullYear(); }).length;
 }
-function celebrate(emoji, text) {
+function celebrate(k, text) {
   const el = document.createElement('div'); el.className = 'celebrate';
-  el.innerHTML = `<div class="cel-card"><div class="cel-e">${emoji}</div><b>${text}</b><span>Yangi stiker albomingga qo‘shildi</span></div>`;
+  el.innerHTML = k == null ? `<div class="cel-card"><div class="cel-e">🏆</div><b>${text}</b><span>Albomingdagi hamma stikerni yig‘ding!</span></div>`
+    : `<div class="cel-card r${STICKERS[k][2]}"><div class="cel-s">${stickerSvg(k)}</div><b>${text}</b><span>Yangi stiker: <em>${STICKERS[k][1]}</em> · ${RARE[STICKERS[k][2]]}</span></div>`;
   document.body.appendChild(el); requestAnimationFrame(() => el.classList.add('in'));
   el.onclick = () => el.remove(); setTimeout(() => el.remove(), 2600);
 }
@@ -216,6 +258,80 @@ async function showCert(c) {
 }
 const certId = () => 'S-' + Date.now().toString(36).toUpperCase().slice(-6);
 const today2 = () => { const d = new Date(); return d.getDate() + '-' + OY[d.getMonth()] + ', ' + d.getFullYear(); };
+
+// ---------- Ota-onalar: o'qish vaqti, cheklov, reyting ----------
+const PAR = 'sahifam:ota';
+const VQ = 'sahifam:vaqt';
+const dkey = (d = new Date()) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+function par() { try { return Object.assign({ limit: 0, reyting: false, viloyat: '' }, JSON.parse(localStorage.getItem(PAR) || '{}')); } catch (e) { return { limit: 0, reyting: false, viloyat: '' }; } }
+function setPar(x) { try { localStorage.setItem(PAR, JSON.stringify(Object.assign(par(), x))); } catch (e) {} }
+function vaqt() { try { return JSON.parse(localStorage.getItem(VQ) || '{}'); } catch (e) { return {}; } }
+const todaySec = () => vaqt()[dkey()] || 0;
+let unlockedUntil = 0;
+// O'qish/tinglash oynasi ochiq va ekran ko'rinib tursa, har 15 soniyada vaqt qo'shiladi
+setInterval(() => {
+  if (document.hidden || !document.querySelector('.treader, .reader, .player, .rd')) return;
+  const v = vaqt(); const k = dkey(); v[k] = (v[k] || 0) + 15;
+  Object.keys(v).sort().slice(0, -60).forEach((x) => delete v[x]);
+  try { localStorage.setItem(VQ, JSON.stringify(v)); } catch (e) {}
+  checkLimit();
+}, 15000);
+function checkLimit() {
+  const lim = par().limit; if (!lim || Date.now() < unlockedUntil || document.querySelector('.limit-wrap')) return false;
+  if (todaySec() < lim * 60) return false;
+  document.querySelectorAll('audio').forEach((a) => a.pause());
+  const el = document.createElement('div'); el.className = 'limit-wrap';
+  el.innerHTML = `<div class="limit-card"><div class="lm-e">🌙</div><h2>Bugungi o‘qish vaqti tugadi</h2>
+    <p>Ko‘zlaringga dam ber. Ertaga yangi kitoblar seni kutadi!</p>
+    <button class="btn big" data-l="ok">Yaxshi</button><button class="lnk" data-l="par">Ota-ona: yana 15 daqiqa</button></div>`;
+  document.body.appendChild(el);
+  el.querySelector('[data-l="ok"]').onclick = () => { el.remove(); document.querySelectorAll('.treader, .reader, .player, .rd, .sheet-wrap').forEach((x) => x.remove()); route = 'home'; render(); };
+  el.querySelector('[data-l="par"]').onclick = () => parentGate(() => { unlockedUntil = Date.now() + 15 * 60000; el.remove(); });
+  return true;
+}
+// Ota-ona darvozasi: bola yecha olmaydigan ko'paytirish misoli
+function parentGate(ok) {
+  const a = 6 + Math.floor(Math.random() * 4), b = 6 + Math.floor(Math.random() * 4);
+  const el = document.createElement('div'); el.className = 'sheet-wrap in cert-wrap';
+  el.innerHTML = `<div class="sheet gate" style="transform:none"><button class="icon-btn close" aria-label="Yopish">${I.close()}</button>
+    <h2>Faqat ota-onalar uchun</h2><p>Davom etish uchun misolni yeching:</p>
+    <div class="g-q">${a} × ${b} = ?</div>
+    <input id="gAns" inputmode="numeric" maxlength="3" autocomplete="off" aria-label="Javob">
+    <button class="btn big" id="gOk">Kirish</button></div>`;
+  document.body.appendChild(el);
+  const inp = el.querySelector('#gAns'); setTimeout(() => inp.focus(), 50);
+  const go = () => { if (+inp.value === a * b) { el.remove(); ok(); } else { inp.value = ''; inp.classList.add('bad'); setTimeout(() => inp.classList.remove('bad'), 500); } };
+  el.querySelector('#gOk').onclick = go; inp.onkeydown = (e) => { if (e.key === 'Enter') go(); };
+  el.querySelector('.close').onclick = () => el.remove();
+}
+const mins = (sec) => { const m = Math.round(sec / 60); return m < 60 ? m + ' daq' : Math.floor(m / 60) + ' s ' + (m % 60) + ' d'; };
+function scrParents() {
+  const u = user(); const p = par(); const v = vaqt(); const d = doneMap();
+  const days = [...Array(7)].map((_, k) => { const x = new Date(); x.setDate(x.getDate() - 6 + k); return { k: dkey(x), l: ['Ya', 'Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh'][x.getDay()], s: v[dkey(x)] || 0 }; });
+  const mx = Math.max(600, ...days.map((x) => x.s));
+  const week = days.reduce((a, x) => a + x.s, 0);
+  const kinds = Object.values(d).reduce((a, x) => { a[x.k] = (a[x.k] || 0) + 1; return a; }, {});
+  const last = Object.entries(d).sort((a, b) => b[1].t - a[1].t).slice(0, 5).map(([id, x]) => [byId()[id], x]).filter((x) => x[0]);
+  $app.innerHTML = `<main class="page par">
+    <header class="bar-h"><button class="icon-btn" data-go="me" aria-label="Orqaga">${I.back()}</button><h1>Ota-onalar bo‘limi</h1></header>
+    <section class="p-card">
+      <h2>${esc(u.name)}ning o‘qishi</h2>
+      <div class="p-stats"><div><b>${mins(todaySec())}</b><span>bugun</span></div><div><b>${mins(week)}</b><span>shu hafta</span></div><div><b>${monthCount()}</b><span>shu oy tugatgan</span></div></div>
+      <div class="p-chart" role="img" aria-label="Oxirgi 7 kunlik o‘qish vaqti">${days.map((x) => `<div><i style="height:${Math.max(3, Math.round((x.s / mx) * 100))}%" title="${mins(x.s)}"></i><span>${x.l}</span></div>`).join('')}</div>
+      <p class="p-sum">Jami: ${kinds.text || 0} ta kitob o‘qildi · ${kinds.audio || 0} ta ertak tinglandi · ${kinds.quiz || 0} ta viktorina · ${earned().length} ta stiker</p>
+      ${last.length ? `<h3>Oxirgi tugatganlari</h3><ul class="p-last">${last.map(([b, x]) => `<li><b>${esc(b.title)}</b><span>${new Date(x.t).getDate()}-${OY[new Date(x.t).getMonth()]}</span></li>`).join('')}</ul>` : ''}
+    </section>
+    <section class="p-card">
+      <h2>Kunlik o‘qish vaqti</h2><p class="p-note">Belgilangan vaqt tugagach, ilova dam olishni taklif qiladi.</p>
+      <div class="p-opts">${[0, 15, 30, 45, 60, 90].map((m) => `<button class="chip ${p.limit === m ? 'on' : ''}" data-lim="${m}">${m ? m + ' daqiqa' : 'Cheklovsiz'}</button>`).join('')}</div>
+    </section>
+  </main>`;
+  $app.querySelectorAll('[data-lim]').forEach((b) => b.onclick = () => { setPar({ limit: +b.dataset.lim }); unlockedUntil = 0; scrParents(); toast('Saqlandi'); });
+}
+// Oylik reyting (Top 3) — muallif ruxsat bergach yoqiladi (ota-ona ruxsati bilan)
+function syncScore() {}
+function loadTop() {}
+function topCard() { return ''; }
 
 // ---------- Viktorina ----------
 let QUIZ = null;
@@ -384,6 +500,7 @@ function scrHome() {
       <figcaption><b>Shavkat Mirziyoyev</b><span>O‘zbekiston Respublikasi Prezidenti</span></figcaption>
     </figure>
     ${challengeCard()}
+    ${topCard()}
     <section class="ribbons" aria-label="Yosh bo‘limlari">
       ${GROUPS.map((x) => `<button class="rib ${x.id === g ? 'on' : ''}" data-sel="${x.id}" style="--gc:${x.color};--gs:${x.soft}"><b>${x.age}</b><span>yosh</span></button>`).join('')}
     </section>
@@ -438,8 +555,8 @@ function scrShelf() {
       <div><b>${st.done}</b><span>tugatilgan</span></div>
       <div><b>${st.pages}</b><span>sahifa</span></div>
     </section>
-    <section class="album"><h2>Stikerlar albomim <span>${Object.keys(doneMap()).length} / ${STICKERS.length}</span></h2>
-      <div class="al-grid">${STICKERS.map((e, k) => `<i class="${k < Object.keys(doneMap()).length ? 'on' : ''}">${k < Object.keys(doneMap()).length ? e : '?'}</i>`).join('')}</div>
+    <section class="album"><h2>Stikerlar albomim <span>${earned().length} / ${STICKERS.length}</span></h2>
+      <div class="al-grid">${STICKERS.map((st, k) => { const on = earned().includes(k); return `<figure class="${on ? 'on r' + st[2] : ''}">${stickerSvg(k, !on)}<figcaption>${on ? st[1] : RARE[st[2]]}</figcaption></figure>`; }).join('')}</div>
       <p class="al-hint">Har bir tugatilgan kitob, tinglangan ertak va yechilgan viktorina uchun yangi stiker olasan.</p>
     </section>
     <section class="badges"><h2>Yutuqlarim</h2>
@@ -496,7 +613,9 @@ function scrMe() {
       <div class="ages">${GROUPS.map((g) => `<button type="button" class="age ${g.id === u.g ? 'on' : ''}" data-age="${g.id}" style="--gc:${g.color};--gs:${g.soft}"><b>${g.age}</b><span>${g.title}</span></button>`).join('')}</div>
       <button class="btn big" type="submit">Saqlash</button>
     </form>
+    <button class="par-entry" id="toPar"><span>👨‍👩‍👧</span><div><b>Ota-onalar bo‘limi</b><em>O‘qish vaqti, statistika, kunlik cheklov</em></div>${I.back()}</button>
   </main>`;
+  $app.querySelector('#toPar').onclick = () => parentGate(() => { route = 'ota'; render(); });
   let age = u.g;
   $app.querySelectorAll('[data-age]').forEach((b) => b.onclick = () => { age = b.dataset.age; $app.querySelectorAll('[data-age]').forEach((x) => x.classList.toggle('on', x === b)); });
   $app.querySelector('#pf').onsubmit = (e) => {
@@ -508,6 +627,7 @@ function scrMe() {
 // Kitob haqida pastdan chiquvchi oyna
 function openBook(id) {
   const b = byId()[id]; if (!b) return;
+  if (checkLimit()) return;
   if (b.kind === 'audio') { openAudio(b); return; }
   const g = G[b.g];
   const p = store.progress(b.id);
@@ -702,7 +822,7 @@ function bind() {
 
 function render() {
   if (!user()) { scrWelcome(); return; }
-  ({ home: scrHome, search: scrSearch, shelf: scrShelf, author: scrAuthor, me: scrMe }[route] || scrHome)();
+  ({ home: scrHome, search: scrSearch, shelf: scrShelf, author: scrAuthor, me: scrMe, ota: scrParents }[route] || scrHome)();
   bind();
 }
 
@@ -724,6 +844,7 @@ window.addEventListener('sahifam-update', () => {
 });
 
 loadCatalog().then(render);
+loadTop(); syncScore();
 render();
 // Shu kod muvaffaqiyatli ishga tushdi — yuklovchi buni eslab qoladi
 try { localStorage.setItem('sahifam:live-ok', String(LIVE)); } catch (e) { /* */ }

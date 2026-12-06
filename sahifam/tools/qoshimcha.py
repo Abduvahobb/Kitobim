@@ -82,9 +82,17 @@ JUNKRU = re.compile(r'редакци|Википроект|Википеди|Фо�
 tm = os.path.join(src, 'tillar/meta.json')
 if os.path.exists(tm):
     for x in json.load(open(tm)):
-        if x['id'] == 'en17396':
+        if x['id'] in ('en17396', 'en2142'):
             continue
-        t = open(os.path.join(src, 'tillar', x['id'] + '.txt'), encoding='utf-8').read()
+        fid = x['id']
+        if x['lang'] == 'ru':
+            # Vikiteka qidiruvi ba'zan boshqa sahifani topadi: muallif familiyasi mos kelmasa tashlaymiz
+            pg = x.get('page', '')
+            if x['author'].split()[-1] not in pg or re.search(r'Примечан|Помета|/|Басни', pg):
+                continue
+            import hashlib
+            x = dict(x, id='rw' + hashlib.md5(pg.encode()).hexdigest()[:6])
+        t = open(os.path.join(src, 'tillar', fid + '.txt'), encoding='utf-8').read()
         paras = [p for p in t.split('\n\n') if not re.match(r'^\s*\[Illustration', p) and not p.startswith('Produced by') and not JUNKRU.search(p)]
         t = '\n\n'.join(paras)
         open(f"texts/{x['id']}.txt", 'w', encoding='utf-8').write(t)
