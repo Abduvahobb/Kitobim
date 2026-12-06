@@ -1,0 +1,218 @@
+[
+{
+"id": "en11",
+"title": "Alice's Adventures in Wonderland",
+"author": "Lewis Carroll",
+"g": "h710",
+"lang": "en",
+"chars": 143943
+},
+{
+"id": "en16",
+"title": "Peter Pan",
+"author": "J. M. Barrie",
+"g": "h710",
+"lang": "en",
+"chars": 255429
+},
+{
+"id": "en236",
+"title": "The Jungle Book",
+"author": "Rudyard Kipling",
+"g": "h710",
+"lang": "en",
+"chars": 271384
+},
+{
+"id": "en120",
+"title": "Treasure Island",
+"author": "Robert Louis Stevenson",
+"g": "s1014",
+"lang": "en",
+"chars": 362944
+},
+{
+"id": "en55",
+"title": "The Wonderful Wizard of Oz",
+"author": "L. Frank Baum",
+"g": "h710",
+"lang": "en",
+"chars": 207666
+},
+{
+"id": "en2591",
+"title": "Grimms' Fairy Tales",
+"author": "Brothers Grimm",
+"g": "e57",
+"lang": "en",
+"chars": 519638
+},
+{
+"id": "en1597",
+"title": "Andersen's Fairy Tales",
+"author": "Hans Christian Andersen",
+"g": "e57",
+"lang": "en",
+"chars": 298734
+},
+{
+"id": "en19994",
+"title": "Aesop's Fables",
+"author": "Aesop",
+"g": "e57",
+"lang": "en",
+"chars": 143762
+},
+{
+"id": "en271",
+"title": "Black Beauty",
+"author": "Anna Sewell",
+"g": "h710",
+"lang": "en",
+"chars": 303124
+},
+{
+"id": "en113",
+"title": "The Secret Garden",
+"author": "Frances Hodgson Burnett",
+"g": "s1014",
+"lang": "en",
+"chars": 428443
+},
+{
+"id": "en500",
+"title": "The Adventures of Pinocchio",
+"author": "Carlo Collodi",
+"g": "h710",
+"lang": "en",
+"chars": 213493
+},
+{
+"id": "en289",
+"title": "The Wind in the Willows",
+"author": "Kenneth Grahame",
+"g": "h710",
+"lang": "en",
+"chars": 324645
+},
+{
+"id": "en2781",
+"title": "Just So Stories",
+"author": "Rudyard Kipling",
+"g": "e57",
+"lang": "en",
+"chars": 156694
+},
+{
+"id": "en74",
+"title": "The Adventures of Tom Sawyer",
+"author": "Mark Twain",
+"g": "s1014",
+"lang": "en",
+"chars": 392360
+},
+{
+"id": "en1448",
+"title": "Heidi",
+"author": "Johanna Spyri",
+"g": "h710",
+"lang": "en",
+"chars": 489702
+},
+{
+"id": "en1874",
+"title": "The Railway Children",
+"author": "E. Nesbit",
+"g": "h710",
+"lang": "en",
+"chars": 325183
+},
+{
+"id": "en17396",
+"title": "The Tale of Peter Rabbit",
+"author": "Beatrix Potter",
+"g": "k35",
+"lang": "en",
+"chars": 430907
+},
+{
+"id": "en14838",
+"title": "The Tale of Peter Rabbit (illustrated)",
+"author": "Beatrix Potter",
+"g": "k35",
+"lang": "en",
+"chars": 5839
+},
+{
+"id": "ru19",
+"title": "Сказка о рыбаке и рыбке",
+"author": "Александр Пушкин",
+"g": "e57",
+"lang": "ru",
+"chars": 8613
+},
+{
+"id": "ru20",
+"title": "Сказка о царе Салтане",
+"author": "Александр Пушкин",
+"g": "e57",
+"lang": "ru",
+"chars": 24854
+},
+{
+"id": "ru21",
+"title": "Сказка о мёртвой царевне и о семи богатырях",
+"author": "Александр Пушкин",
+"g": "e57",
+"lang": "ru",
+"chars": 14530
+},
+{
+"id": "ru22",
+"title": "Сказка о золотом петушке",
+"author": "Александр Пушкин",
+"g": "e57",
+"lang": "ru",
+"chars": 5991
+},
+{
+"id": "ru23",
+"title": "Сказка о попе и о работнике его Балде",
+"author": "Александр Пушкин",
+"g": "e57",
+"lang": "ru",
+"chars": 5855
+},
+{
+"id": "ru24",
+"title": "Кавказский пленник",
+"author": "Лев Толстой",
+"g": "s1014",
+"lang": "ru",
+"chars": 42179
+},
+{
+"id": "ru25",
+"title": "Филипок",
+"author": "Лев Толстой",
+"g": "k35",
+"lang": "ru",
+"chars": 2608
+},
+{
+"id": "ru26",
+"title": "Каштанка",
+"author": "Антон Чехов",
+"g": "h710",
+"lang": "ru",
+"chars": 38046
+},
+{
+"id": "ru27",
+"title": "Мальчик у Христа на ёлке",
+"author": "Фёдор Достоевский",
+"g": "h710",
+"lang": "ru",
+"chars": 10809
+}
+]
