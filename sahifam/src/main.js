@@ -8,7 +8,8 @@ import './style.css';
 import { store } from './store.js';
 import { I } from './icons.js';
 import { openReader, ensureSaved, esc } from './reader.js';
-import { APP, AUTHOR, GROUPS, REMOTE_CATALOG, LIVE_CDN } from './config.js';
+import { APP, AUTHOR, GROUPS, REMOTE_CATALOG, LIVE_CDN, VILOYATLAR } from './config.js';
+import { sendScore, deleteScore, top3 } from './reyting.js';
 import { getJson } from './net.js';
 import { get as idbGet, set as idbSet } from 'idb-keyval';
 import { drawCertificate, saveImage } from './cert.js';
@@ -291,13 +292,34 @@ function scrParents() {
       <h2>Kunlik o‘qish vaqti</h2><p class="p-note">Belgilangan vaqt tugagach, ilova dam olishni taklif qiladi.</p>
       <div class="p-opts">${[0, 15, 30, 45, 60, 90].map((m) => `<button class="chip ${p.limit === m ? 'on' : ''}" data-lim="${m}">${m ? m + ' daqiqa' : 'Cheklovsiz'}</button>`).join('')}</div>
     </section>
+    <section class="p-card">
+      <h2>Oy yulduzlari reytingi</h2>
+      <p class="p-note">Har oy eng ko‘p kitob o‘qigan 3 ta bola bosh sahifada ko‘rsatiladi. Ruxsat bersangiz, faqat <b>ismi</b>, <b>viloyati</b> va <b>shu oy o‘qigan kitoblari soni</b> yuboriladi. Telefon raqami, rasm yoki boshqa ma’lumot yuborilmaydi. Istalgan vaqtda o‘chirib qo‘yishingiz mumkin.</p>
+      <label class="p-sw"><input type="checkbox" id="rOn" ${p.reyting ? 'checked' : ''}><span>Reytingda ishtirok etish</span></label>
+      <select id="rVil" ${p.reyting ? '' : 'disabled'} aria-label="Viloyat"><option value="">Viloyatni tanlang</option>${VILOYATLAR.map((x) => `<option ${p.viloyat === x ? 'selected' : ''}>${x}</option>`).join('')}</select>
+    </section>
   </main>`;
   $app.querySelectorAll('[data-lim]').forEach((b) => b.onclick = () => { setPar({ limit: +b.dataset.lim }); unlockedUntil = 0; scrParents(); toast('Saqlandi'); });
+  const on = $app.querySelector('#rOn'), vil = $app.querySelector('#rVil');
+  on.onchange = () => { vil.disabled = !on.checked; setPar({ reyting: on.checked }); if (on.checked) { if (!par().viloyat) toast('Endi viloyatni tanlang'); syncScore(); } else { deleteScore(); toast('Reytingdan chiqarildi'); } };
+  vil.onchange = () => { setPar({ viloyat: vil.value }); syncScore(); toast('Saqlandi'); };
 }
-// Oylik reyting (Top 3) — muallif ruxsat bergach yoqiladi (ota-ona ruxsati bilan)
-function syncScore() {}
-function loadTop() {}
-function topCard() { return ''; }
+// ---------- Oy yulduzlari (Top 3) — faqat ota-ona ruxsati bilan ----------
+function syncScore() {
+  const p = par(); if (!p.reyting || !p.viloyat) return;
+  sendScore(user().name.split(' ')[0], p.viloyat, monthCount()).then(loadTop).catch(() => {});
+}
+let TOP = null;
+function loadTop() {
+  top3().then((r) => { TOP = r; const el = document.getElementById('topBox'); if (el) el.outerHTML = topCard(); }).catch(() => { TOP = []; });
+}
+function topCard() {
+  if (!TOP || !TOP.length) return '<div id="topBox"></div>';
+  const m = ['🥇', '🥈', '🥉']; const now = new Date();
+  return `<section class="top3" id="topBox"><h2>${OY[now.getMonth()][0].toUpperCase() + OY[now.getMonth()].slice(1)} oyi yulduzlari</h2>
+    <ol>${TOP.map((x, k) => `<li class="t${k}"><span class="tm">${m[k]}</span><div><b>${esc(x.ism)}</b><em>${esc(x.viloyat)}</em></div><strong>${x.soni}<small>ta</small></strong></li>`).join('')}</ol>
+    ${par().reyting ? '' : '<p>Reytingga qo‘shilish uchun ota-onang <b>Profil → Ota-onalar bo‘limi</b>ga kirsin.</p>'}</section>`;
+}
 
 // ---------- Viktorina ----------
 let QUIZ = null;
@@ -554,7 +576,7 @@ function scrAuthor() {
       <ul>
         <li><b>${catalog.books.length} ta kitob</b> — barchasi bepul</li>
         <li><b>Internetsiz o‘qish</b> — kitobni bir marta saqlasang bo‘ldi</li>
-        <li><b>Reklama yo‘q</b>, ma’lumot yig‘ilmaydi</li>
+        <li><b>Reklama yo‘q</b>. Ma’lumot faqat ota-ona reytingga ruxsat bersa yuboriladi (ism, viloyat, kitoblar soni)</li>
         <li><b>Qayerda to‘xtaganing</b> eslab qolinadi</li>
       </ul>
       <p class="src">Kitoblar manbasi: Ziyouz.com elektron kutubxonasi. Mualliflik huquqi asar mualliflari va nashriyotlarga tegishli.</p>
