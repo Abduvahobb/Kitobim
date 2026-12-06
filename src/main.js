@@ -11,6 +11,7 @@ import { cachedCloud, fetchCloud, applyBooks, applyTexts, isAuthorName, authorSi
 import { scrAuthor } from './panel.js';
 
 const app = document.getElementById('app');
+window.addEventListener('app-storage-error', () => toast('Ma’lumot saqlanmadi. Xotirani tekshiring.'));
 const overlay = document.createElement('div');
 document.body.appendChild(overlay);
 

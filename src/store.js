@@ -29,7 +29,7 @@ async function hashPass(key, password) {
 }
 
 function persist() {
-  try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) { /* e'tiborsiz */ }
+  try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) { console.error('Local storage write failed', e); window.dispatchEvent(new Event('app-storage-error')); }
 }
 
 export const store = {

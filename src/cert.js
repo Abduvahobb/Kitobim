@@ -42,7 +42,7 @@ export async function drawCertificate(c, t) {
   x.fillStyle = '#5B6B79'; x.font = `400 32px ${body}`;
   x.fillText(t.certGiven, W / 2, 400);
   x.fillStyle = '#1B2A41'; x.font = `800 76px ${head}`;
-  x.fillText(c.name, W / 2, 510);
+  x.fillText(String(c.name || ''), W / 2, 510, W - 300);
   x.strokeStyle = '#C9D3CF'; x.lineWidth = 2;
   x.beginPath(); x.moveTo(W / 2 - 420, 545); x.lineTo(W / 2 + 420, 545); x.stroke();
   x.fillStyle = '#1B2A41'; x.font = `400 34px ${body}`;

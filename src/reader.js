@@ -83,14 +83,14 @@ export function openReader(root, book, title, t, onClose, toast) {
   async function openLocal(r) {
     let last;
     // Faqat kerakli bo'laklar o'qiladi (butun fayl xotiraga olinmaydi) — 100–250 MB lik kitoblar ham
-    try { return await pdfjsLib.getDocument({ url: r.url, rangeChunkSize: 1 << 20, disableAutoFetch: true, disableStream: true }).promise; } catch (e) { last = e; console.warn('range', e); }
+    try { return await pdfjsLib.getDocument({ isEvalSupported: false, url: r.url, rangeChunkSize: 1 << 20, disableAutoFetch: true, disableStream: true }).promise; } catch (e) { last = e; console.warn('range', e); }
     if (closed) throw last;
-    try { return await pdfjsLib.getDocument({ url: r.url, disableRange: true, disableStream: true }).promise; } catch (e) { last = e; console.warn('full', e); }
+    try { return await pdfjsLib.getDocument({ isEvalSupported: false, url: r.url, disableRange: true, disableStream: true }).promise; } catch (e) { last = e; console.warn('full', e); }
     if (closed) throw last;
     // Juda katta faylni to'liq xotiraga o'qish telefonni "qotiradi" — faqat 60 MB gacha
     if (r.size && r.size > 60 * 1024 * 1024) throw last;
     const data = await nativeReadAll(r.path);
-    return await pdfjsLib.getDocument({ data }).promise;
+    return await pdfjsLib.getDocument({ isEvalSupported: false, data }).promise;
   }
 
   async function load() {
@@ -102,7 +102,7 @@ export function openReader(root, book, title, t, onClose, toast) {
       };
       if (book.bundled) {
         // Ilova ichidagi kitob: yuklab olish shart emas
-        pdf = await pdfjsLib.getDocument({ url: book.bundled, rangeChunkSize: 1 << 20 }).promise;
+        pdf = await pdfjsLib.getDocument({ isEvalSupported: false, url: book.bundled, rangeChunkSize: 1 << 20 }).promise;
       } else if (isNative()) {
         // Telefonda: fayl xotiraga to'liq yuklanmaydi (katta kitoblar ham ochiladi)
         const r = await nativeBookUrl(book, prog, { reverse: tries % 2 === 1 });
@@ -121,7 +121,7 @@ export function openReader(root, book, title, t, onClose, toast) {
       } else {
         buffer = await fetchBook(book, prog);
         updateSaveBtn();
-        pdf = await pdfjsLib.getDocument({ data: new Uint8Array(buffer.slice(0)) }).promise;
+        pdf = await pdfjsLib.getDocument({ isEvalSupported: false, data: new Uint8Array(buffer.slice(0)) }).promise;
       }
       if (closed) { dispose(); return; }
       if (page > pdf.numPages) page = 1;
@@ -141,7 +141,9 @@ export function openReader(root, book, title, t, onClose, toast) {
 
   async function render() {
     if (!pdf || closed) return;
-    const p = await pdf.getPage(page);
+    const requestedPage = page;
+    const p = await pdf.getPage(requestedPage);
+    if (closed || requestedPage !== page) return;
     const base = p.getViewport({ scale: 1 });
     // Telefonda bet ekran kengligiga, kompyuterda butun bet ekranga sig'adigan qilib ko'rsatiladi
     const availW = Math.max(200, pagesEl.clientWidth - 24);
@@ -158,6 +160,8 @@ export function openReader(root, book, title, t, onClose, toast) {
     const vp = p.getViewport({ scale: sc });
     const canvas = pagesEl.querySelector('canvas');
     if (!canvas) return;
+    if (renderTask) { try { renderTask.cancel(); await renderTask.promise; } catch (e) {} }
+    if (closed || requestedPage !== page) return;
     canvas.width = Math.floor(vp.width);
     canvas.height = Math.floor(vp.height);
     canvas.style.width = Math.floor(base.width * cssScale) + 'px';
@@ -167,7 +171,11 @@ export function openReader(root, book, title, t, onClose, toast) {
     try { await renderTask.promise; } catch (e) { return; }
     $('pg').value = page;
     $('count').textContent = `${page} / ${pdf.numPages}`;
-    store.setProgress(book.id, { page, pages: pdf.numPages, title: book.title, color: book.color });
+    if (closed || requestedPage !== page) return;
+    const previous = store.progress(book.id);
+    const visited = new Set(previous && previous.pages === pdf.numPages && previous.mode !== 'text' && Array.isArray(previous.visited) ? previous.visited : []);
+    visited.add(requestedPage);
+    store.setProgress(book.id, { page: requestedPage, pages: pdf.numPages, mode: 'pdf', visited: [...visited], title: book.title, color: book.color });
   }
 
   function go(n) {

@@ -6,7 +6,7 @@ export const REMOTE_CATALOG = 'https://github.com/Abduvahobb/Kitobim/releases/do
 // GitHub ochilmaydigan tarmoqlar uchun zaxira nusxa (jsDelivr CDN, main shoxobchadagi fayl)
 export const REMOTE_CATALOG_MIRROR = 'https://cdn.jsdelivr.net/gh/Abduvahobb/Kitobim@main/public/catalog.json';
 
-export const APP_VERSION = '1.0.0';
+export const APP_VERSION = '1.0.1';
 
 // Ilova muallifi
 export const AUTHOR = { name: 'Vahobjonov Abduvahob', full: 'Vahobjonov Abduvahob Rustamjon o‘g‘li', phone: '+998 98 007 69 56', telegram: 'Vakhobov47' };
