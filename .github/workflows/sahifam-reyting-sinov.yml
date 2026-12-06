@@ -1,0 +1,20 @@
+name: sahifam-reyting-sinov
+on:
+  push:
+    branches: [sahifam-skan]
+    paths: ['.github/workflows/sahifam-reyting-sinov.yml']
+permissions: { contents: write }
+jobs:
+  sinov:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reytingni sinash (yozish, o'qish, ruxsatsiz yozish, o'chirish)
+        run: |
+          B="https://firestore.googleapis.com/v1/projects/kitobim-56f45/databases/(default)/documents"
+          K="key=AIzaSyA-b7I4Q-qUnDnr_iQk5hDNQsqpws3kM4o"
+          C="sahifam_reyting_$(date -u +%Y-%m)"
+          { echo "1 yozish:"; curl -s -o /dev/null -w "%{http_code}\n" -X PATCH "$B/$C/sinov_tekshiruv?$K" -H 'Content-Type: application/json' -d '{"fields":{"ism":{"stringValue":"Sinov"},"viloyat":{"stringValue":"Andijon"},"soni":{"integerValue":"0"},"vaqt":{"integerValue":"1"}}}'
+            echo "2 top3:"; curl -s -X POST "$B:runQuery?$K" -H 'Content-Type: application/json' -d "{\"structuredQuery\":{\"from\":[{\"collectionId\":\"$C\"}],\"orderBy\":[{\"field\":{\"fieldPath\":\"soni\"},\"direction\":\"DESCENDING\"}],\"limit\":3}}" | head -c 600; echo
+            echo "3 ortiqcha maydon (rad etilishi kerak):"; curl -s -o /dev/null -w "%{http_code}\n" -X PATCH "$B/$C/sinov2?$K" -H 'Content-Type: application/json' -d '{"fields":{"ism":{"stringValue":"x"},"tel":{"stringValue":"123"}}}'
+            echo "4 boshqa joy (rad etilishi kerak):"; curl -s -o /dev/null -w "%{http_code}\n" -X PATCH "$B/boshqa/sinov?$K" -H 'Content-Type: application/json' -d '{"fields":{"a":{"stringValue":"x"}}}'
+            echo "5 o'chirish:"; curl -s -o /dev/null -w "%{http_code}\n" -X DELETE "$B/$C/sinov_tekshiruv?$K"; } | tee natija.txt
