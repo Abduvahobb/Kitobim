@@ -48,6 +48,14 @@ const shot = (n) => { try { execSync(`adb exec-out screencap -p > ekran/${n}.png
   await ev(`document.querySelector('[data-go="home"]').click()`); await sleep(1500); shot('5-asosiy-davom');
   await ev(`document.querySelector('[data-go="shelf"]').click()`); await sleep(1500); shot('6-javonim');
   await ev(`document.querySelector('[data-go="author"]').click()`); await sleep(1500); shot('7-muallif');
+  // Android "Orqaga" tugmasi: muallif sahifasidan bosh sahifaga qaytishi, ilova yopilmasligi kerak
+  const focus = () => { try { return execSync('adb shell dumpsys window | grep -E "mCurrentFocus|mFocusedApp" | head -2', { timeout: 20000 }).toString(); } catch (e) { return ''; } };
+  execSync('adb shell input keyevent 4'); await sleep(1500);
+  console.log('ORQAGA-1 bosh sahifa:', await ev(`!!document.querySelector('.hero')`), /sahifam/.test(focus()));
+  await ev(`document.querySelector('[data-book]').click()`); await sleep(1200);
+  execSync('adb shell input keyevent 4'); await sleep(1200);
+  console.log('ORQAGA-2 oyna yopildi:', await ev(`!document.querySelector('.sheet-wrap, .player')`), /sahifam/.test(focus()));
+  shot('8-orqaga');
   console.log('OCHILMAGAN:', bad.length, bad.join(' '));
   ws.close(); process.exit(0);
 })().catch((e) => { console.error('XATO', e); process.exit(1); });
