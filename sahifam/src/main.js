@@ -79,12 +79,10 @@ function stats() {
 
 // ---------- Umumiy bo'laklar ----------
 function logo(size = 44) {
-  return `<svg width="${size}" height="${size}" viewBox="0 0 64 64" aria-hidden="true">
-    <rect width="64" height="64" rx="18" fill="#5B3FD4"/>
-    <path d="M14 18c6-3 12-3 18 1v29c-6-4-12-4-18-1z" fill="#FFFFFF"/>
-    <path d="M50 18c-6-3-12-3-18 1v29c6-4 12-4 18-1z" fill="#FFD25C"/>
-    <path d="M50 18c-6-3-12-3-18 1v8c6-3 12-3 18 0z" fill="#FFB020"/>
-    <path d="M32 19v29" stroke="#3B2797" stroke-width="2.4" stroke-linecap="round"/>
+  // Logo ma'nosi: kitoblar — zinapoya. Har bir o'qilgan kitob bolani bir pog'ona yuqoriga ko'taradi va u orzusi — yulduzga yetadi.
+  return `<svg width="${size}" height="${size}" viewBox="0 0 512 512" aria-hidden="true">
+    <rect width="512" height="512" rx="120" fill="#5B3FD4"/>
+    <g transform="translate(256 256) scale(1.06) translate(-256 -256) translate(-12 -2)"> <g fill="#FFE29A"><circle cx="98" cy="96" r="6"/><circle cx="150" cy="150" r="4"/><circle cx="420" cy="200" r="5"/></g> <rect x="96" y="380" width="320" height="52" rx="12" fill="#fff"/> <rect x="96" y="380" width="22" height="52" rx="8" fill="#E3DEFA"/> <rect x="168" y="318" width="248" height="52" rx="12" fill="#FFC23D"/> <rect x="168" y="318" width="22" height="52" rx="8" fill="#F5A600"/> <rect x="240" y="256" width="176" height="52" rx="12" fill="#FF8FB1"/> <rect x="240" y="256" width="22" height="52" rx="8" fill="#E8628B"/> <circle cx="330" cy="166" r="22" fill="#FFE29A"/> <path d="M330 190v42" stroke="#FFE29A" stroke-width="16" stroke-linecap="round"/> <path d="M330 232l-16 22M330 232l16 22" stroke="#FFE29A" stroke-width="14" stroke-linecap="round"/> <path d="M330 202l-22 16M330 202l40-48" stroke="#FFE29A" stroke-width="12" stroke-linecap="round"/> <path d="M398 84l12 26 28 3-21 19 6 28-25-14-25 14 6-28-21-19 28-3z" fill="#FFC23D"/> </g>
   </svg>`;
 }
 

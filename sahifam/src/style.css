@@ -30,7 +30,7 @@ h1, h2 { font-family: var(--display); font-weight: 600; margin: 0; letter-spacin
 .welcome { min-height: 100vh; background: radial-gradient(120% 70% at 50% 0%, #6F55E6 0%, var(--p) 45%, var(--p-d) 100%); padding: calc(40px + env(safe-area-inset-top)) 16px 32px; display: flex; flex-direction: column; gap: 26px; }
 .w-top { text-align: center; color: #fff; display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .w-top svg { filter: drop-shadow(0 8px 18px rgba(0,0,0,.25)); }
-.w-top svg rect { fill: #fff; } .w-top svg path:first-of-type { fill: var(--p-l); }
+.w-top svg { border-radius: 18px; box-shadow: 0 0 0 3px rgba(255,255,255,.85), 0 12px 30px -8px rgba(20,10,60,.5); }
 .w-top h1 { font-size: 44px; font-weight: 600; }
 .w-top p { margin: 0; opacity: .9; font-size: 17px; }
 .w-card { background: var(--card); border-radius: 26px; padding: 22px 18px; display: flex; flex-direction: column; gap: 10px; box-shadow: var(--sh-2); max-width: 480px; width: 100%; margin: 0 auto; }
