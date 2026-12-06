@@ -1,0 +1,549 @@
+SAMAD SHOYQULOV
+
+Tunni
+
+2.816
+
+MUHARRIRLAR CHORI AVAZ VA RAVSHAN FAYZ
+
+Shoyqulov, Samad.
+
+Mo‘’jizakor moshinlar: (Maktabgacha va kichik yoshdagi maktab bolalari uchun). — T.: Cho‘lpon, 1992.— 24 6.: rasm.
+
+Qadrli bolalar)
+
+Orangizda sayr-sayohatni xush ko‘rmaydiganlar topilmasa kerak. Ammo qo‘lingizdagi kitobcha ko‘pchiligingizga tamomila notanish, mo‘’jizakor.
+
+elektroi hisoblash mashinalar olamiga boshlaydi. Donish bobo va u kishining qiziquvchan nabirasi Aqlbek bilan bo‘ladigan bu sayohatingiz ko‘ngildagidek o‘tishiga hech shak-shubha yo‘q.
+
+Shaykulov, Samad. Tainstvennme mashinm: Dlya doshkol’noto i mladshego shkol’nogo vozrasta.
+
+BEK 32.816
+
+4802030000 — 15
+
+Sh. 560 (04)—92
+
+ISBN 5-8250-0328-2
+
+2—92 €) Samad Shoyqulov, 1992 y.
+
+Junhuriyatimiz mustaqilligiga bag‘ishladiy
+
+TBULIM
+
+Donish bobo nabiralari ichida Aqlbekni alohida mehr bilan suyadi. U zukkoligi, qiziquvchanligi, savollar beraverib kattalarni holi-joniga qo‘ymasligi bilan ajralib turadi.
+
+Qunlardan bir kuni Donish 6060 Aqlbekka dedi:
+
+— Xohlaysanmi, men seni g‘aroyibotlar olamiga sayrga olib chiqaman)1
+
+— Xohlayman,— dedi ko‘zlari chaqnab Aqlbek.
+
+— Unda ko‘zlaringni yum. Uchgacha sanayman..
+
+Buni qarangki, Aqlbek ko‘zini yumib oyca, bobosi bilan g‘aroyib bir shaharda turganmish.
+
+— Bobojon, biz Qanday Shaharga kelib qoldik,— so‘radi
+
+Aqlbek ajablanib. .
+
+— Bu shahar, bolajonim, mo‘’jizakor moshinlar shahri.
+
+— Rostdanmi, bobojon
+
+.k — Rostdan, ular ko‘p narsalarga qodir. Bu moshinlar bog‘cha bolalariga rasmlar chizib, musiqalar chalib, ertaklar aytib beradilar, alla aytib uxlatadilar.
+
+— Rasm chizib, musiqa chalib, ertaklar aytib beradi, deysizmiyo Shu moshinlar-a7 Bobojon, nimagadir hech ishongim kelmayapti2
+
+— Aqlbek, yaxshisi senga batafsilroq so‘zlab bera qolay.
+
+KMo‘’jizakorz moshinlar. haqida ko‘p rivoyatlar, afsonalar qadim-qadim zamonlardan mavjud. Ulug‘ alloma bobomiz Hazrat Navoiy ham kFarhod va Shirinz dostonida "mo‘’jizakora moshin haqida gapirgan.
+
+Bir necha yuz yillar muqaddam yashab ijod etgan, dunyoga mashhur riyoziyotchi bobokalonimiz al-Xorazmiy esa kmo‘’jizaqore moshinning ishlash zamini bo‘lmish algoritmlarga asos solgan.
+
+Algoritm so‘zi bobokalonimiz al-Xorazmiy nomlaridan olingan. Algoritm — bu kmo‘’jizakora moshindan natija olish imkonini beruvchi kerakli sondagi ishlar, yo‘l-yo‘riqlar, qoidalar ketma-ketligidir.
+
+Masalan, sening har ertalab turib kiyinishing tartibi ham ma’lum bir algoritidir.
+
+Juda uzoq izlanuvlardan so‘ng birinchi bor yaratilgan mo‘’jizakor moshin xuddi o‘zimiz yashaydigan uy singari juda katta bo‘lgan ekan.
+
+— Nimaga bunday katta qilib yasashgan, 6060?
+
+— Chunki bu moshin ming-minglab a’zolardan iborat bo‘lgan-da.
+
+Olimlar o‘zaro kelishib unga EHM (zalektron hisoblash moshini) deb ism qo‘yibdilar. Bugun bu moshin birinchi avlod EHMi deb yuritiladi.
+
+Shunisi qiziqki, Aqlbek, ilk bor yaratilgan EHMning og‘irligi, taxminan, oltmishta yengil avtomoshin og‘irligiga barobar bo‘lib, uzunligi o‘ttiz metrli binoga joylashgan ekan. U yuz mingdan ortiq a’zo va qismlardan iborat bo‘lib, kichik bir qishloq ehtiyojiga yaqin quvvat iste’mol qilarkan.
+
+Aqlbek, senga aytsam yillar o‘ta borishi bilan olimlar, muhandislar EHMni ixchamlashtirib, mukammallashtirib 60ribdilar.
+
+Muhandislar elektron lampaga nisbatan kam quvvat iste’mol qiladigan kichik o‘lchamli, ishonchli elektron asbob ishlab chiqibdilar. Unga tranzistor, deb nom qo‘yibdilar.
+
+Tranzistor tezda elektron lampalarning o‘rnini egallabdi va EHMlar ana shu tranzistorlar asosida qurila boshlabdi.
+
+Bu EHMlar o‘zining kam quvvat iste’mol qilishligi, ishonchliligi, xotirasining boyligi, tezkorligi bilan birinchi avlod EHMlaridan yaxshi ekanlar. Ammo EHMlar ham inson talabini qondira olmabdilar. Olimlar uzoq va murakkab izlanishlardan so‘ng o‘zining kichik yuzasida yuzlab, minglab tranzistorlar va boshqa a’zolarini birlashtirib, elektron asbob hosil qilgan mikrosxema yoki integral sxemani ishlab chiqibdilar.
+
+Uchinchi avlod EHMi dastlabki moshinlardan ustun bo‘lsada, vaqt o‘tgan sayin ular ham eskiribdi.
+
+Olimlar esa bo‘sh kelmay yangi-yangi EHM turlarini yarataveribdilar. Ular hozirgi kunda ixcham, uyimizdagi oynai jahondan ham bir necha bor kichik, foydalanishga qulay sohibi bilan muloqotda bo‘lib ishlaydigan, turli yumushlar bajaradigan jajji, hatto kaftingga joylasha oladigan mitti EHMlarni ishlab chiqibdilar.
+
+Bu mitti moshinlarning odamlarnikiga o‘xshash eshitish, ko‘rish, eslab qolish, topshiriqlar natijasini chiqarib berish kabi bir talay a’zolari bor ekan. Sen o‘zingga berilgan topshiriqlarni, ishlarni, masalalarni miya deb nomlangan a’zong yordamida bajarasan. Miyang esa ko‘zing, qulog‘ing, yuzing, yuraging, oyog‘ing, tiling va boshqa a’zolaring ishini boshqarib boradi. EHMda ham miya vazifasini bajaruvchi maxsus a’zo bo‘lib, uning nomi protsessordir-
+
+EHMning a’zolari o‘zaro bog‘langan holda ishlab insonlar tomonidan berilgan topshiriqlarni bo‘yin tovlamasdan, o‘jarlik qilmasdan ma’lum algoritm asosida bajaradilar.
+
+" Bu moshin o‘zining eshitish, ko‘rish a’zolari orqali inson tomonidan berilgan topshiriqlarni qabul qiladi va xotirasida saqlab qoladi. EHM miyasining buyrug‘i bilan xotirada
+
+H
+
+oooo
+
+IN
+
+I
+
+I
+
+WN
+
+eslab qolingan topshiriq algoritm bajariladi. Topshiriq natijasini esa EHM o‘zining a’zolari orqali odamlarga tushunarli tarzda yozib chiqarib beradi va oynasida (displeynda) yozib ko‘rsatadi. .
+
+Aqlbek, mana EHM a’zolarining tuzilishi bilan tanishding. So‘zsiz, senda EHM qanday ishlashi haqida savol tug‘ilgandir. Ochig‘ini aytsam, EHM ishlashi juda murakkab bo‘lsada, senga ravon va sodda tilda tushuntirishga harakat qilaman. Buning uchun dastlab sening miyang qanday ishlashini eslatib o‘tmoqchiman. Aqlbek, sening miyang juda-juda ko‘p neyron deb ataluvchi ma’lumot va topshiriqlarni qabul qiladi.
+
+gan, eslab qoladigan va qayta ishlaydigan, boshqa barcha a’zolaringni boshqaradigan asab hujayralaridan iborat. EHMda bunday hujayralar vazifasini hozircha elektron hujayralar bajarmoqdalar. .
+
+Aqlbek, miyangda istagan ikki neyronni axborot almashishi uchun xizmat qiluvchi Akson deb nomlangan aloqa vositasi bor.
+
+Sening yuraging, qo‘ling, oyog‘ing, ko‘zing, qulog‘ing va boshqa barcha a’zolaring bilan bog‘lanish, ulardan doimo ma’lumot olish ishlarini boshqarib borishni neyron hujayrasi impulyoslari amalga oshiradi. Impul’s odam asab hujayrasidan uning biron-bir a’zosiga uzatilayotgan ma’lum bir quvvat ma’lumotdir. Ma’lumot uzatilishi 1, uzatilmasligi 0 bo‘ladi.
+
+Odamning asab impul’si bir deganda (1 sekundda) 100 metr masofani bosib o‘tadi.
+
+EHM impul’si 1 deganda (1 sekund ichida) 300 million metr masofani bosib o‘tadi, ya’ni quyoshdan tarqalayotgan yoro‘g‘lik nuri tezligiga teng bo‘ladi.
+
+«1» raqami elektr impul’si borligini, «0» raqami esa ularning yo‘qligini bildiradi.
+
+Aqlbek, sening miyang kabi minglab elektron hujayralardan hosil qilingan EHM miyasi berilayotgan topshiriqlarni 0 va 1 raqamlar, ma’lumotlarning ma’lum: bir ketma-ketligi ko‘rinishida qabul qilib oladi.
+
+Masalan: hammamizga oq sut bergan «ona» so‘zidagi 402,
+
+«H», «a» harflari EHM xotirasida mos ravishda soni 8 tadan kam bo‘lmagan «0» va «I» larni quyidagi ketma-ketligi sifatida qabul qilingan.
+
+opoii 7 (ko, harfi)
+
+01101110 («H», harfi)
+
+01100001 (kaz, harfi)
+
+Aqlbek, ko‘rdingmi EHM xotirasiga, miyasiga kiritilgan
+
+«ona» so‘zi jami 24 dona x02 va «1» raqamlaridan, ya’ni
+
+OLOT 01101110 01100001 dan iborat ekan. EHM. ana shu raqamlarni qabul qilishi bilanoq sonaz so‘zini tushunadi.
+
+Kgsqasi, Aqlbek barcha, EHM faqat «0» va «1» raqamlari vositasida ish tutadilar. Shu raqamlar orqali ifodalangan istalgan bir topshiriqni bajarish, masalan, darslarni o‘qi-
+
+tish, kasallikni davolash, bolalarga ertak aytib berish, moshinlarni boshqarish, koinot kemalarni sayyoralarga uchirish va boshqa ishlarni hal qiladi.
+
+Aqlbek, EHM miyasi faqat 0 va 1 raqamlarini qayta ishlaydi, ya’ni ular ustida har-xil amallar bajaradi. Uning imkoniyati ular bajara olishi mumkin bo‘lgan eng sodda amallar (qo‘shish, ayirish va boshqa), buyruqlar soni bilan belgilanadi. Ularning soni turli EHMlarda turlichadir.
+
+Shuning uchun EHM miyasiga beriladigan har qanday topshiriq eng sodda amallar, buyruqlar ketma-ketligi orqali ifodalanishi lozim. Bunday amallar, buyruqlarning ketmaketligi topshiriqni bajarilish rejasi deb yuritiladi.
+
+Aqlbek, yana bir narsani aytib qo‘yayki, sen o‘z do‘stlaring bilan ona tilingda fikr almashasan, gaplashasan. EHMning esa o‘z tili bor. Agar sen to‘g‘ridan to‘g‘ri EHM bilan gaplashmoqchi bo‘lsang, buning-da iloji bor. Bu ishni translyator (tarjimon) deb ataladigan maxsus qurilma bajaradi, ya’ni sening topshirig‘ingni u EHM tushunadigan rejaga tarjima qilib beradi.
+
+Afsuski, ona tilimizni EHM tiliga tarjima qiladigan ktarjimonya jumhuryatimizda hali yaratilgan emas. Hozircha ittifoqimiz va xorijiy mamlakat olimlari tomonidan EHM tiliga tarjima qilinishi mumkin bo‘lgan rejalashtirish tillari Beysik, Prolog, Logo, Algol, Rapira, Ada, LISP, Fortran, Simula va boshqa tillar ishlab chiqilgan. ,
+
+Ulardan eng sodda, muomalaga qulayi va EHM avlodlarining juda ko‘pchiligi tushunadigan, o‘rganib olishga osoni Beysik tilidir. Bu tilning alifbosi lotin harflari hisoblanadi.
+
+Beysik tili — EHMni rejalashtirish tilidir. Biror-bir topshiriqni (o‘qitish, kasalliklarni davolash, kitoblarni tarjima qilish, ovqatni pishirish, zavodlarni boshqarish va boshqa ishlarni) bajarish uchun uni EHM tushunadigan Beysik va boshqa tildagi rejasini tuzish kerak.
+
+Reja—operatorlar birlashmasidan va boshqa buyruqlardan iborat. Beysik tili rejasi kalit so‘zlar yoki operatorlardan tashkil topadi. Bu kalit so‘zlar lotin alifbosi yordamida yoziladi.
+
+Operator EHMning u yoki bu qismlarini, a’zolarini yoki uning o‘zini ishga tushurgichdir. Aqlbek, Beysik tilining ba’zi bir operatorlari bilan seni tanishtiraman.
+
+Reja ikkita A-14 va 8—19 sonlarini qo‘shish uchun mo‘ljallangan. Reja 5 qatordan iborat. Qatorlar o‘sish tartibidagi sonlar bilan yozilgan. Biz ko‘rayotgan rejada qatorlar 10, 20, 30, 40, 50. Rejaning birinchi qatorida (10 raqamli) A o‘zgaruvchi 14 sonini qabul qiladi. Ikkinchi qatorida (20) V o‘zgaruvchi 19 sonli qiymatni qabul qiladi. 3 qatorda (30) A vaV o‘zgaruvchilarning qiymatlari 14 va 19 o‘zaro qo‘shilib, natija, 33 son qiymat S o‘zgaruvchiga beriladi, 4 qatorda (40) S o‘zgaruvchining qiymati 33 EHMning oynasiga chiqariladi, 5 qator
+
+(50) rejaning tamom bo‘lganligini anglatadi. Reja natijasi EHM oynasida paydo bo‘ladi.
+
+Qo‘rdingmi, Aqlbek, biror bir tolpshiriqni bajarish, masalani yechish rejasi tuzilib, EHM xotirasiga kiritilgan, rejada ko‘zda tutilgan yo‘l-yo‘riqlar, ko‘rsatmalar, buyruqlar ketmaketligini bajarib, kerakli natijani hosil qiladi, ya’ni bergan masalamizni yechadi, topshirig‘imizni, ishimizni bajaradi.
+
+Aziz nabiram, EHM ishlashi uchun eng asosiy narsa bu reja bo‘lib hisoblanar ekan. EHM uchun qancha ko‘p, har xil vazifali rejalar tuzilsa, EHM bu rejalarni bajarib, shunchalik ko‘p xizmat qiladi.
+
+Mana, Aqqlbek, EHM tushunadigan beysik tili rejasi, ayrim operatorlari bildi tanishding va ikkita sonni qo‘shish rejasini ko‘rding. Agar tirishqoqlik qilsang, bu EHM tilini akalaring, tarbiyaching, o‘qituvching va boshqalar yordamida o‘rganib olasan va har xil ishlarni bajaradigan rejalarni tuza boshla ysan.
+
+— Bobo joy EHMlar bizdan qaiday tomonlari bilan farqlanadilar
+
+— Aqlbek, avvalam bor, juda ko‘p javob talab qiluvchi savol berganingin aytay, men senga sodda va qisqa javob bermoqchimay. Birinchidan, EHM masalani insonga iysbatan juda tez yochadi. Ikkinchidan, shu masala yoki topshiriqlarni, ehm biz istaga icha, adashmasdan, charchamasdan bajarishi mumkin.
+
+Inson shu topshiriqni qayta-qayta bajarganida xatolikka fiya qo‘yishi tabiiy. Aqlbek, bizlar vaqt o‘tishi bilan xotiramizdan ko‘tarilishi mumkin bo‘lgan ma’lumotlarni, axborotlarni, she’rlarni, qo‘shiqlarini daftarga, magnitofon lentasiga yozib qo‘yamiz bular bizning tashqi xotiramiz hisoblanadilar. EHMlarda ham shunday tashqi xotiralar bo‘lib, bu magchit lentalar, disklar Va boshqalar hisoblanadi, ularga biz kerakli rejalarini yozib qo‘yamiz.
+
+Agar shu magint lentadagi rejani yana EHMda yechish zarur
+
+U darhol shu magnit diskdan, lentadan rejani o‘z miyayeyga o‘qib oladi va yana shu masalani yechib beradi. Seida EHMtar insoshlardan ustuy ekan, degan fikr tug‘ilmasin tag‘in. Yo‘q, ushaqa emas, ipsonnishg miyasi juda ham katta imkoniyatlarga ega bo‘lib, ular to‘liq o‘rganilgani yo‘q. Hattoki buyuk mutafakkir altloma boboyulonlarimiz ham o‘z miyalarining juda
+
+kichik imkoniyatlaridan foydalana bilganlar, xolos. Xullas, EHMlar bizning miyachizning kichik imkoniyati, desak mubolag‘a qilmag‘di bo‘lamiz.
+
+PBULIM
+
+Donish bobo Aqabikni bolalar uyiga yetaklab borib yosh 60-
+
+lalarga EEHMlar qalay xizmat qilishini ko‘rsata boshlabdi:
+
+— Aqa bek, mana bu EHM bolalar uyi, unda tarbiyalanuvchi-
+
+lar haqidagi ma’lumotlarni berish uchun xizmat qiladi. Senga bu fikr yaxshiroq tushunarli bo‘lishi uchun shuni aytmoqchimanki, bolalar uyi, bolalar haqidagi, ya’ni tug‘ilgan yili, turar joyi, sog‘lig‘i, xulqi, qiziqishlari va boshqa ma’lumotlar shu EHMning tashqi xotirasiga oldindan" yozilgan, zarur bo‘lganda chiqarib beriladi.
+
+Bir xil EHM yordamida chiroyli, jozibador naqshlar hosil qilinadi.
+
+" Boshqa biri yordamida jajji o‘g‘il va qizlar musiqa tinglab, EHM. oynasidagi o‘yinga qarab raqsga tushadilar.
+
+— Aqlbek, boshlang‘ich taassuroting qanday bo‘ldiyo
+
+— Aziz bobojon, men bildimki, EHMlar yosh bolalarga qiziqarli va sermazmun o‘yinlar, va boshqalarni ko‘rsatib, ertaklar aytib, ularning yaxshi dam olishlariga, qiziqishlarining o‘sishiga imkoniyat yaratib berar ekanlar. Bobojon, bizning bog‘chada ham shunday EHMlar bo‘lsa, qani edi Bu sayrimiz meni juda xursand qildi. Sizdan minnatdorman. Endi ayting-chi, xorijiy mamlakat bolalari yasli va bog‘chalarida ham EHMlar bormi
+
+— Aqlbek, ochig‘ini aytsam, hozir EHMlar yer yuzining bir qator mamlakatlaridagi bolalar bog‘chalarida xizmat qilayotir.
+
+Deylik, Tokuboku degan yapon bolasi kYamaxaz EHMida yo‘l harakati qoidalarini o‘rgansa, hind, qizi Rita raqs o‘rganadi, amerikalik Ayzek esa koinot kemasi parvozini tomosha qiladi.
+
+Xullas, turli mamlakat bolalari EHMlar xizmatidan foydalanadilar.
+
+Bizning maqsadimiz ham jumhuriyatimiz yasli va bog‘chalarida tarbiyalanuvchilarning maroqli dam "olishlari, aqlli zakovatli, bilimli, zukko, sog‘lom bo‘lishlari uchun EHMlarni keng qo‘llashdan iborat.
+
+— Bobojon, savollar beraverib sizni qiynaganim uchun kechirasiz. Sizdan yana bir narsani so‘ramoqchiman, EHMlar bolalar bog‘chalari yoki xonadonlarga borib «shara» bo‘lishlari mumkinmi :
+
+— 0660, Aqlbek-ey, bu savoling ham menga yoqib tushdi.
+
+Mumkin bo‘lganda qandoq. Ular o‘z miyasiga kiritilgan reja asosida bolalarni o‘ynatish, uxlatish va boshqa shu kabi ishlarni qoyillatib bajaradilar. Bu ishda sun’iy sezgi a’zolari, ya’ni sun’iy ko‘zi, qulog‘i va boshqa sezgi a’zolari bo‘lgan, tashqi muhitni sezadigan hamda EHM tomonidan boshqariladigan robotlar — kTemirtanzlar xizmat qiladilar. KTemirtano enaga o‘zbek ayoli ko‘rinishida yaratiladi va alla aytib, beshikni bemalol tebrataveradi.
+
+Aqlbek, sun’iy odamlar kTemirtanelar haqida biz boshqa bir sayrimizda albatta suhbatlashamiz. Endi, senga va do‘stlaringga yana; bir narsani eslatib o‘tmoqchiman, kichkiptoylar qancha ertaroq EHMlar bilan tanishib, do‘stlashsalar, ularning
+
+" yordamidan bahramand bo‘lsalar qiziqishlari, bilimlari shunchalik ortib, kelgusida o‘z qishlog‘i, shahri, viloyati, jumhu-
+
+22,
+
+o
+
+N
+
+sv
+
+VA
+
+AA AA
+
+KU
+
+o
+
+MUSHCH
+
+IS — Sh A
+
+riyati, eli uchun ko‘p yordam ko‘rsatadigan, ilm-ma’rifatini rivojlantiradigan malakali kasb egasi, yozuvchi, shoir, muhandis, olim, faylasuflar bo‘lib yetishadilar.
+
+= — Aqlbek, sening dastlabki taassurotlaring kayfiyatimni
+
+ko‘tardi. Endi shu yaxshi kayfiyat bilan seni hozir EHMlar maktabda bajarishi mumkin bo‘lgan ishlar bilan tanishtiraman,— deya yo‘l boshlab Donish bobo Aqlbekni bir maktabga olib kelibdi va ular sinf xonasiga kirishsa EHM birinchi sinf o‘quvchilariga alifboni o‘rgatayotgan ekan. Aqlbek bobosi bilan boshqa sinfxonaga kirishsa, u yerda ko‘p EHMlar jajji o‘g‘il-qizlarga eski o‘zbek alifbosidan saboq berayotgan ekan.
+
+Bobo va nabira qo‘shni sinf xonasiga o‘tishsa EHM o‘quvchilar bilimini sinamoqda ekan. Ular Fozilbek ismli bola «5» olib xursand bo‘lib ketayotganligini, Qodirjon esa EHM
+
+, savollariga javob qaytarayotganligining shohidi bo‘lishibdi.
+
+— Aqlbek, senda sFozilbek, Qodirjon ra boshqa o‘quvchilar bilimini EHM qanday sinayotir2, degan savol paydo bo‘lgandir7— deb so‘ragan Donish bobo bir yo‘la javobni aytibdi.
+
+Bu yerda gap shundaki, o‘quv fanlari buyicha tayyorlangan o‘quvchi bilimini sinovchi reja savollari EHM xotirasiga avvaldan yozib qo‘yiladi va EHM shu reja savollari bo‘yicha o‘quvchilar bilimlarini kerakli fanlar bo‘yicha tekshirib, o‘qitib ham boradi.
+
+EHMlar hozir jumhuriyatimizning bir qator maktablarida ta’lim-tarbiya ishlarida xizmat qilmoqdalar. Imonim komilki, bunday o‘quvchi bilimini sinovchi, unga saboq beradigan rejalarni vaqt o‘tishi bilan sen va o‘rtoqlaring ham tuzadilar.
+
+Istardimki, har bir o‘zbek o‘g‘il va qizi shunday reja tuzish ma- "lakasiga ega bo‘lsa. Mana bu EHM bolalarni qiziqarli o‘yinlar bilan mashg‘ul etmoqda. Ularning charchog‘ini yozadi, deb Donish bobo Aqlbek fikrini navbatdagi EHMga qaratibdi.
+
+Bu EHM bilan esa o‘quvchilar shatranj (shaxmat) o‘ynaydilar.
+
+Mana bu EHMlar sen kabi bolalarni har xil kasblar, sohalarga qay darajada qiziqishga ega ekanliklarini aniqlash uchun xizmat qiladilar.
+
+— Aqlbek nabiram, endi seni bir shogirdim uyiga mehmonga taklif etib, u yerda uy-ro‘zg‘or ishlarini bajarayotgan EHMlar bilan tanishtirsam, nima deysan2 g
+
+— Men roziman, bobojon.
+
+Aqlbek va uning Donish bobosi yo‘lga ravona bo‘lishibdi va nihoyat bir allomaning uyiga yetib kelishibdi.
+
+Alloma ularni yaxshi kutib olib Aqlbekni o‘z uyi ichida xizmat qilayotgan EHMlar bilan tanishtira boshlabdi. Mana bu EHM oynan jahonni ishga tushurish, uyda hech kim bo‘lmaganda telefonda aytilgan gaplarni eslab qolish, kerakli javobni qaytarish, o‘quv fanlari, uy-ro‘zg‘or ishlari bo‘yicha zarur bilimlarni, ma’lumotlarni, yo‘l-yo‘riqlarii berish, oynai jahonda mul’tfil’mlar, sport musobaqalarini ko‘rsatish, qi-
+
+ziqarli kitoblarni keltirish va boshqa ishlarni bajarish uchun xizmat qiladi.
+
+Aqlbek, xohlasang, shu EHMning o‘zi senga kerakli kitobni o‘z oynai jahonida chiqarib berishi mumkin. Mana, hozir Hazpar Navoiyning kLison-ut tayr (kQush tili) asarini so‘raymiz. Xuddi shu EHMning o‘zi senga she’rlar aytib berishi ham mumkin.
+
+— Vuy,— debdi Aqlbek bobosiga,— qani edi Sizning uyimizda ham xuddi shunday mo‘’jizakor moshin xizmat qilsa...
+
+— Buning uchun Aqlbek, jumhuriyatimizdagi barcha-barcha olimlar, fazlu donish egalari tinib-tinchimay bosh qotirishlari, fidoiylik bilan mehnat qilishlari kerak.
+
+Vaqt tushlikka yaqinlashganligini sezib, mezbon Aqlbekni va ustoz boboni dasturxonga taklif etibdi. Dasturxondagi mevalardan, shirinliklardan va noz-ne’matlardan iste’mol qilgan Aqlbek, o‘ziga sumalak juda yoqqanligini aytib, uning qanday tayyorlanishini so‘rabdi. Alloma Aqlbekka:
+
+— Hozirgina sen tanishgan EHM bu savolingga javob beradi,— deb EHMdan sumalak pishirish tartibini so‘rabdi.
+
+So‘ng Aqlbekning toliqmasligi uchun unga kSenimi, shoshmay tura mul’tfil’mini namoyish etibdi.
+
+Mul’tfil’mni ko‘rib bo‘lgach, Aqlbek: bobojon, futbol o‘yinini ham ko‘rsata bladimi, deya savol beribdi, Ha, deya bobo futbol o‘yinini EHMda namoyish etibdi.
+
+Donish 606 nabirasini bir mudat uxlatib dam oldirish maqsadida EHMdan "Qenja botirz ertagini aytib berishni so‘rabdi.
+
+Ertak eshita turib Aqlbek uyquga ketibdi. Aqlbek uyg‘ontach, bobosi unga agar rozi bo‘lsang, qishloq xo‘jaligida EHMlar bajarayotgan ishlar bilan tanishtiraman, debdi. Bobosining bu taklifidan xursand bo‘lib, mayli, ketdik, debdi Aqlbek va ular dalaga borib, ekinlarni sug‘orish jarayoni, fermada ozuqa tayyorlash, paxta terish, kolxozchilarning yillik daromadini hisoblash ishlarini bajarayotgan EHMlarni ko‘rishibdi.
+
+— Aqlbek, Uzbekistonimizdagi ko‘p do‘stlaring qishloq va tumanlarda yashashini nazarda tutib, bo‘rdoqichilik fermalarida EHM nimalarni bajarishi mumkinligi haqida batafsilroq to‘xtalib o‘tmoqchiman.
+
+Eng birinchisi shuki, EHM xotirasida fermadagi har bir qora mol haqidagi kerakli ma’lumotlar, ya’ni, uning tug‘ilgan yili, rangi, laqabi, vazni, salomatligi, kasalligi tarixi va shunga o‘xshash ma’lumotlar saqlanadi va vaqt o‘tishi bilan bu ma’lumotlar aniqlashtirilib boriladi.
+
+Ikkinchidan, EHMlar har bir qora mol holati, uning harorati, kerakli ozuqaga bo‘lgan ehtiyoji haqidagi ma’lumotlarni olib boradi va shunga binoan mollarga zaruriy ozuqa hamda dori-darmon berishni taklif etadi.
+
+Uchinchidan, EHM har bir qora molni qanday tartibda, qan-
+
+day to‘yimli ozuqalar bilan oziqlantirish yo‘llarini ko‘rsatadi va bu ishlarni bajarib boradi.
+
+To‘rtinchidan esa qora mol turadigan xona havosi: harorati, namligi, yorug‘ligi rostlab boriladi va yana qora mol kayfiyatini yaxshilash uchun vaqti-vaqti bilan ularga kuylarni reja asosida chalib beradi. Bularning barchasi qora molning sog‘lig‘ini yaxshilab, tez semirishiga imkon beradi. Bularni ko‘rib Aqlbekning hayrati ortib, EHMning ishiga qiziqishi kuchaydi.
+
+Qun ham kech bo‘la boshladi. Bobo nabirasini shahar mehmonxonasiga boshlab bordi. Ular mehmonxonaga kirishsa, ro‘parada EHM turgan ekan. Bobo EHMdan tunash uchun ikkita joy so‘rabdi. EHM ularga ikkinchi qavatdan 14 xonani taklif etibdi.
+
+Bobo va nabira rozi bo‘lgach, EHM ulardan turar joyi, sayrga kelish maqsadi kabi ma’lumotlarni berishni so‘rabdi.
+
+Mehmonlar tunab, dam olishgach, EHMlar ishlaydigan zavodga borishibdi. Zavod muhandisi Donish bobo bilan Aqlbekni kutib olib, EHMlar ishi bilan tanishtirishni boshlabdi.
+
+— Bir xil EHM yordamida suyuq metall olinadi va maxsus qoliplarga quyiladi. Mana bunisi dastgohlarni boshqarib siz va uchun kerakli bo‘lgan turli moshinlar, traktorlarning qismlarini tayyorlaydi. Bu yerdagi EHM esa har xil qismlardan tarkib topgan asbob-uskunalarni, moshinlarni yig‘adi. Aqlbek, senga shuni eslatib qo‘yayki, zavoddagi bir qator ishlarni bajarishda EHMlar boshqarib turadigan temirtanlar ham qatnashadi.
+
+— Bobojon, bu g‘aroyib shaharda EHMlar ishlab-chiqaradigan, ya’ni ularni yasaydigan zavodlar ham bormiy
+
+— Ha, aziz nabiram, EHMlar, temirtanlar ishlab chiqaradigan zavodlar ham mavjud.
+
+— Unda sizdan iltimos, shunday zavodlarga meni olib borsangiz.
+
+Donish bobo Aqlbekni EHMlar ishlab chiqaradigan bir zavodga olib boribdi. Ularni zavodning bosh muhandisi qarshi olib, sexlar tomon boshlabdi.
+
+Mana bu EHM EHM a’zolarining a’zosi bo‘lmish har xil vazifali mikro sxemalarni tayyorlash va "ularning sifatini tekshirish bilan band. Ushbu sexdagi EHMlar va ular tomonidan boshqariladigan temirtanlar EHM a’zolarini HUFMOKdalar, tayyorlamoqdalar.
+
+— Bobojon, aytmoqchi emas edimu biroz tobim qochganga o‘xshaydi.
+
+— Aqlbekdan xavotirlangan Donish bobo uni shahardagi poliklinikalardan biriga olib; boribdi. Ularni qarshi oltan hamshira Aqlbekni shifokor EHM ro‘parasiga o‘tqazibdi va uning turli a’zolarini EHM bilan o‘zaro bog‘labdi.
+
+— Aqlbek,— debdi hamshira,— bu EHM hozir muloqatda bo‘lib, sening turli a’zolaringdan ma’lumot olib va ularni qayta ishlab kasalligingni aniqlaydi, so‘ng davolash yo‘lini ko‘rsatadi.
+
+m
+
+M
+
+O‘ 72 AMALGA;
+
+EHM.:— Aqlbek muzqaymoq yeb, ustidan muzday shirin suv ichganmiding
+
+— Ha, kech mehmonxonada 200 gramm muzqaymoq yeb, bir shisha muzdakkina shirin suv ichgan edim.
+
+— Tomog‘ing og‘rimayaptimiy
+
+— Og‘riyapti.
+
+— Qo‘l—oyoqlaring; tanang, barcha a’zolaring qaqshab og‘riyaptimi2
+
+— Ha, xuddi shunday.
+
+— Senda angina kasalligi paydo bo‘libdi.
+
+— Davolanishing uchun 2—3 kun ko‘rpa to‘shak qilib yotishing zarur. Issiq choy ichasan. Bir qoshiq choy sodasini bir piyola qaynagan iliq suvda eritasan va kuniga 3—4 marotaba og‘iztomog‘ingni chayqaysan. Agar tomog‘ingdagi va tanangdagi og‘riqlar yo‘qolmasa aspirin yoki amidopirin hamda bir tabletka ampioks yoki eritromitsinni bir tabletkadan kuniga 3—4 marta qabul qilasan, bu dorilarni 3—5 kun davomida ichasan. Shularni bajarsang, tezda sog‘ayib ketasan. Yana bir maslahatim, bundan keyin issiqlab, terlab turib muzqaymoq, muzlatilgan shirin suv iste’mol qilma. Fizkulvtura va sport bilan muntazam shug‘ullanib tanangni chiniqtir. Sening tezroq sog‘ayishingni va xastalikka chalinmasligingni istayman.
+
+" Buni qarangki, shifokor EHM aytgani bo‘yicha davolangan
+
+Aqlbek tezda sog‘ayib ketibdi, bundan o‘zi va bobosi juda xursand bo‘lishibdi.
+
+— Aqlbek, men senga bir suhbatimda EHM tomonidan boshqarilayotgan «Inara» temirtanlar haqida aytgan edim. Hozirgi kunda shifoxonalarda hamshira temirtanlar mavjuddir. Ularning vazifasi og‘ir yotgan bemorlarga qarash, yordam berish, xizmat qilish, ashula aytib berish, ovqatlantirish va boshqa boshqalardan iborat.
+
+Afsuski, bunday hamshira temirtanlar hozircha; jumhuriyatimiz shifoxonalarida yo‘q.
+
+— Aqlbek, kelgusida sening o‘zing, senga o‘xshash jumhuriyatimiz bolajonlari ham xuddi shunday hamshira temirtanlarni yaratuvchilar bo‘lmoqliklari lozim.
+
+— Aqlbek, EHMlarning bu sohada bajaradigan ishlari ko‘p, o‘ylaymanki dastlabki suhbatimiz uchun shular yetarlidir.
+
+— Bobojon, sizdan bir masalada yordam so‘ramoqchiman, —debdi Aqlbek.— Ba’zan mening tog‘am spirtli ichimliklar ichgan holda o‘z hayotini xavf ostiga qo‘yib moshinni boshqaradi. Ba’zan moshinini yurgiza olmay qiynalib yuradi. Bu sohada EHMlar tog‘amga va unga o‘xshaganlarga qanday yordam bera oladi"
+
+— Aqlbek, EHMlar bu sohada ham bir qator imkopiyatlarga ega. Hozirgi kunda ishi butunlay EHM tomonidan boshqariladigan avtomobillar ishlab chiqilgan. Avtomoshinga o‘rnatilgan jajji EHM avtomobil’ qismlari mexanizmlari va haydovchining holati haqida to‘xtovsiz ravishda olinayotgan ma’lumotlarni qayta ishlab boradi. Agar haydovchi spirtli ichim-
+
+lik iste’mol qilgan bo‘lsa, avtomobilning ishga tushishiga yo‘l qo‘ymaydi.
+
+Agar haydovchining tobi qochib qolsa, EHM yordamida xavfsizlikni ta’minlagan holda avtomashina to‘xtatiladi. Avtomobilda nuqson bo‘lsa, shu nuqsonning qayerda ekanligini aytadi.
+
+— Bobojon, yana bir narsani so‘ramoqchiman. Men maktabga borish uchun bekatda avtobus kutib turganimda har doim ko‘zim achishib yoshlanadi, ko‘chaga qarasam ko‘cha ustida ko‘k tutun turadi. Buni kamaytirish yoxi yo‘qotishning iloji bormi
+
+— Aqlbek, bunday ko‘k tutun, avtomobillar ishlab chiqargan zaharli gazlar bo‘lib, ularni ko‘pincha buzuq moshinlar chiqaradi. Agar barcha avtomobillarning ishlashi EHM nazorati ostida bo‘lsa, bunday moshinlar ishini EHM darrov to‘xtatib qo‘yardi va bu bilan go‘zal tabiatimizni muhofaza qilib, xalqimizning sog‘ligini saqlar edi.
+
+— O‘lim bilan olishayotgan Orol dengiziga ham EHMlar yordam bera oladilarmi3 -
+
+— Aqlbek, bu Orol dengizigina emas, balki butun yer yuzi xalqlari kulfatidir. Eng birinchi navbatda, darhol Orolga suv berish kerak. Buning uchun EHMlar yordamida ekin maydonlariga va boshqalarga berilayotgan suv miqdorini aniq hisoblanib, taqsimlanishi, sizob, sho‘r suvlarni tozalash va tejalgan, qayta tozalangan suvni Orolga oqizish kerak.
+
+Aqlbekning esiga bir voqea tushib qolib:
+
+— Bobojon, Rustamjon degan do‘stim otasi bilan dam olishdan qaytayotganida tayyoragohda samolyotga patta sotayotgan EHMni ko‘ribdi, menga shu haqida gapirib bergan edi. Shu rostmi7— dedi.
+
+— Ha, Aqlbek, bir qancha mamlakatlarning ko‘pgina azrokassalarida EHMlar xizmat qilmoqda. EHM tayyoragohda bundan boshqa ishlarni ham bajaradi. Qetdik, yaxshisi, seni shu g‘aroyib shahar tayyoragohida xizmat qilayotgan EHM bilan tanishtiraman, deb Donish bobo nabirasini tayyoragoh tomon yetaklabdi.
+
+Tayragohga yetib kelishgach, Donish bobo yo‘lovchilar xizmatidagi EHM yoniga kelib, Aqlbek va o‘zi uchun Qarshi shahriga 18 iyul’ kuniga patta so‘rabdi. EHM ularga shu kuni faqat tushdan keyinga patta borligini aytibdi.
+
+Donish bobo bu EHM. yordamida pattalarni sotib olibdi va Aqlbekni yetaklab tayyoragohdagi EHMlar bilan tanishtirishni boshlabdi.
+
+— Aqlbek, bu EHM yo‘lovchilarning turli-tuman savollariga zaruriy javoblarni berib boradi.
+
+Mana bu EHM esa tayyora, yo‘lovchilar xavfsizligini ta’minlash, tayyoragoh ishini yaxshilash va boshqa ishlarda xizmat qiladi.
+
+— Bobojon, yaqinda men oynai jahonda koinot kemasi va
+
+2 4305 17
+
+unga berkitilgan ulkan samolyotni ko‘rgan edim. Samo kemasining uchishida ham EHMlarning ishtiroki bor emish deb eshitgandim.
+
+— Ha, Aqlbek, bu yerda ham juda aqlli, o‘ta ishonchli va ko‘p sinalgan EHMlar uchish jarayonida loyihachi olimlarga, shunday murakkab uchish sistemalarini tayyorlovchilarga zaruriy yordam bermoqdalar. Ularning uchish harakati murakkab matematik masalalarni yechish bilan bog‘liq. Agar bunday masalalarni insonning o‘zi yechadigan bo‘lsa, u holda ko‘p vaqt sarflar edi. Bu esa shu vaqt ichida sun’iy yo‘ldoshning, koinot kemasining va shunga o‘xshashlarning boshqaruvsiz qolishiga va ularning halokatga uchrashiga olib kelur edi. Sen oynai jahonda ko‘rgan qudratli raketaga berkitilgan ulkan tayyorani olimlar kVo‘rone deb atagan. Bu ulkan temir qush fazogirlar tomonidan boshqarilibgina qolmasdan, o‘zini-o‘zi EHM yordamida sharoitga qarab boshqara oladi.
+
+— Bobojon, EHMlar insonning yumushlarini bajarib, maktablarda, kolxozlarda, zavodlarda va boshqa joylarda ko‘p ishlarni bajarar ekanlar. Ular barcha ishlarni bajarishsa, odamlar nima ish bilan band bo‘ladilar) Ular ishsiz qolmaydilarmiz
+
+— Yo‘q, Aqlbek, odamlar yanada aql-zakovatli bo‘lib, yangidan-yangi aqlli moshinlarni o‘ylab topish, ularni inson farovonligi yo‘lida xizmat qildirish kabi muhim ishlar bilan band bo‘lishlari kerak. Yana shuni aytib o‘tmoqchimanki, hozirgi sen bilan biz yashayotgan asr gurkirab rivojlanib borayotgan Fan-texnika asridir. Bugungi kunda fan va texnikani, ishlab chiqarishni, iqtisodii, samo texnikasi, sun’iy odamlar, sun’iy aql va boshqa sohalar rivojini bizning yordamimizsiz tasavvur etish mumkin emas. Bularni hisobga olgan holda, olimlar, loyihachi muhandislar EHM miyasini yanada takomillashtirib bormoqda. Olimlar EHM miyasining misqolday bo‘lakchasi hisoblanmish elektron—hujayrani insonlar miyasidagi asab-hujayraga yaqinlashtirish borasida katta yutuqlarga erishishmoqdalar. Masalan, yapon olimlari kNeyron EHMning ishlashi inson miyasi ishlashiga o‘xshaydi. Hattoki, neyron EHM miyasini tug‘ilgan yosh chaqaloq miyasiga qiyoslab, ular shuni aytmoqdalarki, yosh bola miyasi qanday taraqqiy etib rivojlanib borsa, neyron EHM miyasi ham shunday taraqqiy etib boradi.
+
+— Bobojon, demak neyron EHMni ham xuddi yosh bolani tarbiyalagandek tarbiyalash, aqlli qilish mumkin ekan-da.
+
+— Ha, ma’lum bir chegarada mumkin. Bu masala bilan kelgusida sen va senga o‘xshash jumhuriyatimiz bolalari shug‘ullanadilar, deb umid qilaman va ular xalqimiz hayotining yanada farovon bo‘lishiga, fan-texnikani, ishlab chiqarishni yanada ravnaq toptirishga ulkan hissa qo‘shadilar.
+
+Aqlbek sayohatimiz vaqtida senga ko‘rgan EHMlardan ham katta imkoniyatli, mo‘’jizakor moshinlarni sen va do‘stlaring yaratishi shart. Buning uchun sizlar barcha fanlarni qiziqib o‘qishingiz, har xil o‘yinchoqlarni qo‘lda yasay boshlashingiz, harxil avtomobil, traktor, tayyora, raketalarni yig‘ma modellari asosida modellar qurish malakasini takomillashtirib borishingiz ke 2Uyush2sot kutubxonasi
+
+AA SSALA
+
+NI
+
+Yuqori sinflarga o‘tishingiz bilan fizika, matematika, informatika va EHM asoslari kabi fanlarni nihoyatda chuqur o‘rganishingiz va shu kabi fanlardan fikrlash qobiliyatingizni o‘stirib borishingiz zarur. Chunki EHMlar qurilishi, ishlash tartibini bilishda, EHMni boshqaradigan rejalarni tuzish da bunday fanlar asos bo‘lib hisoblanadilar.
+
+Nabiram, Aqlbek1 EHMning imkoniyati u bajaradigan ishlarning doirasi, hajmi kengligi shu EHM xotirasiga kiritilayotgan rejalarning soni va sifati bilan bog‘liq. Hozirgi paytda va oldin ham EHMlarni ishlab chiqarishga nisbatan EHMlar uchun reja ta’minotini (EHMni boshqaradigan rejalarni) ishlab chiqish kuchli bilim hamda ko‘p xarajat talab etadi.
+
+Aqlbek, ayrim rejalarni EHMdan foydalanuvchilarning o‘zlari, ya’ni sen va sening do‘stlaring ham tuzishni bilishlari lozim. Agar rozi bo‘lsang, keyingi sayrimizni rejalar yozishga bag‘ishlasak.
+
+— Men jon-jon deb rozi bo‘laman, bobojon.
+
+— Aqlbek, mana g‘aroyib shaharga bo‘lgan sayohatimiz ham qarib qoldi. Xo‘sh, mo‘’jizakor moshin qanday a’zolardan tashkil topgan ekan. Ularning vazifasi nimadan iborat bo‘lib, bu moshin qanday ishlar ekan
+
+— Bobojon, avvalambor mo‘’jizakor moshin bilan mening a’zolarimning o‘xshashligi bor ekan. Men topshiriqlarni, rejalarni, ma’lumotlarni ko‘zim, qulog‘im va tanimdagi boshqa a’zolarim orqali qabul qilsam, his etsam, EHM ma’lumotlar, topshiriqlar, rejalarni kiritish qurilmalari yordamida o‘z xotirasiga qabul qilar ekan. Men o‘z xotiramga yozilgan ma’lumotlar, rejalar, topshiriqlarni miyamdagi asab hujayralari vositasida qanday qayta ishlasam, bajarsam, EHM ham shu ma’lumotlar, topshiriqlar, rejalarni o‘zining miyasi hisoblanmish protsessor yoki mikroprotsessor yordamida qayta ishlar, bajarar ekan.
+
+Nihoyat, men to‘pshiriqni, rejani va boshqalarni miyam orqali bajaraman, qayta ishlayman va natijani tilim va tanamdagi boshqa a’zolarim vositasida bildiraman.
+
+EHM esa rejani o‘zining protsessori (mikroprotsessori) orqali bajarib, yechib chiqarish qurilmalari yordamida bizga qulay bo‘lgan yozma chizma va boshqalar) ko‘rinishida, holatida chiqarar ekan.
+
+Shunday qilib, EHM quyidagi tartibda ishlar ekan:
+
+1. Qiritish qurilmalari yordamida topshiriqlarni, rejalarni, ma’lumotlarni elektron hujayrali xotirasiga 0 bal larga o‘tkazib yozib olish. r
+
+2. Protsessor yoki mikroprotsessor yordamida ana shu topshiriq, rejani bajarish. y
+
+3. Topshiriq natijasi reja yechimini, yana protsessor yoki
+
+7 mikroprotsessor buyrug‘i bilan bizga qulay bo‘lgan holda chiqarib berish. Y ,
+
+Bobojon, umuman men endi mo‘’jizakor moshinda qanday a’zolar borligi, ularning vazifasi nimadan iborat ekanligi, EHM qanday ishlashini, topshiriqlarni bajarishini va qaysi sohalarda insonga yordam bera olishini sayrimiz davomida bilib oldim. Buning uchun sizdan juda minnatdorman.
+
+Donish boboning Aqlbek va uning do‘stlariga savollari.
+
+1. EHM nima
+
+2. EHMning a’zolarini sanab ber2
+
+3. EHM a’zolari bilan o‘z a’zolaringni qiyoslay
+
+4. EHMning tashqi xotirasiga nimalar kiradi
+
+5. EHM o‘z xotirasiga ma’lumotlarni, topshiriqlarni, rejalarni qanday ko‘rinishda qabul qiladi)
+
+6. Sening miyang nimalardan tuzilgan va qanday ishlaydi
+
+7. Odam EHM bilan o‘z ona tilida gaplasha oladimi2
+
+8. EHMlar qanday tillarni tushunadilar
+
+9. EHM miyasi qanday buyruqlarni bajara oladi2
+
+10. EHM bajaradigan reja nima
+
+11. EHM bolalar bog‘cha-yaslisida qanday vazifalarni ba:
+
+jarishi mumkin :
+
+12. EHMning maktabda bajaradigan ishlarini sanab ber2
+
+13. EHM qanday qilib yosh bolalarni o‘qitadi, bilimini si-
+
+Hafiza? :
+
+14. EHMlar shifoxonalarda qanday xizmat ko‘rsata oladilar
+
+15. EHMlar zavodda nima ishlarni bajarishlari mumkin
+
+16. EHMdan kolxoz va sovxozlarda qanday ishlarni bajarish uchun foydalanish mumkin3
+
+17. EHM samolyot, poyezd yo‘lovchilariga qanday xizmat ko‘rsatishi mumkin
+
+18. Yerning sun’iy yo‘ldoshlari, koinot kemalari uchishida
+
+EHMning qanday ahamiyati bor2
+
+19. EHM bajara olmaydigan ish bormi2
+
+. Aziz bolajonlar, Aqlbek bilan Donish boboning mo‘’jiza-
+
+kor moshinli g‘aroyib shaharga bo‘lgan sayri sizda qanday taassurot qoldirdi ,
+
+Muo‘’jizakor moshinlarga qiziqish uyg‘otdimi2y Shular haqida bizga o‘z fikr va mulohazalaringizni albatta yozib yuborsangiz.
+
+BA’ZI ATAMALAR IZOHI:
+
+MUHANDIS — INJENER
+
+RIYOZIYET — MATEMATIKA
+
+REJA — PROGRAMMA
+
+FAZOGIR — QOSMONAVT
+
+SAMO — QOSMOS
+
+TEMIRTAN — ROBOT
+
+ALLOMA — BUYUK MUTAFFAKKIR,
+
+SHOIR, FAYLASUF VA BOSHQA.
+
+QUVVAT — ENERGIYA
+
+TAYYORA — SAMOLET
+
+EHM OYNASI — DISPLEY
+
+UNOLG‘U — MAGNITOFON
+
+TAYYORAGOH — AEROPORT
+
+PATTA — BILET
+
+NAUCHNO-POPULYARNOB IZDANIYO
+
+Dlya doshkol’nogo i mladshego shkol’nogo vozrasta
+
+TAINSTVENNME MASHIN’BG
+
+Na uzbekskom yazmke
+
+Rassom N Gritsenko
+
+Rasmlar muharriri O. Myu hob
+
+Bichiqchi Ye. Luk’yanova
+
+Musahhih G. Oxunova
+
+HB M 0452
+
+Bosmaxonaga 13.10.92 berildi. Bosishga 13.12.92” ruxsat etildi. 60X90Chi. formatd Bosmahona qog‘ozi. Adabiy garnitura. Bosmaxona" usulida bosildi. Sharo‘li bosm.
+
+15 y. Shartli kr.-otiski 2,0. Nashr l. 0,72. 35000 pushada. Ne 5—92 shartnoma. Buyurtma 28 4305. Bahosi kelishilgan narxda.
+
+2Cho‘liona nashriyoti. 700063. Toshkent shahri, GSP Pravdaz gazetasi ko‘chasi, 41
+
+Uzbekiston Respublikasi Davlat matbust qo‘mitasi G‘afur G‘ulom nomidagi Nashriyotmatbaa birlashmasining 1-bosmaxonasida bosildi. 700002, Toshkent, Sag‘bon ko‘chasi.
+
+"berk ko‘cha, 2-uy.
