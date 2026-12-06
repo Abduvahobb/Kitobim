@@ -21,6 +21,10 @@ jobs:
         with:
           name: web-build
           path: dist/
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
       - name: Build debug APK (isolated Android project)
         run: |
           npm install --no-save --package-lock=false @capacitor/cli@6.2.0 @capacitor/android@6.2.0
