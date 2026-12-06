@@ -14,8 +14,8 @@ EN={11:"Alice's Adventures in Wonderland|Lewis Carroll|h710",16:"Peter Pan|J. M.
 103:"Around the World in Eighty Days|Jules Verne|s1014",164:"Twenty Thousand Leagues under the Sea|Jules Verne|s1014",829:"Gulliver's Travels|Jonathan Swift|s1014",
 215:"The Call of the Wild|Jack London|s1014",910:"White Fang|Jack London|s1014",421:"Kidnapped|Robert Louis Stevenson|s1014",
 708:"The Princess and the Goblin|George MacDonald|h710",12:"Through the Looking-Glass|Lewis Carroll|h710",
-14220:"The Tale of Squirrel Nutkin|Beatrix Potter|k35",15077:"The Tale of Jemima Puddle-Duck|Beatrix Potter|k35",
-14407:"The Tale of Benjamin Bunny|Beatrix Potter|k35",2142:"The Arabian Nights (selected)|Andrew Lang (ed.)|e57",
+14220:"The Tale of the Flopsy Bunnies|Beatrix Potter|k35",15077:"The Tale of Mr. Jeremy Fisher|Beatrix Potter|k35",
+14407:"The Tale of Benjamin Bunny|Beatrix Potter|k35",2142:"x|x|skip",
 503:"The Blue Fairy Book|Andrew Lang|e57",540:"The Red Fairy Book|Andrew Lang|e57",32:"Herland|x|skip"}
 res=[]
 for gid,meta in EN.items():
@@ -68,14 +68,22 @@ RU=[("Сказка о рыбаке и рыбке Пушкин","Сказка о 
 ("Тарас Бульба Гоголь","Тарас Бульба","Николай Гоголь","s1014"),
 ("Ночь перед Рождеством Гоголь","Ночь перед Рождеством","Николай Гоголь","s1014")]
 API='https://ru.wikisource.org/w/api.php'
+import time
+def wj(params):
+    for k in range(5):
+        time.sleep(2+k*4)
+        r=S.get(API,params=params,timeout=60)
+        try: return r.json()
+        except Exception: print('  kutamiz',r.status_code,flush=True)
+    raise Exception('javob yoq %d'%r.status_code)
 JUNK=re.compile(r'редакци|Википроект|Википеди|Фото, аудио|^ ?Данные|Цитаты и|См\.\s*также|Энциклопеди|Лаборатория|дореформенной|Источник')
 for q,t,a,g in RU:
     try:
-        sr=S.get(API,params={'action':'query','list':'search','srsearch':q,'srnamespace':0,'format':'json','srlimit':5},timeout=60).json()['query']['search']
+        sr=wj({'action':'query','list':'search','srsearch':q,'srnamespace':0,'format':'json','srlimit':5})['query']['search']
         cand=[x['title'] for x in sr if 'ДО' not in x['title'] and '/' not in x['title']] or [x['title'] for x in sr]
         if not cand: raise Exception('topilmadi')
         page=cand[0]
-        r=S.get(API,params={'action':'parse','page':page,'prop':'text','format':'json','redirects':1},timeout=60).json()
+        r=wj({'action':'parse','page':page,'prop':'text','format':'json','redirects':1})
         h=r['parse']['text']['*']
         h=re.sub(r'<(sup|table|style|script)[^>]*>.*?</\1>','',h,flags=re.S)
         h=re.sub(r'<br\s*/?>','\n',h); h=re.sub(r'</p>|</div>|</dd>|</h\d>','\n\n',h)
