@@ -1,0 +1,605 @@
+[
+{
+"id": "en11",
+"title": "Alice's Adventures in Wonderland",
+"author": "Lewis Carroll",
+"g": "h710",
+"lang": "en",
+"chars": 143927,
+"gtitle": "Alice's Adventures in Wonderland"
+},
+{
+"id": "en16",
+"title": "Peter Pan",
+"author": "J. M. Barrie",
+"g": "h710",
+"lang": "en",
+"chars": 255429,
+"gtitle": "Peter Pan"
+},
+{
+"id": "en236",
+"title": "The Jungle Book",
+"author": "Rudyard Kipling",
+"g": "h710",
+"lang": "en",
+"chars": 271350,
+"gtitle": "The Jungle Book"
+},
+{
+"id": "en120",
+"title": "Treasure Island",
+"author": "Robert Louis Stevenson",
+"g": "s1014",
+"lang": "en",
+"chars": 362944,
+"gtitle": "Treasure Island"
+},
+{
+"id": "en55",
+"title": "The Wonderful Wizard of Oz",
+"author": "L. Frank Baum",
+"g": "h710",
+"lang": "en",
+"chars": 207650,
+"gtitle": "The Wonderful Wizard of Oz"
+},
+{
+"id": "en2591",
+"title": "Grimms' Fairy Tales",
+"author": "Brothers Grimm",
+"g": "e57",
+"lang": "en",
+"chars": 519638,
+"gtitle": "Grimms' Fairy Tales"
+},
+{
+"id": "en1597",
+"title": "Andersen's Fairy Tales",
+"author": "Hans Christian Andersen",
+"g": "e57",
+"lang": "en",
+"chars": 298734,
+"gtitle": "Andersen's Fairy Tales"
+},
+{
+"id": "en19994",
+"title": "Aesop's Fables",
+"author": "Aesop",
+"g": "e57",
+"lang": "en",
+"chars": 141508,
+"gtitle": "The Aesop for Children"
+},
+{
+"id": "en271",
+"title": "Black Beauty",
+"author": "Anna Sewell",
+"g": "h710",
+"lang": "en",
+"chars": 303124,
+"gtitle": "Black Beauty"
+},
+{
+"id": "en113",
+"title": "The Secret Garden",
+"author": "Frances Hodgson Burnett",
+"g": "s1014",
+"lang": "en",
+"chars": 428443,
+"gtitle": "The Secret Garden"
+},
+{
+"id": "en500",
+"title": "The Adventures of Pinocchio",
+"author": "Carlo Collodi",
+"g": "h710",
+"lang": "en",
+"chars": 213436,
+"gtitle": "The Adventures of Pinocchio"
+},
+{
+"id": "en289",
+"title": "The Wind in the Willows",
+"author": "Kenneth Grahame",
+"g": "h710",
+"lang": "en",
+"chars": 324629,
+"gtitle": "The Wind in the Willows"
+},
+{
+"id": "en2781",
+"title": "Just So Stories",
+"author": "Rudyard Kipling",
+"g": "e57",
+"lang": "en",
+"chars": 156670,
+"gtitle": "Just so stories"
+},
+{
+"id": "en74",
+"title": "The Adventures of Tom Sawyer",
+"author": "Mark Twain",
+"g": "s1014",
+"lang": "en",
+"chars": 392360,
+"gtitle": "The Adventures of Tom Sawyer, Complete"
+},
+{
+"id": "en1448",
+"title": "Heidi",
+"author": "Johanna Spyri",
+"g": "h710",
+"lang": "en",
+"chars": 489702,
+"gtitle": "Heidi"
+},
+{
+"id": "en1874",
+"title": "The Railway Children",
+"author": "E. Nesbit",
+"g": "h710",
+"lang": "en",
+"chars": 325159,
+"gtitle": "The Railway Children"
+},
+{
+"id": "en14838",
+"title": "The Tale of Peter Rabbit",
+"author": "Beatrix Potter",
+"g": "k35",
+"lang": "en",
+"chars": 5375,
+"gtitle": "The Tale of Peter Rabbit"
+},
+{
+"id": "en45",
+"title": "Anne of Green Gables",
+"author": "L. M. Montgomery",
+"g": "s1014",
+"lang": "en",
+"chars": 560086,
+"gtitle": "Anne of Green Gables"
+},
+{
+"id": "en514",
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"g": "s1014",
+"lang": "en",
+"chars": 1006484,
+"gtitle": "Little Women"
+},
+{
+"id": "en778",
+"title": "Five Children and It",
+"author": "E. Nesbit",
+"g": "h710",
+"lang": "en",
+"chars": 287856,
+"gtitle": "Five Children and It"
+},
+{
+"id": "en11757",
+"title": "The Velveteen Rabbit",
+"author": "Margery Williams",
+"g": "k35",
+"lang": "en",
+"chars": 21155,
+"gtitle": "The Velveteen Rabbit"
+},
+{
+"id": "en501",
+"title": "The Story of Doctor Dolittle",
+"author": "Hugh Lofting",
+"g": "h710",
+"lang": "en",
+"chars": 141682,
+"gtitle": "The Story of Doctor Dolittle"
+},
+{
+"id": "en1450",
+"title": "Pollyanna",
+"author": "Eleanor H. Porter",
+"g": "h710",
+"lang": "en",
+"chars": 314069,
+"gtitle": "Pollyanna"
+},
+{
+"id": "en146",
+"title": "A Little Princess",
+"author": "Frances Hodgson Burnett",
+"g": "h710",
+"lang": "en",
+"chars": 362197,
+"gtitle": "A Little Princess"
+},
+{
+"id": "en902",
+"title": "The Happy Prince and Other Tales",
+"author": "Oscar Wilde",
+"g": "e57",
+"lang": "en",
+"chars": 86889,
+"gtitle": "The Happy Prince, and Other Tales"
+},
+{
+"id": "en521",
+"title": "Robinson Crusoe",
+"author": "Daniel Defoe",
+"g": "s1014",
+"lang": "en",
+"chars": 621391,
+"gtitle": "The Life and Adventures of Robinson Crusoe"
+},
+{
+"id": "en103",
+"title": "Around the World in Eighty Days",
+"author": "Jules Verne",
+"g": "s1014",
+"lang": "en",
+"chars": 368967,
+"gtitle": "Around the World in Eighty Days"
+},
+{
+"id": "en164",
+"title": "Twenty Thousand Leagues under the Sea",
+"author": "Jules Verne",
+"g": "s1014",
+"lang": "en",
+"chars": 596941,
+"gtitle": "Twenty Thousand Leagues under the Sea"
+},
+{
+"id": "en829",
+"title": "Gulliver's Travels",
+"author": "Jonathan Swift",
+"g": "s1014",
+"lang": "en",
+"chars": 582211,
+"gtitle": "Gulliver's Travels into Several Remote Nations of the World"
+},
+{
+"id": "en215",
+"title": "The Call of the Wild",
+"author": "Jack London",
+"g": "s1014",
+"lang": "en",
+"chars": 175546,
+"gtitle": "The call of the wild"
+},
+{
+"id": "en910",
+"title": "White Fang",
+"author": "Jack London",
+"g": "s1014",
+"lang": "en",
+"chars": 397393,
+"gtitle": "White Fang"
+},
+{
+"id": "en421",
+"title": "Kidnapped",
+"author": "Robert Louis Stevenson",
+"g": "s1014",
+"lang": "en",
+"chars": 422114,
+"gtitle": "Kidnapped"
+},
+{
+"id": "en708",
+"title": "The Princess and the Goblin",
+"author": "George MacDonald",
+"g": "h710",
+"lang": "en",
+"chars": 273338,
+"gtitle": "The Princess and the Goblin"
+},
+{
+"id": "en12",
+"title": "Through the Looking-Glass",
+"author": "Lewis Carroll",
+"g": "h710",
+"lang": "en",
+"chars": 162738,
+"gtitle": "Through the Looking-Glass"
+},
+{
+"id": "en14220",
+"title": "The Tale of the Flopsy Bunnies",
+"author": "Beatrix Potter",
+"g": "k35",
+"lang": "en",
+"chars": 6002,
+"gtitle": "The Tale of the Flopsy Bunnies"
+},
+{
+"id": "en15077",
+"title": "The Tale of Mr. Jeremy Fisher",
+"author": "Beatrix Potter",
+"g": "k35",
+"lang": "en",
+"chars": 4681,
+"gtitle": "The Tale of Mr. Jeremy Fisher"
+},
+{
+"id": "en14407",
+"title": "The Tale of Benjamin Bunny",
+"author": "Beatrix Potter",
+"g": "k35",
+"lang": "en",
+"chars": 6555,
+"gtitle": "The Tale of Benjamin Bunny"
+},
+{
+"id": "en503",
+"title": "The Blue Fairy Book",
+"author": "Andrew Lang",
+"g": "e57",
+"lang": "en",
+"chars": 729260,
+"gtitle": "The Blue Fairy Book"
+},
+{
+"id": "en540",
+"title": "The Red Fairy Book",
+"author": "Andrew Lang",
+"g": "e57",
+"lang": "en",
+"chars": 650952,
+"gtitle": "The Red Fairy Book"
+},
+{
+"id": "ru1",
+"title": "Сказка о рыбаке и рыбке",
+"author": "Александр Пушкин",
+"g": "e57",
+"lang": "ru",
+"chars": 7865,
+"page": "Сказка о рыбаке и рыбке (Пушкин)"
+},
+{
+"id": "ru2",
+"title": "Сказка о царе Салтане",
+"author": "Александр Пушкин",
+"g": "e57",
+"lang": "ru",
+"chars": 24733,
+"page": "Сказка о царе Салтане (Пушкин)"
+},
+{
+"id": "ru3",
+"title": "Сказка о мёртвой царевне и о семи богатырях",
+"author": "Александр Пушкин",
+"g": "e57",
+"lang": "ru",
+"chars": 14417,
+"page": "Сказка о мёртвой царевне и о семи богатырях (Пушкин)"
+},
+{
+"id": "ru4",
+"title": "Сказка о золотом петушке",
+"author": "Александр Пушкин",
+"g": "e57",
+"lang": "ru",
+"chars": 5897,
+"page": "Сказка о золотом петушке (Пушкин)"
+},
+{
+"id": "ru5",
+"title": "Сказка о попе и о работнике его Балде",
+"author": "Александр Пушкин",
+"g": "e57",
+"lang": "ru",
+"chars": 5734,
+"page": "Сказка о попе и о работнике его Балде (Пушкин)"
+},
+{
+"id": "ru6",
+"title": "Руслан и Людмила",
+"author": "Александр Пушкин",
+"g": "s1014",
+"lang": "ru",
+"chars": 78127,
+"page": "Руслан и Людмила (Пушкин)"
+},
+{
+"id": "ru7",
+"title": "Филипок",
+"author": "Лев Толстой",
+"g": "k35",
+"lang": "ru",
+"chars": 2546,
+"page": "Филипок (Толстой)"
+},
+{
+"id": "ru8",
+"title": "Лев и собачка",
+"author": "Лев Толстой",
+"g": "k35",
+"lang": "ru",
+"chars": 1844,
+"page": "Лев и собачка (Толстой)"
+},
+{
+"id": "ru9",
+"title": "Акула",
+"author": "Лев Толстой",
+"g": "h710",
+"lang": "ru",
+"chars": 17454,
+"page": "Жизнь -- копейка (Сальгари)"
+},
+{
+"id": "ru10",
+"title": "Прыжок",
+"author": "Лев Толстой",
+"g": "h710",
+"lang": "ru",
+"chars": 3150,
+"page": "Прыжок (Толстой)"
+},
+{
+"id": "ru11",
+"title": "Косточка",
+"author": "Лев Толстой",
+"g": "k35",
+"lang": "ru",
+"chars": 8244,
+"page": "Вечер у Толстого (Шиль)"
+},
+{
+"id": "ru12",
+"title": "Каштанка",
+"author": "Антон Чехов",
+"g": "h710",
+"lang": "ru",
+"chars": 37941,
+"page": "Каштанка (Чехов)"
+},
+{
+"id": "ru13",
+"title": "Чудесный доктор",
+"author": "Александр Куприн",
+"g": "s1014",
+"lang": "ru",
+"chars": 16543,
+"page": "Чудесный доктор (Куприн)"
+},
+{
+"id": "ru14",
+"title": "Мальчик у Христа на ёлке",
+"author": "Фёдор Достоевский",
+"g": "h710",
+"lang": "ru",
+"chars": 10757,
+"page": "Мальчик у Христа на ёлке (Достоевский)"
+},
+{
+"id": "ru15",
+"title": "Чёрная курица, или Подземные жители",
+"author": "Антоний Погорельский",
+"g": "h710",
+"lang": "ru",
+"chars": 55779,
+"page": "Чёрная курица, или Подземные жители (Погорельский)"
+},
+{
+"id": "ru16",
+"title": "Лягушка-путешественница",
+"author": "Всеволод Гаршин",
+"g": "k35",
+"lang": "ru",
+"chars": 8269,
+"page": "Лягушка-путешественница (Гаршин)"
+},
+{
+"id": "ru17",
+"title": "Серая Шейка",
+"author": "Дмитрий Мамин-Сибиряк",
+"g": "k35",
+"lang": "ru",
+"chars": 15833,
+"page": "Серая шейка (Мамин-Сибиряк)"
+},
+{
+"id": "ru18",
+"title": "Городок в табакерке",
+"author": "Владимир Одоевский",
+"g": "e57",
+"lang": "ru",
+"chars": 13254,
+"page": "Городок в табакерке (Одоевский)"
+},
+{
+"id": "ru19",
+"title": "Мороз Иванович",
+"author": "Владимир Одоевский",
+"g": "e57",
+"lang": "ru",
+"chars": 13336,
+"page": "Мороз Иванович (Одоевский)"
+},
+{
+"id": "ru20",
+"title": "Дети подземелья",
+"author": "Владимир Короленко",
+"g": "s1014",
+"lang": "ru",
+"chars": 82721,
+"page": "Дети подземелья (Короленко)"
+},
+{
+"id": "ru21",
+"title": "Муму",
+"author": "Иван Тургенев",
+"g": "h710",
+"lang": "ru",
+"chars": 53692,
+"page": "Муму (Тургенев)"
+},
+{
+"id": "ru22",
+"title": "Бежин луг",
+"author": "Иван Тургенев",
+"g": "s1014",
+"lang": "ru",
+"chars": 39265,
+"page": "Бежин луг (Тургенев)"
+},
+{
+"id": "ru23",
+"title": "Стрекоза и Муравей",
+"author": "Иван Крылов",
+"g": "k35",
+"lang": "ru",
+"chars": 4134,
+"page": "Стрекоза и Муравей (Крылов)"
+},
+{
+"id": "ru24",
+"title": "Мартышка и Очки",
+"author": "Иван Крылов",
+"g": "k35",
+"lang": "ru",
+"chars": 761,
+"page": "Мартышка и очки (Крылов)"
+},
+{
+"id": "ru25",
+"title": "Квартет",
+"author": "Иван Крылов",
+"g": "k35",
+"lang": "ru",
+"chars": 6132,
+"page": "Басни (Крылов)"
+},
+{
+"id": "ru26",
+"title": "Детство",
+"author": "Лев Толстой",
+"g": "s1014",
+"lang": "ru",
+"chars": 609,
+"page": "Помета об авторстве повести «Детство» (Некрасов)"
+},
+{
+"id": "ru27",
+"title": "Тарас Бульба",
+"author": "Николай Гоголь",
+"g": "s1014",
+"lang": "ru",
+"chars": 12790,
+"page": "Тарас Бульба (Гоголь)/Глава XII"
+},
+{
+"id": "ru28",
+"title": "Ночь перед Рождеством",
+"author": "Николай Гоголь",
+"g": "s1014",
+"lang": "ru",
+"chars": 1345,
+"page": "Примечания к повести «Ночь перед Рождеством» (Гоголь)"
+}
+]
