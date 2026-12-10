@@ -97,16 +97,11 @@ jobs:
             ./gradlew assembleDebug --no-daemon -q; cp app/build/outputs/apk/debug/app-debug.apk ../out/Sahifam.apk
           fi
           ls -la ../out
-      - name: Releases'ga joylash
-        env: { GH_TOKEN: '${{ github.token }}' }
-        run: |
-          gh release create "sahifam-v1.0.${{ github.run_number }}" out/Sahifam.apk out/Sahifam.aab \
-            --title "Sahifam v1.0.${{ github.run_number }}" --notes "Sahifam — 3–14 yoshli bolalar uchun kitoblar. Android: Sahifam.apk. Play Market: Sahifam.aab." \
-            --latest=false --repo "$GITHUB_REPOSITORY"
+      # Releases endi faqat Abduvahobb/Sahifam omborida (Kitobim Releases'ini aralashtirmaslik uchun)
       - name: Tez yuklash havolasi (jsDelivr)
         run: |
           H=$(git config --get http.https://github.com/.extraheader)
-          mkdir -p /tmp/apk && cp out/Sahifam.apk /tmp/apk/ && cd /tmp/apk && git init -q
+          mkdir -p /tmp/apk && cp out/Sahifam.apk /tmp/apk/ && (cp out/Sahifam.aab /tmp/apk/ || true) && echo "v1.0.${{ github.run_number }}" > /tmp/apk/versiya.txt && cd /tmp/apk && git init -q
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -qm "Sahifam APK ${{ github.run_number }}"
           git -c http.extraheader="$H" push -qf "https://github.com/${GITHUB_REPOSITORY}" HEAD:refs/heads/sahifam-apk
