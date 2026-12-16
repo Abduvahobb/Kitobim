@@ -1,0 +1,19 @@
+name: darsligim-tekshir15
+on:
+  push:
+    branches: [sahifam-skan]
+    paths: ['tools/tekshir15.*', '.github/workflows/sahifam-tekshir15.yml']
+permissions: { contents: write }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q poppler-utils >/dev/null && pip install -q requests
+      - run: python3 tools/tekshir15.py
+      - name: Natijani branch'ga
+        run: |
+          H=$(git config --get http.https://github.com/.extraheader)
+          mkdir -p /tmp/n && cp out/tekshir15-natija.json /tmp/n/ && cd /tmp/n && git init -q
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm natija && git -c http.extraheader="$H" push -qf "https://github.com/${GITHUB_REPOSITORY}" HEAD:refs/heads/darsligim-tekshir15

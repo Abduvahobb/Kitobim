@@ -1,0 +1,92 @@
+[
+ {
+  "id": "fizika-7-sinf-uz",
+  "app": "https://github.com/Abduvahobb/Kitobim/releases/download/kitoblar/fizika-7-sinf-uz.pdf",
+  "infoedu": "https://api.infoedu.uz/wp-content/uploads/2026/10/7-sinf-fizika.pdf",
+  "title": "7-Sinf Fizika"
+ },
+ {
+  "id": "kimyo-7-sinf-uz",
+  "app": "https://github.com/Abduvahobb/Kitobim/releases/download/kitoblar/kimyo-7-sinf-uz.pdf",
+  "infoedu": "https://api.infoedu.uz/wp-content/uploads/2026/10/7-sinf-kimyo.pdf",
+  "title": "7-Sinf Kimyo"
+ },
+ {
+  "id": "tarbiya-4-sinf-uz",
+  "app": "https://github.com/Abduvahobb/Kitobim/releases/download/kitoblar/tarbiya-4-sinf-uz.pdf",
+  "infoedu": "https://api.infoedu.uz/wp-content/uploads/2026/10/4-sinf-tarbiya.pdf",
+  "title": "4-Sinf Tarbiya"
+ },
+ {
+  "id": "musiqa-4-sinf-uz",
+  "app": "https://github.com/Abduvahobb/Kitobim/releases/download/kitoblar/musiqa-4-sinf-uz.pdf",
+  "infoedu": "https://api.infoedu.uz/wp-content/uploads/2026/10/4-sinf-musiqa.pdf",
+  "title": "4-Sinf Musiqiy savodxonlik"
+ },
+ {
+  "id": "tasviriy-sanat-4-sinf-uz",
+  "app": "https://github.com/Abduvahobb/Kitobim/releases/download/kitoblar/tasviriy-sanat-4-sinf-uz.pdf",
+  "infoedu": "https://api.infoedu.uz/wp-content/uploads/2026/10/4-sinf-tasviriy-sanat.pdf",
+  "title": "4-Sinf Tasviriy san’at"
+ },
+ {
+  "id": "tasviriy-sanat-2-sinf-uz",
+  "app": "https://github.com/Abduvahobb/Kitobim/releases/download/kitoblar/tasviriy-sanat-2-sinf-uz.pdf",
+  "infoedu": "https://api.infoedu.uz/wp-content/uploads/2026/10/2-sinf-tasviriy-sanat.pdf",
+  "title": "2-Sinf Tasviriy san’at"
+ },
+ {
+  "id": "matematika-4-sinf-uz-1-qism",
+  "app": "https://github.com/Abduvahobb/Kitobim/releases/download/kitoblar/matematika-4-sinf-uz-1-qism.pdf",
+  "infoedu": "https://api.infoedu.uz/wp-content/uploads/2026/10/4-sinf-matematika.pdf",
+  "title": "4-Sinf Matematika (1-qism)"
+ },
+ {
+  "id": "matematika-2-sinf-uz-1-qism",
+  "app": "https://github.com/Abduvahobb/Kitobim/releases/download/kitoblar/matematika-2-sinf-uz-1-qism.pdf",
+  "infoedu": "https://api.infoedu.uz/wp-content/uploads/2026/01/2-sinf-matematika.pdf",
+  "title": "2-sinf matematika"
+ },
+ {
+  "id": "tabiiy-fanlar-5-sinf-uz-2024-asl",
+  "app": "https://api.infoedu.uz/wp-content/uploads/2026/10/5-sinf-tabiiy-fanlar.pdf",
+  "infoedu": null,
+  "title": "Tabiiy fanlar · 5-sinf"
+ },
+ {
+  "id": "tasviriy-sanat-5-sinf-uz-2024-asl",
+  "app": "https://api.infoedu.uz/wp-content/uploads/2026/10/5-sinf-tasviriy-sanat.pdf",
+  "infoedu": null,
+  "title": "Tasviriy san’at · 5-sinf"
+ },
+ {
+  "id": "texnologiya-5-sinf-uz-2024-asl",
+  "app": "https://api.infoedu.uz/wp-content/uploads/2026/10/5-sinf-texnologiya.pdf",
+  "infoedu": null,
+  "title": "Texnologiya · 5-sinf"
+ },
+ {
+  "id": "botanika-6-sinf-uz-2024-asl",
+  "app": "https://api.infoedu.uz/wp-content/uploads/2026/10/6-sinf-botanika.pdf",
+  "infoedu": null,
+  "title": "Biologiya · 6-sinf"
+ },
+ {
+  "id": "adabiyot-10-sinf-uz-2024-asl",
+  "app": "https://api.infoedu.uz/wp-content/uploads/2026/10/10-sinf-adabiyot-1-qism.pdf",
+  "infoedu": null,
+  "title": "Adabiyot · 10-sinf · 1-qism"
+ },
+ {
+  "id": "adabiyot-10-sinf-uz-2-qism-2024-asl",
+  "app": "https://api.infoedu.uz/wp-content/uploads/2026/10/10-sinf-adabiyot-2-qism.pdf",
+  "infoedu": null,
+  "title": "Adabiyot · 10-sinf · 2-qism"
+ },
+ {
+  "id": "chaqiruvga-qadar-boshlangich-tayyorgarlik-10-sinf-uz-2024-asl",
+  "app": "https://api.infoedu.uz/wp-content/uploads/2026/10/10-sinf-chaquvga-qadar-boshlangich-tayyorgarlik.pdf",
+  "infoedu": null,
+  "title": "Chaqiruvga qadar boshlang‘ich tayyorgarlik · 10-sinf"
+ }
+]
