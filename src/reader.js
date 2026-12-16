@@ -2,6 +2,7 @@
 import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf';
 import { store } from './store.js';
 import { I } from './icons.js';
+import { trackReading } from './reading-time.js';
 import { isNative, nativeBook, nativeBookUrl, nativeDelete, nativeEnsure, nativeReadAll, bookPath, fetchBook as netFetchBook } from './net.js';
 
 // es2017 ga o'girilgan ishchi fayl (tools/worker.mjs) — eski telefonlarda ham ishlaydi
@@ -47,6 +48,8 @@ export function openReader(root, book, title, t, onClose, toast) {
     <div class="reader-top">
       <button class="icon-btn" data-r="close" aria-label="${t.back}">${I.back()}</button>
       <div class="ttl"><b>${esc(title)}</b><span data-r="count">${t.loading}</span></div>
+      <button class="icon-btn" data-r="find" aria-label="${esc(t.searchBook)}">${I.search(22)}</button>
+      <button class="icon-btn" data-r="marks" aria-label="${esc(t.bookmarks)}">${I.listIc(22)}</button>
       <button class="icon-btn" data-r="save" aria-label="${t.saveOffline}">${I.download()}</button>
     </div>
     <div class="pages" data-r="pages"><div class="reader-msg"><div class="spin"></div>${t.loading}</div></div>
@@ -60,13 +63,18 @@ export function openReader(root, book, title, t, onClose, toast) {
         <span data-r="total">/ …</span>
         <button class="icon-btn" data-r="next" aria-label="${t.next}">${I.right()}</button>
       </div>
-      <button class="icon-btn" data-r="fit" aria-label="${t.fit}">${I.fit()}</button>
+      <button class="icon-btn" data-r="mark" aria-label="${esc(t.addBookmark)}">${I.bookmark(22)}</button>
+      <button class="icon-btn" data-r="night" aria-label="${esc(t.nightMode)}" aria-pressed="${store.pref('pdfNight', false)}">${I.moon(22)}</button>
     </div>
+    <div class="sheet-wrap" data-r="sheet" hidden></div>
   </div>`;
 
   const $ = (k) => root.querySelector(`[data-r="${k}"]`);
   const isSavedHere = () => store.isSaved(book.id) || !!book.bundled;
   const pagesEl = $('pages');
+  const rootEl = root.querySelector('.reader');
+  const timer = trackReading(rootEl);
+  rootEl.classList.toggle('night', store.pref('pdfNight', false));
 
   function updateSaveBtn() {
     const b = $('save');
@@ -168,6 +176,97 @@ export function openReader(root, book, title, t, onClose, toast) {
     $('pg').value = page;
     $('count').textContent = `${page} / ${pdf.numPages}`;
     store.setProgress(book.id, { page, pages: pdf.numPages, title: book.title, color: book.color });
+    updateMark();
+  }
+
+  // ---- Xatcho'plar va eslatmalar (bet bo'yicha) ----
+  const marks = () => store.marks(book.id);
+  function updateMark() {
+    const on = marks().some((m) => m.page === page);
+    const b = $('mark'); if (!b) return;
+    b.innerHTML = on ? I.bookmarkOn(22) : I.bookmark(22);
+    b.setAttribute('aria-pressed', String(on));
+  }
+  function toggleMark() {
+    if (!pdf) return;
+    const ms = marks();
+    if (ms.some((m) => m.page === page)) { store.setMarks(book.id, ms.filter((m) => m.page !== page)); toast(t.bookmarkRemoved); }
+    else { store.setMarks(book.id, ms.concat([{ page, note: '', at: Date.now() }]).sort((a, b) => a.page - b.page)); toast(t.bookmarkAdded); }
+    updateMark();
+  }
+
+  function sheet(inner) {
+    const w = $('sheet');
+    w.hidden = false;
+    w.innerHTML = `<div class="scrim" data-r="scrim"></div><div class="sheet" role="dialog" aria-modal="true"><span class="grab" aria-hidden="true"></span>${inner}</div>`;
+    w.querySelector('[data-r="scrim"]').onclick = closeSheet;
+    return w;
+  }
+  function closeSheet() { const w = $('sheet'); if (w) { w.hidden = true; w.innerHTML = ''; } }
+
+  function openMarks() {
+    const ms = marks();
+    const cur = ms.find((m) => m.page === page);
+    const w = sheet(`<h3>${esc(t.notes)} · ${esc(t.pageN(page))}</h3>
+      <textarea class="input note" data-r="note" rows="3" placeholder="${esc(t.notePh)}">${esc(cur ? cur.note : '')}</textarea>
+      <button class="btn soft" data-r="savenote" style="height:44px">${esc(t.saveNote)}</button>
+      <h3>${esc(t.bookmarks)} · ${ms.length}</h3>
+      <div class="sheet-list">${ms.length ? ms.map((m, k) => `<div class="row" style="gap:4px"><button class="row-btn grow" data-gopage="${m.page}"><span class="n">${m.page}</span><span class="grow">${esc(m.note || t.pageN(m.page))}</span></button>
+        <button class="icon-btn" data-delm="${k}" aria-label="${esc(t.bookmarkRemoved)}">${I.trash(18)}</button></div>`).join('') : `<p class="sub" style="padding:8px">${esc(t.noBookmarks)}</p>`}</div>`);
+    w.querySelector('[data-r="savenote"]').onclick = () => {
+      const note = w.querySelector('[data-r="note"]').value.trim();
+      let list = marks().filter((m) => m.page !== page);
+      list = list.concat([{ page, note, at: Date.now() }]).sort((a, b) => a.page - b.page);
+      store.setMarks(book.id, list); toast(t.noteSaved); updateMark(); openMarks();
+    };
+    w.querySelectorAll('[data-gopage]').forEach((x) => x.onclick = () => { closeSheet(); go(+x.dataset.gopage); });
+    w.querySelectorAll('[data-delm]').forEach((x) => x.onclick = () => { const l = marks(); l.splice(+x.dataset.delm, 1); store.setMarks(book.id, l); updateMark(); openMarks(); });
+  }
+
+  // ---- Kitob matnidan qidirish (pdf.js matn qatlami) ----
+  const textCache = new Map();
+  let findToken = 0;
+  async function pageText(n) {
+    if (textCache.has(n)) return textCache.get(n);
+    const p = await pdf.getPage(n);
+    const tc = await p.getTextContent();
+    const txt = tc.items.map((i) => i.str).join(' ').replace(/\s+/g, ' ');
+    textCache.set(n, txt);
+    return txt;
+  }
+  function openFind() {
+    if (!pdf) return;
+    const w = sheet(`<label class="search boxed">${I.search(20)}<span class="sr">${esc(t.searchBook)}</span><input data-r="fq" type="search" placeholder="${esc(t.searchPh)}" autocomplete="off"></label>
+      <p class="sub" data-r="fcount" style="font-size:13px">${esc(t.searchHint)}</p><div class="sheet-list" data-r="fres"></div>`);
+    const inp = w.querySelector('[data-r="fq"]');
+    let ft = 0;
+    inp.oninput = () => { clearTimeout(ft); ft = setTimeout(() => runFind(inp.value.trim(), w), 400); };
+    setTimeout(() => inp.focus(), 50);
+  }
+  async function runFind(q, w) {
+    const my = ++findToken;
+    const res = w.querySelector('[data-r="fres"]'), cnt = w.querySelector('[data-r="fcount"]');
+    res.innerHTML = '';
+    if (q.length < 2) { cnt.textContent = t.searchHint; return; }
+    const lq = q.toLowerCase();
+    let n = 0;
+    for (let i = 1; i <= pdf.numPages; i++) {
+      if (my !== findToken || closed || !w.isConnected) return;
+      cnt.textContent = `${t.searching} ${Math.round((i / pdf.numPages) * 100)}%`;
+      let txt = '';
+      try { txt = await pageText(i); } catch (e) { continue; }
+      const k = txt.toLowerCase().indexOf(lq);
+      if (k < 0) continue;
+      n++;
+      const a = Math.max(0, k - 40);
+      const row = document.createElement('button');
+      row.className = 'row-btn';
+      row.innerHTML = `<span class="n">${i}</span><span class="grow">${esc((a ? '…' : '') + txt.slice(a, k))}<mark>${esc(txt.slice(k, k + q.length))}</mark>${esc(txt.slice(k + q.length, k + q.length + 60))}…</span>`;
+      row.onclick = () => { closeSheet(); go(i); };
+      res.appendChild(row);
+      if (n >= 200) break;
+    }
+    if (my === findToken) cnt.textContent = n ? t.foundN(n) : t.noResults;
   }
 
   function go(n) {
@@ -185,7 +284,14 @@ export function openReader(root, book, title, t, onClose, toast) {
   $('next').onclick = () => go(page + 1);
   $('zin').onclick = () => setZoom(zoom + 0.5);
   $('zout').onclick = () => setZoom(zoom - 0.5);
-  $('fit').onclick = () => setZoom(1);
+  $('mark').onclick = toggleMark;
+  $('marks').onclick = openMarks;
+  $('find').onclick = openFind;
+  $('night').onclick = () => {
+    const on = !rootEl.classList.contains('night');
+    rootEl.classList.toggle('night', on); store.setPref('pdfNight', on);
+    $('night').setAttribute('aria-pressed', String(on));
+  };
   $('pg').onchange = (e) => go(parseInt(e.target.value, 10) || 1);
   $('save').onclick = async () => {
     if (isSavedHere()) { toast(t.savedOffline); return; }
@@ -233,7 +339,8 @@ export function openReader(root, book, title, t, onClose, toast) {
   // Kompyuterda klaviatura bilan boshqarish
   const onKey = (e) => {
     if (closed) { window.removeEventListener('keydown', onKey); return; }
-    if (e.target && e.target.tagName === 'INPUT') return;
+    if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+    if (e.key === 'Escape' && !$('sheet').hidden) { closeSheet(); return; }
     if (e.key === 'ArrowRight' || e.key === 'PageDown') go(page + 1);
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') go(page - 1);
     else if (e.key === '+' || e.key === '=') setZoom(zoom + 0.5);
@@ -247,6 +354,8 @@ export function openReader(root, book, title, t, onClose, toast) {
   // xotirada qolib, bir necha o'nta kitobdan keyin ilova yopilib qolardi
   function dispose() {
     closed = true;
+    timer.stop();
+    textCache.clear();
     window.removeEventListener('keydown', onKey);
     window.removeEventListener('resize', onResize);
     if (renderTask) { try { renderTask.cancel(); } catch (e) { /* */ } }

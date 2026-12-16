@@ -406,3 +406,23 @@ nav.tabs .side-foot { display: none; }
   .treader { left: 0; }
   .sheet { max-width: 560px; width: 100%; margin: 0 auto; border-radius: 22px 22px 0 0; }
 }
+
+/* PDF o'quvchi: tungi rejim, pastki oyna ranglari */
+.reader { --tb: #fff; --tx: var(--ink); --tm: var(--muted); --tl: var(--line); --hl: #FFF1B8; --wash: rgba(30, 35, 41, .07); }
+.reader.night { --tb: #1A1D21; --tx: #DDD9D2; --tm: #8C9198; --tl: #2C3137; --hl: #4A4020; --wash: rgba(221, 217, 210, .09); background: #0F1114; }
+.reader.night .reader-top, .reader.night .reader-bot { background: var(--tb); border-color: var(--tl); color: var(--tx); }
+.reader.night .icon-btn { color: var(--tx); }
+.reader.night .reader-top .ttl span { color: var(--tm); }
+.reader.night .reader-bot .pg input { background: #23272C; color: var(--tx); border-color: var(--tl); }
+/* Bet ranglari teskari qilinadi, rasmlar ranglari saqlanadi (hue-rotate) */
+.reader.night canvas { filter: invert(.88) hue-rotate(180deg); }
+.reader .icon-btn[aria-pressed="true"] { color: var(--p); }
+.reader.night .icon-btn[aria-pressed="true"] { color: #5FD3B3; }
+.reader-bot { gap: 2px; padding-left: 4px; padding-right: 4px; }
+.reader-bot .pg { gap: 2px; }
+.reader-bot .pg input { width: 54px; }
+.note { height: auto; min-height: 84px; resize: vertical; font: inherit; background: transparent; color: var(--tx); border: 1px solid var(--tl); border-radius: 12px; padding: 10px 12px; }
+.reader-bot .pg span { white-space: nowrap; }
+.reader.night .icon-btn:hover { background: var(--wash); }
+.reader.night .reader-top .ttl b { color: var(--tx); }
+.reader.night .btn.soft, .treader[data-theme="dark"] .sheet .btn.soft { background: #1F3A33; color: #BDE8DA; border-color: #2B5148; }
