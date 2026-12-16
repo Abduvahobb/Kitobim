@@ -13,7 +13,7 @@ function load() {
 }
 
 const data = Object.assign(
-  { lang: 'uz', user: null, progress: {}, certs: [], saved: {}, audio: {}, accounts: {} },
+  { lang: 'uz', user: null, progress: {}, certs: [], saved: {}, audio: {}, accounts: {}, marks: {}, daily: {}, goal: 15, prefs: {} },
   load()
 );
 
@@ -26,6 +26,10 @@ async function hashPass(key, password) {
     let h = 5381; for (let i = 0; i < text.length; i++) h = ((h << 5) + h + text.charCodeAt(i)) | 0;
     return 'x' + (h >>> 0).toString(16);
   }
+}
+
+export function today(d = new Date()) {
+  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 }
 
 function persist() {
@@ -93,6 +97,37 @@ export const store = {
     delete data.saved[id];
     persist();
   },
+
+  // Xatcho'plar va eslatmalar: kitob id -> [{ at, page | ch+pos, text, note }]
+  marks(id) { return (data.marks && data.marks[id]) || []; },
+  setMarks(id, list) { data.marks = data.marks || {}; if (list.length) data.marks[id] = list; else delete data.marks[id]; persist(); },
+
+  // Kunlik o'qish: sana -> daqiqa (soniyada saqlanadi), maqsad daqiqada
+  get goal() { return data.goal || 15; },
+  setGoal(m) { data.goal = m; persist(); },
+  addReading(sec) {
+    const d = today(); data.daily = data.daily || {};
+    data.daily[d] = (data.daily[d] || 0) + sec;
+    // 60 kundan eskisi o'chiriladi
+    const keys = Object.keys(data.daily).sort();
+    while (keys.length > 60) delete data.daily[keys.shift()];
+    persist();
+  },
+  minutesOn(d) { return Math.floor(((data.daily || {})[d] || 0) / 60); },
+  streak() {
+    const g = this.goal; let n = 0; const dt = new Date();
+    if (this.minutesOn(today(dt)) < g) dt.setDate(dt.getDate() - 1);
+    while (this.minutesOn(today(dt)) >= g) { n++; dt.setDate(dt.getDate() - 1); }
+    return n;
+  },
+
+  // O'qish sozlamalari (harf o'lchami, fon, tungi rejim)
+  pref(k, def) { return data.prefs && k in data.prefs ? data.prefs[k] : def; },
+  setPref(k, v) { data.prefs = data.prefs || {}; data.prefs[k] = v; persist(); },
+
+  // Testlardan yig'ilgan ball (reyting uchun): har bir test uchun eng yaxshi natija
+  get points() { return Object.values(data.best || {}).reduce((a, b) => a + b, 0); },
+  setBest(testId, right) { data.best = data.best || {}; if ((data.best[testId] || 0) < right) { data.best[testId] = right; persist(); return true; } return false; },
 
   // Oxirgi olingan katalog (internet bo'lmaganda ishlatiladi)
   cachedCatalog() {

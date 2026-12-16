@@ -9,6 +9,12 @@ import { REMOTE_CATALOG, REMOTE_CATALOG_MIRROR, APP_VERSION, AUTHOR } from './co
 import { getJson } from './net.js';
 import { cachedCloud, fetchCloud, applyBooks, applyTexts, isAuthorName, authorSignIn, authorSignOut } from './cloud.js';
 import { scrAuthor } from './panel.js';
+import { EXTRA } from './i18n-extra.js';
+import { scrFiction, openText, disposeText, leaveFiction, fictionLib, fictionBook } from './fiction-ui.js';
+import { today } from './store.js';
+
+// Yangi bo'limlar matnlari asosiy lug'atga qo'shiladi
+for (const l of Object.keys(EXTRA)) Object.assign(STRINGS[l] || (STRINGS[l] = {}), EXTRA[l]);
 
 const app = document.getElementById('app');
 const overlay = document.createElement('div');
@@ -81,7 +87,7 @@ async function refreshCloud() {
     const fresh = await fetchCloud();
     if (JSON.stringify(fresh) === before) return;
     applyCloud(fresh);
-    if (!/^#\/(read|test|cert|login|muallif)/.test(location.hash)) render();
+    if (!/^#\/(read|oqi|test|cert|login|muallif)/.test(location.hash)) render();
   } catch (e) { /* internet yo'q — oxirgi saqlangan mazmun bilan ishlaymiz */ }
 }
 function appName() { return (cloud.ilova && cloud.ilova.json && cloud.ilova.json.name) || 'Darsligim'; }
@@ -103,7 +109,7 @@ async function refreshCatalog() {
     store.setCachedCatalog(fresh);
     setCatalog(fresh, REMOTE_CATALOG); // kitob manzillari to'liq (https://...), shuning uchun asos farq qilmaydi
     // O'qish yoki test paytida ekranni almashtirmaymiz
-    if (!/^#\/(read|test|cert|login)/.test(location.hash)) render();
+    if (!/^#\/(read|oqi|test|cert|login)/.test(location.hash)) render();
   } catch (e) { /* internet yo'q — eski ro'yxat bilan davom etamiz */ }
 }
 
@@ -139,10 +145,10 @@ function nav(active) {
   const items = [
     ['home', '#/home', I.home(22), t().home],
     ['school', '#/school', I.school(22), t().school],
+    ['badiiy', '#/badiiy', I.feather(22), t().fictionTab],
     ['library', '#/library', I.library(22), t().library],
     ['tests', '#/tests', I.test(22), t().tests],
-    ['profile', '#/profile', I.user(22), t().profile],
-    ['info', '#/malumot', I.info(22), t().info]
+    ['profile', '#/profile', I.user(22), t().profile]
   ];
   return `<nav class="tabs" aria-label="Menu"><div class="in">
     <div class="brand">${appLogo(38)}<span>${esc(appName())}</span></div>
@@ -298,6 +304,11 @@ function scrHome() {
         <span class="grow col" style="gap:6px"><span class="k">${s.continueReading}</span><span class="t">${esc(bookTitle(last))}</span>
         <span class="row" style="gap:10px"><span class="bar"><i style="width:${lpct}%"></i></span><span class="sub" style="font-size:12.5px;white-space:nowrap">${lp.page}-${s.page} · ${lpct}%</span></span></span>
         <span class="go">${I.right(22)}</span></button>` : ''}
+      ${goalCard()}
+      ${ficResume()}
+      <button class="fic-entry" data-go="#/badiiy">
+        <span class="mini-shelf" aria-hidden="true">${['#7B2D26', '#1F4E5F', '#B8862B', '#3E5C2E', '#5A3E7A', '#8C3B1E', '#24425E'].map((c, i) => `<i style="background:${c};height:${[46, 54, 40, 50, 44, 56, 42][i]}px"></i>`).join('')}</span>
+        <span class="grow col" style="gap:3px"><b>${esc(s.fictionHome)}</b><span>${esc(s.fictionHomeSub)}</span></span>${I.chevron(20)}</button>
       <section class="sec"><div class="sec-head"><h2>${s.schoolBooks}</h2>
         <button class="link" data-go="#/school">${s.all}${I.chevron(16)}</button></div>
         ${gradeGrid(g, (n) => '#/school/' + n)}</section>
@@ -305,6 +316,7 @@ function scrHome() {
         ${subjectGrid(gradeSubjects(g))}</section>
       ${authorSection()}
     </div></main>${nav('home')}`;
+  bindGoal();
 
   const q = app.querySelector('#q');
   q.oninput = () => {
@@ -325,6 +337,48 @@ function scrHome() {
     }
     res.innerHTML = found.slice(0, 40).join('') || `<div class="card empty">${s.nothingFound}</div>`;
   };
+}
+
+// Kunlik o'qish maqsadi va ketma-ket kunlar
+function goalCard() {
+  const s = t();
+  const g = store.goal, m = store.minutesOn(today()), st = store.streak();
+  const pct = Math.min(100, Math.round((m / g) * 100));
+  const days = [];
+  const d = new Date(); const dow = (d.getDay() + 6) % 7; // dushanba = 0
+  for (let i = 0; i < 7; i++) {
+    const x = new Date(d); x.setDate(d.getDate() - dow + i);
+    const mm = store.minutesOn(today(x));
+    days.push(`<span class="${i === dow ? 'now' : ''} ${mm >= g ? 'done' : mm > 0 ? 'part' : ''}"><i></i>${s.weekDays[i]}</span>`);
+  }
+  return `<section class="card goal" aria-labelledby="goalH">
+    <div class="ring" style="--pct:${pct}%" aria-hidden="true"><span>${m}</span></div>
+    <div class="grow col" style="gap:4px;min-width:0">
+      <h2 id="goalH">${esc(s.goalTitle)}</h2>
+      <span class="sub">${esc(pct >= 100 ? s.goalDone : s.goalOf(m, g))}</span>
+      <span class="streak ${st ? 'on' : ''}">${I.flame(16)}${esc(s.streakN(st))}</span>
+    </div>
+    <button class="icon-btn" data-goal aria-label="${esc(s.goalSet)}: ${esc(s.minutesN(g))}">${esc(s.minutesN(g))}</button>
+    <div class="week">${days.join('')}</div>
+  </section>`;
+}
+function bindGoal() {
+  const b = app.querySelector('[data-goal]');
+  if (b) b.onclick = () => { const opts = [5, 10, 15, 20, 30, 45, 60]; store.setGoal(opts[(opts.indexOf(store.goal) + 1) % opts.length]); scrHome(); };
+}
+// Oxirgi o'qilgan badiiy kitob
+function ficResume() {
+  const s = t();
+  const r = store.recent().find((x) => x.kind === 'fiction');
+  if (!r) return '';
+  const b = fictionBook(r.id.slice(2));
+  if (!b) { fictionLib().then(() => { if (/^#\/home|^$|^#\/?$/.test(location.hash) && fictionBook(r.id.slice(2))) scrHome(); }).catch(() => {}); return ''; }
+  const pct = Math.round(((r.page - 1 + (r.frac || 0)) / r.pages) * 100);
+  return `<button class="resume" data-go="#/oqi/${encodeURIComponent(b.id)}">
+    <span class="spine big" style="background:${b.color}" aria-hidden="true"><i></i></span>
+    <span class="grow col" style="gap:6px"><span class="k">${esc(s.continueBook)}</span><span class="t">${esc(b.title)}</span>
+    <span class="row" style="gap:10px"><span class="bar"><i style="width:${pct}%"></i></span><span class="sub" style="font-size:12.5px;white-space:nowrap">${pct}%</span></span></span>
+    <span class="go">${I.right(22)}</span></button>`;
 }
 
 // O'quvchining maktab tili: o'zbek yoki rus maktabi darsliklari
@@ -600,6 +654,7 @@ function scrProfile() {
     ${u.author ? `<section class="sec"><button class="btn" data-go="#/muallif">${I.test(20)}${s.authorPanel}</button>
       <p class="sub" style="font-size:13px;text-align:center">${s.authorPanelHint}</p></section>` : ''}
     ${authorSection()}
+    <button class="item" data-go="#/malumot"><span class="ico" style="background:var(--p-tint);color:var(--p)">${I.info(22)}</span><span class="grow t">${esc(s.info)}</span>${I.chevron(20)}</button>
     <button class="btn ghost" data-logout>${I.logout(20)}${s.logout}</button>
     <p class="sub" style="text-align:center;font-size:12px">${s.about} · v${APP_VERSION}</p></main>${nav('profile')}`;
   app.querySelectorAll('[data-lang]').forEach((b) => b.onclick = () => { store.setLang(b.dataset.lang); render(); });
@@ -628,12 +683,14 @@ function scrInfo() {
     </section>
     <div class="card row" style="gap:14px;align-items:center">${appLogo(52)}
       <span class="grow col" style="gap:2px"><b style="font-size:17px">${esc(appName())}</b><span class="sub">${esc(s.about)} · v${APP_VERSION}</span></span></div>
-  </main>${nav('info')}`;
+  </main>${nav('profile')}`;
 }
 
 // ---------- Marshrutlash ----------
 function render() {
-  if (!/^#\/read\//.test(location.hash)) {
+  if (!/^#\/oqi\//.test(location.hash)) disposeText();
+  if (!/^#\/badiiy/.test(location.hash)) leaveFiction();
+  if (!/^#\/(read|oqi)\//.test(location.hash)) {
     // O'quvchidan chiqildi (orqaga tugmasi va h.k.) — kitob xotiradan bo'shatiladi
     if (readerDispose) { readerDispose(); readerDispose = null; }
     overlay.innerHTML = '';
@@ -649,6 +706,8 @@ function render() {
     case 'school': return scrSchool(a ? +a : 0);
     case 'subject': return scrSubject(a);
     case 'read': return scrRead(a);
+    case 'badiiy': return scrFiction(fctx);
+    case 'oqi': app.innerHTML = ''; return openText(fctx, a);
     case 'library': return scrLibrary();
     case 'tests': return scrTests(a ? +a : 0);
     case 'test': return scrTest(a);
@@ -667,6 +726,8 @@ document.addEventListener('click', (e) => {
   if (e.target.closest('[data-cyclelang]')) { const i = LANGS.indexOf(L()); store.setLang(LANGS[(i + 1) % LANGS.length]); render(); }
 });
 window.addEventListener('hashchange', render);
+
+const fctx = { app, overlay, t, L, toast, go, nav: (k) => nav(k) };
 
 const panelCtx = {
   app, store, esc, I, toast, go,

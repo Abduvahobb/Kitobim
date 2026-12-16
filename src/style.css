@@ -9,6 +9,11 @@
 @import '@fontsource/nunito/latin-800.css';
 @import '@fontsource/nunito/cyrillic-700.css';
 @import '@fontsource/nunito/cyrillic-800.css';
+/* Kitob matni uchun kitobiy shrift (faqat badiiy o'quvchida ishlatiladi) */
+@import '@fontsource/literata/latin-400.css';
+@import '@fontsource/literata/cyrillic-400.css';
+@import '@fontsource/literata/latin-600.css';
+@import '@fontsource/literata/cyrillic-600.css';
 
 :root {
   --p: #0F7A64;
@@ -284,3 +289,120 @@ nav.tabs .side-foot { display: none; }
 .contact .ic { width: 44px; height: 44px; border-radius: 22px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .contact small { display: block; color: var(--muted); font-size: 13px; }
 .contact b { font-size: 17px; }
+
+
+/* ---------- Badiiy adabiyot ---------- */
+.fic-head { display: flex; flex-direction: column; gap: 14px; }
+.fic-head h1 { font-size: 26px; }
+.room { position: relative; margin: 0 -18px; height: 360px; background: radial-gradient(120% 90% at 50% 0%, #4A3326 0%, #2A1C15 55%, #1D1410 100%); overflow: hidden; }
+.room::after { content: ""; position: absolute; inset: auto 0 0 0; height: 60px; background: linear-gradient(180deg, rgba(29, 20, 16, 0), #1D1410); pointer-events: none; }
+.room.flat { height: auto; background: none; }
+.room.flat::after { display: none; }
+.shelf3d { position: absolute; inset: 0; }
+.shelf3d canvas { display: block; width: 100%; height: 100%; }
+.room-hint { position: absolute; left: 0; right: 0; bottom: 12px; z-index: 1; margin: 0; text-align: center; font-size: 13px; color: #E8D9C4; pointer-events: none; }
+.room.flat .room-hint { position: static; color: var(--muted); text-align: left; padding: 0 18px; }
+.legal { font-size: 12.5px; line-height: 1.5; color: var(--muted); margin: 0; }
+
+/* Kitob qirrasi (muqova o'rnida) */
+.spine { position: relative; flex-shrink: 0; width: 34px; height: 50px; border-radius: 3px 5px 5px 3px; box-shadow: inset -3px 0 0 rgba(0, 0, 0, .18), inset 3px 0 0 rgba(255, 255, 255, .12), 0 3px 8px -3px rgba(19, 35, 58, .45); }
+.spine i { position: absolute; left: 6px; right: 6px; top: 9px; height: 2px; background: rgba(255, 228, 170, .75); box-shadow: 0 5px 0 rgba(255, 228, 170, .5), 0 28px 0 rgba(255, 228, 170, .5); }
+.spine.big { width: 50px; height: 72px; }
+.spine.big i { top: 12px; box-shadow: 0 6px 0 rgba(255, 228, 170, .5), 0 44px 0 rgba(255, 228, 170, .5); }
+.item[aria-pressed="true"] { border-color: var(--p); box-shadow: 0 0 0 1px var(--p), var(--sh-1); }
+
+.pick { display: flex; gap: 16px; align-items: flex-start; padding: 18px; border-color: var(--p-line); box-shadow: var(--sh-2); }
+.pick h2 { font-size: 20px; line-height: 1.25; margin: 0; }
+.pick .by { font-size: 15px; font-weight: 600; color: var(--ink-2); }
+.pick .why { font-size: 13px; color: var(--ok-ink); }
+.pick .src { font-size: 13px; color: var(--muted); }
+
+/* Bosh sahifadagi kirish */
+.fic-entry { display: flex; align-items: center; gap: 16px; width: 100%; text-align: left; padding: 16px; border-radius: var(--radius); border: 0; background: linear-gradient(160deg, #3A281E, #1D1410); color: #F3E6D3; box-shadow: var(--sh-2); }
+.fic-entry b { font-family: var(--head); font-size: 17px; color: #fff; }
+.fic-entry span span { font-size: 13px; color: #D9C6AE; }
+.fic-entry > svg { color: #D9C6AE; flex-shrink: 0; }
+.mini-shelf { display: flex; align-items: flex-end; gap: 3px; padding: 0 6px 5px; border-bottom: 4px solid #8A6343; flex-shrink: 0; }
+.mini-shelf i { width: 9px; border-radius: 2px 2px 0 0; box-shadow: inset -2px 0 0 rgba(0, 0, 0, .2); }
+
+/* Kunlik maqsad */
+.goal { display: grid; grid-template-columns: auto 1fr auto; gap: 6px 14px; align-items: center; }
+.goal h2 { font-size: 17px; margin: 0; }
+.goal .sub { font-size: 13.5px; }
+.goal .ring { width: 62px; height: 62px; border-radius: 50%; background: conic-gradient(var(--p) var(--pct), #E3E9E6 0); display: flex; align-items: center; justify-content: center; }
+.goal .ring span { width: 48px; height: 48px; border-radius: 50%; background: var(--card); display: flex; align-items: center; justify-content: center; font-family: var(--head); font-weight: 800; font-size: 19px; }
+.goal .streak { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.goal .streak.on { color: #B4531A; }
+.goal [data-goal] { width: auto; padding: 0 12px; font-size: 13px; font-weight: 600; border: 1px solid var(--line); border-radius: 20px; height: 36px; color: var(--ink-2); }
+.goal .week { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 8px; }
+.goal .week span { display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: 11.5px; color: var(--muted); }
+.goal .week i { width: 26px; height: 26px; border-radius: 50%; background: #EEF2F0; border: 2px solid transparent; }
+.goal .week .part i { background: var(--p-tint); border-color: var(--p-line); }
+.goal .week .done i { background: var(--p); }
+.goal .week .now { color: var(--ink); font-weight: 700; }
+.goal .week .now i { border-color: var(--p); }
+
+/* ---------- Matnli kitob o'quvchisi ---------- */
+.treader { --tb: #FBFAF7; --tx: #1E2329; --tm: #6A6F75; --tl: #E6E2DA; --hl: #FFF1B8; --wash: rgba(30, 35, 41, .07);
+  position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; background: var(--tb); color: var(--tx); }
+.treader[data-theme="sepia"] { --tb: #F4ECD8; --tx: #3B2F22; --tm: #7A6A55; --tl: #E2D5B8; --hl: #EBD9A0; --wash: rgba(59, 47, 34, .08); }
+.treader[data-theme="dark"] { --tb: #15181C; --tx: #D9D6CF; --tm: #8C9198; --tl: #2A2F35; --hl: #4A4020; --wash: rgba(217, 214, 207, .09); }
+.treader .icon-btn { color: var(--tx); }
+.treader .icon-btn:hover { background: var(--wash); }
+.treader .icon-btn:disabled { opacity: .35; }
+.tr-top { display: flex; align-items: center; gap: 2px; padding: calc(6px + env(safe-area-inset-top)) 6px 6px; border-bottom: 1px solid var(--tl); }
+.tr-top .ttl { flex: 1; min-width: 0; padding: 0 4px; }
+.tr-top .ttl b { display: block; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tr-top .ttl span { font-size: 12px; color: var(--tm); }
+.tr-progress { height: 3px; background: var(--tl); }
+.tr-progress i { display: block; height: 100%; width: 0; background: var(--p); transition: width .2s; }
+.tr-body { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.tr-page { max-width: 38em; margin: 0 auto; padding: 28px 22px 40px; font-family: "Literata", Georgia, serif; font-size: var(--fs, 19px); line-height: 1.65; }
+.tr-page h2, .tr-page h3 { font-family: "Literata", Georgia, serif; font-weight: 600; line-height: 1.3; color: var(--tx); text-wrap: balance; }
+.tr-page h2 { font-size: 1.35em; margin: .4em 0 1em; }
+.tr-page h3 { font-size: 1.15em; margin: 1.6em 0 .8em; }
+.tr-page p { margin: 0 0 .85em; text-indent: 1.4em; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+.tr-page p.verse { white-space: pre-line; text-indent: 0; margin: 0 0 1.2em; padding-left: .4em; }
+.tr-page .hit, .tr-page .speaking { background: var(--hl); border-radius: 4px; box-shadow: 0 0 0 4px var(--hl); transition: background .4s; }
+.tr-page mark { background: var(--hl); color: inherit; }
+.tr-end { padding-top: 24px; }
+.tr-end .btn { max-width: 320px; margin: 0 auto; }
+.treader[data-theme="dark"] .btn.soft { background: #1F3A33; color: #BDE8DA; border-color: #2B5148; }
+.tr-bot { display: flex; justify-content: space-around; align-items: center; padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); border-top: 1px solid var(--tl); }
+.treader .reader-msg { color: var(--tm); height: 100%; }
+
+/* Pastdan chiquvchi oyna */
+.sheet-wrap { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; justify-content: flex-end; }
+.sheet-wrap[hidden] { display: none; }
+.scrim { position: absolute; inset: 0; background: rgba(10, 14, 18, .45); }
+.sheet { position: relative; max-height: 78vh; display: flex; flex-direction: column; gap: 14px; padding: 10px 18px calc(18px + env(safe-area-inset-bottom)); background: var(--tb); color: var(--tx); border-radius: 22px 22px 0 0; box-shadow: 0 -12px 40px -12px rgba(0, 0, 0, .35); animation: sheetIn .22s ease-out; }
+@keyframes sheetIn { from { transform: translateY(24px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .sheet { animation: none; } .tr-progress i { transition: none; } }
+.sheet .grab { width: 40px; height: 4px; border-radius: 2px; background: var(--tl); align-self: center; }
+.sheet h3 { font-size: 14px; font-weight: 600; color: var(--tm); margin: 4px 0 0; }
+.sheet .seg { background: var(--wash); }
+.sheet .seg button { color: var(--tm); }
+.sheet .seg button[aria-selected="true"] { background: var(--tb); color: var(--tx); }
+.sheet .btn.ghost { background: transparent; color: var(--tx); border-color: var(--tl); box-shadow: none; }
+.sheet .search.boxed { border: 1px solid var(--tl); box-shadow: none; background: transparent; }
+.sheet .search input { color: var(--tx); }
+.sheet-list { overflow-y: auto; display: flex; flex-direction: column; margin: 0 -8px; min-height: 0; }
+.sheet-list[hidden] { display: none; }
+.sheet-list > * { flex-shrink: 0; }
+.row-btn { display: flex; align-items: flex-start; gap: 12px; text-align: left; padding: 12px 8px; border: 0; border-radius: 10px; background: transparent; color: var(--tx); font-size: 15px; line-height: 1.4; min-height: 48px; }
+.row-btn:hover { background: var(--wash); }
+.row-btn .n { min-width: 26px; color: var(--tm); font-variant-numeric: tabular-nums; font-size: 13px; padding-top: 2px; }
+.row-btn[aria-current="true"] { color: var(--p); font-weight: 600; }
+.row-btn mark { background: var(--hl); color: inherit; border-radius: 2px; }
+.themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.themes button { height: 56px; border-radius: 14px; font-weight: 600; font-size: 14px; border: 2px solid transparent; }
+.themes .th-light { background: #FBFAF7; color: #1E2329; border-color: #E6E2DA; }
+.themes .th-sepia { background: #F4ECD8; color: #3B2F22; border-color: #E2D5B8; }
+.themes .th-dark { background: #15181C; color: #D9D6CF; border-color: #2A2F35; }
+.themes button[aria-pressed="true"] { border-color: var(--p); box-shadow: 0 0 0 2px var(--p); }
+
+@media (min-width: 900px) {
+  .room { margin: 0; border-radius: 24px; height: 420px; }
+  .treader { left: 0; }
+  .sheet { max-width: 560px; width: 100%; margin: 0 auto; border-radius: 22px 22px 0 0; }
+}

@@ -3,6 +3,18 @@ const s = (d, size = 24, extra = '') =>
   `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ${extra}>${d}</svg>`;
 
 export const I = {
+  feather: (z) => s('<path d="M20 4c-7 0-12 5-12 12v4"/><path d="M8 16c4 0 8-2 10-6M4 20l4-4"/>', z),
+  moon: (z) => s('<path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/>', z),
+  textSize: (z) => s('<path d="M4 18 8.5 6l4.5 12M5.7 14h5.6M15 18l2.8-7.5 2.7 7.5M15.9 16h3.8"/>', z),
+  bookmark: (z) => s('<path d="M6 3.5h12V21l-6-4-6 4z"/>', z),
+  bookmarkOn: (z) => s('<path d="M6 3.5h12V21l-6-4-6 4z" fill="currentColor"/>', z),
+  listIc: (z) => s('<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>', z),
+  speaker: (z) => s('<path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>', z),
+  stop: (z) => s('<rect x="6" y="6" width="12" height="12" rx="2"/>', z),
+  flame: (z) => s('<path d="M12 21a7 7 0 0 0 7-7c0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-2 2-5 5-5 8a7 7 0 0 0 7 7z"/>', z),
+  trophy: (z) => s('<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 6h3a3 3 0 0 1-3 4M7 6H4a3 3 0 0 0 3 4"/>', z),
+  spark: (z) => s('<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>', z),
+  note: (z) => s('<path d="M5 3.5h10l4 4V20.5H5z"/><path d="M9 11h6M9 15h6"/>', z),
   info: (z) => s('<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>', z),
   phone: (z) => s('<path d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5L16 14l4 1.5V19a1.5 1.5 0 0 1-1.5 1.5A15.5 15.5 0 0 1 3.5 5.5 1.5 1.5 0 0 1 5 4z"/>', z),
   home: (z) => s('<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>', z),

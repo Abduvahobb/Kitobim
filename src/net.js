@@ -243,3 +243,18 @@ export async function getJson(url) {
   if (!r.ok) throw new Error(url + ' ' + r.status);
   return r.json();
 }
+
+// Matnli fayl olish (badiiy kitoblar). Android'da telefonning o'z vositasi bilan —
+// shunda CORS ruxsati bermaydigan saytlardan ham (masalan, Project Gutenberg) olinadi.
+export async function getText(url, onProgress) {
+  if (isNative() && isRemote(url)) {
+    const path = 'cache/matn.txt';
+    await nativeDelete(path);
+    await nativeDownload(url, path, onProgress);
+    const txt = new TextDecoder('utf-8').decode(await nativeRead(path));
+    await nativeDelete(path);
+    return txt;
+  }
+  const buf = await fetchBytes(url, onProgress);
+  return new TextDecoder('utf-8').decode(buf);
+}
