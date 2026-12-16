@@ -12,6 +12,8 @@ import { scrAuthor } from './panel.js';
 import { EXTRA } from './i18n-extra.js';
 import { scrFiction, openText, disposeText, leaveFiction, fictionLib, fictionBook } from './fiction-ui.js';
 import { today } from './store.js';
+import { pushScore, topScores, myUid } from './leader.js';
+import { AI_ENDPOINT } from './config.js';
 
 // Yangi bo'limlar matnlari asosiy lug'atga qo'shiladi
 for (const l of Object.keys(EXTRA)) Object.assign(STRINGS[l] || (STRINGS[l] = {}), EXTRA[l]);
@@ -531,17 +533,94 @@ function scrLibrary() {
 
 function scrTests(g) {
   const s = t();
-  g = g || store.user.grade || 5;
-  const list = tests.tests.filter((x) => x.grade === g);
+  const dtm = g === 'dtm';
+  g = dtm ? 0 : (+g || store.user.grade || 5);
+  const list = tests.tests.filter((x) => dtm ? x.dtm : x.grade === g && !x.dtm);
   const done = new Set(store.certs.map((c) => c.test));
   app.innerHTML = `<main class="screen">
-    <div class="page-head"><h1>${s.tests}</h1><p class="sub">${s.testsIntro}</p></div>
-    ${gradeGrid(g, (n) => '#/tests/' + n)}
+    <div class="page-head"><h1>${s.tests}</h1><p class="sub">${dtm ? esc(s.dtmSub) : s.testsIntro}</p></div>
+    <div class="seg" role="tablist">
+      <button role="tab" data-go="#/tests" aria-selected="${!dtm}">${esc(s.schoolTestsTab)}</button>
+      <button role="tab" data-go="#/dtm" aria-selected="${dtm}">${esc(s.dtmTitle)}</button></div>
+    <div class="duo">
+      <button class="tool" data-go="#/reyting"><span class="ico" style="background:#FFF3CF;color:#9A6B00">${I.trophy(22)}</span>
+        <span class="col" style="gap:2px;min-width:0"><b>${esc(s.leaderTitle)}</b><span>${esc(s.pointsN(store.points))}</span></span></button>
+      <button class="tool" data-go="#/ustoz"><span class="ico" style="background:#EDE7FB;color:#5B3FB0">${I.spark(22)}</span>
+        <span class="col" style="gap:2px;min-width:0"><b>${esc(s.aiTitle)}</b><span>${esc(s.aiSub)}</span></span></button>
+    </div>
+    ${dtm ? '' : gradeGrid(g, (n) => '#/tests/' + n)}
     ${L() !== 'uz' ? `<p class="sub" style="font-size:13px">${s.testsLangNote}</p>` : ''}
     <div class="list cols">${list.map((x) => `<button class="item" data-go="#/test/${x.id}">
       ${subjBadge(subjects.get(x.subject) || { id: x.subject, color: '#0F7A64' })}
       <span class="grow col" style="gap:3px"><span class="t">${esc(pick(x.title, L()))}</span><span class="meta"><span>${x.questions.length} ${s.questions}</span>${done.has(x.id) ? `<span class="ok">${I.check(14)}${s.certificate.charAt(0) + s.certificate.slice(1).toLowerCase()}</span>` : ''}</span></span>${I.chevron(20)}</button>`).join('') || `<div class="card empty">${s.soon}</div>`}</div>
   </main>${nav('tests')}`;
+}
+
+// ---------- Reyting ----------
+let leaderGrade = 0;
+async function scrLeader() {
+  const s = t();
+  const me = store.user;
+  app.innerHTML = `<main class="screen">
+    ${backBar(s.leaderTitle, s.leaderSub)}
+    <div class="card row" style="gap:12px"><span class="ico" style="background:#FFF3CF;color:#9A6B00">${I.trophy(22)}</span>
+      <span class="grow col" style="gap:0"><b style="font-size:20px;font-family:var(--head)">${esc(s.pointsN(store.points))}</b><span class="sub" style="font-size:13px">${esc(me.name)} · ${me.grade}-${s.grade}</span></span></div>
+    <div class="seg" role="tablist"><button role="tab" data-lg="0" aria-selected="${!leaderGrade}">${esc(s.all)}</button>
+      <button role="tab" data-lg="${me.grade}" aria-selected="${!!leaderGrade}">${me.grade}-${s.grade}</button></div>
+    <ol class="board" id="board"><li class="reader-msg"><div class="spin"></div></li></ol>
+  </main>${nav('tests')}`;
+  app.querySelectorAll('[data-lg]').forEach((b) => b.onclick = () => { leaderGrade = +b.dataset.lg; scrLeader(); });
+  const box = app.querySelector('#board');
+  if (store.points) await pushScore(me, store.points);
+  try {
+    const rows = (await topScores()).filter((r) => !leaderGrade || r.grade === leaderGrade).slice(0, 50);
+    if (!box.isConnected) return;
+    const uid = myUid();
+    box.innerHTML = rows.length ? rows.map((r, i) => `<li class="${r.uid === uid ? 'me' : ''}"><span class="pl">${i + 1}</span>
+      <span class="grow col" style="gap:0;min-width:0"><b>${esc(r.name)}${r.uid === uid ? ` <small>(${esc(s.you)})</small>` : ''}</b><span>${r.grade ? r.grade + '-' + s.grade : ''}</span></span>
+      <span class="pts">${esc(s.pointsN(r.points))}</span></li>`).join('') : `<li class="card empty">${esc(s.leaderEmpty)}</li>`;
+  } catch (e) {
+    if (box.isConnected) box.innerHTML = `<li class="card empty">${esc(s.leaderOff)}</li>`;
+  }
+}
+
+// ---------- AI ustoz ----------
+const chat = [];
+function scrTutor() {
+  const s = t();
+  const on = !!AI_ENDPOINT;
+  const bubbles = () => [{ role: 'assistant', content: s.aiHello }].concat(chat).map((m) =>
+    `<div class="msg ${m.role === 'user' ? 'me' : ''}">${esc(m.content)}</div>`).join('');
+  app.innerHTML = `<main class="screen no-nav tutor">
+    ${backBar(s.aiTitle, s.aiSub)}
+    ${on ? `<div class="chat" id="chat" aria-live="polite">${bubbles()}</div>
+    <form class="ask" id="ask"><label class="sr" for="aq">${esc(s.aiPh)}</label>
+      <textarea id="aq" class="input" rows="1" maxlength="600" placeholder="${esc(s.aiPh)}"></textarea>
+      <button class="btn" type="submit" style="width:auto">${esc(s.aiSend)}</button></form>`
+    : `<div class="card empty">${esc(s.aiOff)}</div>`}
+  </main>`;
+  if (!on) return;
+  const box = app.querySelector('#chat'), form = app.querySelector('#ask'), q = app.querySelector('#aq');
+  box.scrollTop = box.scrollHeight;
+  form.onsubmit = async (e) => {
+    e.preventDefault();
+    const text = q.value.trim();
+    if (!text) return;
+    chat.push({ role: 'user', content: text });
+    q.value = '';
+    box.innerHTML = bubbles() + '<div class="msg typing"><div class="spin" style="width:20px;height:20px;border-width:3px"></div></div>';
+    box.scrollTop = box.scrollHeight;
+    form.querySelector('button').disabled = true;
+    try {
+      const r = await fetch(AI_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: chat.slice(-8), grade: store.user.grade }) });
+      const d = await r.json();
+      if (!r.ok || !d.text) throw new Error(d.error || r.status);
+      chat.push({ role: 'assistant', content: d.text });
+    } catch (err) { chat.pop(); q.value = text; toast(s.aiErr); }
+    if (!box.isConnected) return;
+    box.innerHTML = bubbles(); box.scrollTop = box.scrollHeight;
+    form.querySelector('button').disabled = false;
+  };
 }
 
 let run = null; // joriy test holati
@@ -564,7 +643,7 @@ function scrTest(id) {
     const pct = Math.round((run.right / tt.questions.length) * 100);
     const pass = pct >= (tests.passPercent || 70);
     app.innerHTML = `<main class="screen no-nav" style="text-align:center">
-      <div class="row"><button class="icon-btn" data-go="#/tests/${tt.grade}" aria-label="${s.back}">${I.close()}</button></div>
+      <div class="row"> <button class="icon-btn" data-go="${tt.dtm ? '#/dtm' : '#/tests/' + tt.grade}" aria-label="${s.back}">${I.close()}</button></div>
       <div class="score ${pass ? '' : 'low'}" style="--pct:${pct}%">${run.right}/${tt.questions.length}</div>
       <h1>${pass ? s.congrats : s.result + ': ' + pct + '%'}</h1>
       <p class="sub" style="font-size:15px">${pass ? s.passed : s.failed}</p>
@@ -606,6 +685,8 @@ function scrTest(id) {
     if (run.picked === null) return;
     if (last) {
       run.done = true;
+      // Reyting: har bir test uchun eng yaxshi natija hisoblanadi
+      if (store.setBest(tt.id, run.right)) pushScore(store.user, store.points);
       const pct = Math.round((run.right / tt.questions.length) * 100);
       if (pct >= (tests.passPercent || 70)) {
         const d = new Date();
@@ -709,7 +790,10 @@ function render() {
     case 'badiiy': return scrFiction(fctx);
     case 'oqi': app.innerHTML = ''; return openText(fctx, a);
     case 'library': return scrLibrary();
-    case 'tests': return scrTests(a ? +a : 0);
+    case 'tests': return scrTests(a);
+    case 'dtm': return scrTests('dtm');
+    case 'reyting': return scrLeader();
+    case 'ustoz': return scrTutor();
     case 'test': return scrTest(a);
     case 'cert': return scrCert(a);
     case 'profile': return scrProfile();

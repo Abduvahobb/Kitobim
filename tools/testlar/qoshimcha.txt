@@ -1,0 +1,153 @@
+# Oldin testi bo'lmagan fanlar uchun qo'shimcha testlar
+
+@ informatika-7 | 7 | informatika | Kompyuter va axborot
+? Axborot miqdorining eng kichik o'lchov birligi qaysi?
++ bit
+- bayt
+- kilobayt
+- gerts
+= Bit — 0 yoki 1 qiymat oladigan eng kichik birlik.
+? 1 bayt necha bitga teng?
+- 4
++ 8
+- 10
+- 16
+= 1 bayt = 8 bit.
+? Qaysi qurilma ma'lumot kiritish qurilmasi?
+- monitor
+- printer
++ klaviatura
+- karnay
+= Klaviatura orqali kompyuterga ma'lumot kiritiladi.
+? Kompyuterning "miyasi" deb qaysi qism ataladi?
+- qattiq disk
++ markaziy protsessor
+- operativ xotira
+- videokarta
+= Protsessor barcha hisoblash va boshqaruv amallarini bajaradi.
+? Kompyuter o'chirilganda qaysi xotiradagi ma'lumot o'chib ketadi?
++ operativ xotira (RAM)
+- qattiq disk
+- fleshka
+- SSD
+= RAM tok uzilganda ma'lumotni saqlamaydi.
+? 1 kilobayt necha baytga teng (informatikada qabul qilingan)?
+- 100
+- 1000
++ 1024
+- 2048
+= 1 KB = 2¹⁰ = 1024 bayt.
+
+@ informatika-8 | 8 | informatika | Sanoq sistemalari va algoritmlar
+? O'nlik sanoq sistemasidagi 5 soni ikkilik sistemada qanday yoziladi?
+- 110
++ 101
+- 111
+- 100
+= 5 = 4 + 1 = 1·2² + 0·2¹ + 1·2⁰ = 101₂.
+? Ikkilik sistemadagi 1010 soni o'nlikda nechaga teng?
+- 8
++ 10
+- 12
+- 5
+= 8 + 2 = 10.
+? Algoritmning qaysi turida amallar ketma-ket, bittadan bajariladi?
++ chiziqli
+- tarmoqlanuvchi
+- takrorlanuvchi
+- aralash
+= Chiziqli algoritmda buyruqlar navbat bilan bir marta bajariladi.
+? Blok-sxemada shart qaysi shakl bilan tasvirlanadi?
+- to'rtburchak
+- oval
++ romb
+- parallelogramm
+= Romb — shart tekshirish bloki.
+? Takrorlanuvchi algoritmga misol qaysi?
+- choy damlash bosqichlari
++ "10 marta o'tirib-tur"
+- "agar yomg'ir yog'sa, soyabon ol"
+- ism yozish
+= Bir xil amal bir necha marta takrorlanadi.
+? 16 lik sanoq sistemasida "A" raqami o'nlikda nechaga teng?
+- 1
+- 11
++ 10
+- 16
+= O'n oltilik sistemada A = 10, B = 11, ..., F = 15.
+
+@ jahon-tarixi-7 | 7 | jahon-tarixi | O'rta asrlar
+? Rim imperiyasi ikkiga bo'linib, sharqiy qismi qanday nom oldi?
+- Muqaddas Rim imperiyasi
++ Vizantiya
+- Frank davlati
+- Usmonlilar imperiyasi
+= 395-yilda imperiya bo'lindi; Sharqiy Rim imperiyasi — Vizantiya.
+? G'arbiy Rim imperiyasi qachon qulagan?
+- 395-yil
++ 476-yil
+- 1453-yil
+- 800-yil
+= 476-yil o'rta asrlarning boshlanishi deb hisoblanadi.
+? Buyuk Karl qaysi davlat hukmdori bo'lgan?
++ Franklar davlati
+- Vizantiya
+- Angliya
+- Ispaniya
+= 800-yilda imperator deb e'lon qilingan.
+? Konstantinopolni 1453-yilda kim zabt etgan?
+- Salohiddin
+- Chingizxon
++ Usmonli sulton Mehmed II
+- Amir Temur
+= Mehmed II Fotih shaharni egallab, Vizantiyaga barham berdi.
+? Kitob bosish dastgohini Yevropada kim ixtiro qilgan?
+- Leonardo da Vinchi
++ Iogann Gutenberg
+- Kolumb
+- Galiley
+= XV asr o'rtalarida Gutenberg harf terish usulini yaratgan.
+? Amerikani 1492-yilda kim kashf qilgan?
+- Vasko da Gama
+- Magellan
++ Xristofor Kolumb
+- Amerigo Vespuchchi
+= Kolumb Ispaniya qiroli xizmatida g'arbga suzib Amerikaga yetgan.
+
+@ jahon-tarixi-9 | 9 | jahon-tarixi | Yangi davr (XIX–XX asr boshi)
+? Fransuz inqilobi qaysi yilda boshlangan?
+- 1776-yil
++ 1789-yil
+- 1812-yil
+- 1848-yil
+= 1789-yil 14-iyulda Bastiliya qamoqxonasi egallangan.
+? AQSH Mustaqillik deklaratsiyasi qachon qabul qilingan?
++ 1776-yil
+- 1789-yil
+- 1861-yil
+- 1812-yil
+= 1776-yil 4-iyulda qabul qilingan.
+? Bug' mashinasini takomillashtirib, sanoat inqilobiga hissa qo'shgan ixtirochi kim?
+- Edison
++ Jeyms Uatt
+- Faradey
+- Nyuton
+= Uatt bug' mashinasini XVIII asr oxirida takomillashtirgan.
+? Birinchi jahon urushi qaysi yillarda bo'lgan?
+- 1905–1907
++ 1914–1918
+- 1939–1945
+- 1870–1871
+= Urush 1914-yil iyulda boshlanib, 1918-yil noyabrda tugagan.
+? Napoleon Bonapart qaysi jangda uzil-kesil mag'lub bo'lgan?
+- Austerlis
+- Borodino
++ Vaterloo
+- Leyptsig
+= 1815-yil Vaterloo jangi.
+? AQSHda qullikni bekor qilgan prezident kim?
+- Jorj Vashington
++ Avraam Linkoln
+- Tomas Jefferson
+- Franklin Ruzvelt
+= Linkoln davrida qullik bekor qilindi (1863-yil Ozodlik e'lonnomasi, 1865-yil 13-tuzatish).

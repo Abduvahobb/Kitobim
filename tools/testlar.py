@@ -33,7 +33,8 @@ def parse(path):
         tag, body = line[0], line[2:].strip()
         if tag == '@':
             tid, grade, subj, topic = [x.strip() for x in body.split('|')]
-            cur = {'id': tid, 'grade': int(grade), 'subj': subj, 'topic': topic, 'questions': []}
+            # "dtm" — abituriyentlar uchun (DTM bo'limi), sinfga bog'lanmagan
+            cur = {'id': tid, 'grade': 0 if grade == 'dtm' else int(grade), 'subj': subj, 'topic': topic, 'questions': []}
             tests.append(cur)
         elif tag == '?':
             q = {'q': body, 'options': [], 'answer': None, 'why': ''}
@@ -69,6 +70,13 @@ def main():
                 q['options'] = [fix(o) for o in q['options']]
                 q['why'] = fix(q['why'])
             uz, ru, enn = subject_names(t['subj'])
+            if t['grade'] == 0:
+                out.append({
+                    'id': t['id'], 'grade': 0, 'dtm': True, 'subject': t['subj'],
+                    'title': {'uz': f"{uz}: {uzq(t['topic'])}", 'ru': f"{ru} (ДТМ)", 'en': f"{enn} (DTM)"},
+                    'questions': [{k: q[k] for k in ('q', 'options', 'answer', 'why')} for q in t['questions']]
+                })
+                continue
             out.append({
                 'id': t['id'], 'grade': t['grade'], 'subject': f"{t['grade']}-{t['subj']}",
                 'title': {'uz': f"{uz}, {t['grade']}-sinf: {uzq(t['topic'])}",

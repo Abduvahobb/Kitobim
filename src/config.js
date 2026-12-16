@@ -28,3 +28,7 @@ export const AUTHOR_EMAIL = 'muallif@kitobim.uz';
 // Shu ismlardan biri yozilsa, muallif paroli so'raladi
 export const AUTHOR_NAMES = ['abduvahob vahobjonov', 'vahobjonov abduvahob', 'абдувахоб вахобжонов', 'вахобжонов абдувахоб'];
 
+
+// AI ustoz: savollarni qabul qilib, Claude API'ga yuboradigan server manzili (tools/ai-ustoz-worker.js).
+// Bo'sh bo'lsa, AI ustoz bo'limi "hozircha ulanmagan" deb ko'rsatiladi. API kaliti ilovaga HECH QACHON yozilmaydi.
+export const AI_ENDPOINT = '';

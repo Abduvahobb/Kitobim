@@ -1,0 +1,622 @@
+# DTM (abituriyentlar) uchun testlar. Sinf o'rniga "dtm" yoziladi.
+# Har bir savolda 4 ta variant, bittasi to'g'ri (+), izoh (=) majburiy.
+
+@ dtm-matematika-1 | dtm | matematika | Algebra va tenglamalar
+? x² − 5x + 6 = 0 tenglamaning ildizlari yig'indisini toping.
+- 6
++ 5
+- −5
+- 1
+= Viyet teoremasi: x₁ + x₂ = −b/a = 5.
+? 2^(x+1) = 32 bo'lsa, x nechaga teng?
+- 5
+- 3
++ 4
+- 6
+= 32 = 2⁵, demak x + 1 = 5, x = 4.
+? |x − 3| < 2 tengsizlikning butun yechimlari nechta?
+- 5
++ 3
+- 4
+- 2
+= 1 < x < 5, butun yechimlar: 2, 3, 4.
+? log₂ 8 + log₃ 9 ni hisoblang.
++ 5
+- 6
+- 17
+- 4
+= log₂ 8 = 3, log₃ 9 = 2, yig'indi 5.
+? Arifmetik progressiyada a₁ = 3, d = 4. a₁₀ ni toping.
+- 40
+- 43
++ 39
+- 36
+= aₙ = a₁ + (n − 1)d = 3 + 9·4 = 39.
+? Geometrik progressiyada b₁ = 2, q = 3. b₄ ni toping.
+- 18
++ 54
+- 162
+- 24
+= b₄ = b₁·q³ = 2·27 = 54.
+? 15 ning 40 foizini toping.
+- 4
+- 8
++ 6
+- 5
+= 15 · 0,4 = 6.
+? (a + b)² ifodaning yoyilmasi qaysi?
+- a² + b²
+- a² − 2ab + b²
+- a² + ab + b²
++ a² + 2ab + b²
+= Yig'indining kvadrati formulasi.
+? y = 2x − 4 funksiya grafigi Ox o'qini qaysi nuqtada kesadi?
++ (2; 0)
+- (0; −4)
+- (−2; 0)
+- (4; 0)
+= y = 0 bo'lganda 2x − 4 = 0, x = 2.
+? √50 · √2 ni hisoblang.
+- 25
+- 100
++ 10
+- 5√2
+= √(50·2) = √100 = 10.
+
+@ dtm-matematika-2 | dtm | matematika | Geometriya
+? Uchburchak ichki burchaklari yig'indisi necha gradus?
+- 360°
++ 180°
+- 90°
+- 270°
+= Har qanday uchburchakda burchaklar yig'indisi 180°.
+? Katetlari 6 va 8 bo'lgan to'g'ri burchakli uchburchak gipotenuzasini toping.
+- 14
+- 12
++ 10
+- 9
+= Pifagor teoremasi: √(36 + 64) = 10.
+? Radiusi 5 bo'lgan doiraning yuzi nechaga teng?
++ 25π
+- 10π
+- 5π
+- 50π
+= S = πr² = 25π.
+? Muntazam oltiburchakning bitta ichki burchagi necha gradus?
+- 108°
+- 135°
++ 120°
+- 150°
+= (n − 2)·180° / n = 4·180° / 6 = 120°.
+? Tomoni 4 bo'lgan kubning hajmi nechaga teng?
+- 16
+- 48
++ 64
+- 96
+= V = a³ = 64.
+? Asoslari 6 va 10, balandligi 4 bo'lgan trapetsiya yuzi qancha?
+- 60
++ 32
+- 40
+- 24
+= S = (a + b)/2 · h = 8 · 4 = 32.
+? Parallelogrammning qarama-qarshi burchaklari qanday bo'ladi?
+- yig'indisi 90°
++ teng
+- yig'indisi 360°
+- doim to'g'ri
+= Parallelogrammda qarama-qarshi burchaklar teng, qo'shni burchaklar yig'indisi 180°.
+? Aylananing uzunligi formulasi qaysi?
+- πr²
+- 2r
++ 2πr
+- πd²
+= C = 2πr (yoki πd).
+? Romb diagonallari 6 va 8 ga teng. Uning yuzi qancha?
++ 24
+- 48
+- 14
+- 12
+= S = d₁·d₂ / 2 = 24.
+? Teng tomonli uchburchakning tashqi burchagi necha gradus?
+- 60°
+- 90°
+- 180°
++ 120°
+= Tashqi burchak = 180° − 60° = 120°.
+
+@ dtm-ona-tili | dtm | ona-tili | Fonetika, leksika, sintaksis
+? O'zbek tilida nechta unli tovush bor?
+- 5
++ 6
+- 7
+- 8
+= a, o, u, o', i, e — 6 ta unli.
+? Qaysi so'z sinonimlar qatorini to'g'ri davom ettiradi: "chiroyli, go'zal, ..."?
+- xunuk
++ ko'rkam
+- katta
+- tez
+= Ko'rkam — chiroyli, go'zal so'zlari bilan ma'nodosh.
+? "Kitobni o'qidim" gapida "kitobni" qanday bo'lak?
+- ega
+- kesim
++ to'ldiruvchi
+- hol
+= Nimani o'qidim? — kitobni (vositasiz to'ldiruvchi).
+? Qaysi qo'shimcha so'z yasovchi?
+- -ni
+- -ning
++ -chi (ishchi)
+- -da
+= -chi kasb-hunar egasini bildiruvchi ot yasaydi; qolganlari kelishik qo'shimchalari.
+? Antonimlar juftligini toping.
+- katta — ulkan
++ issiq — sovuq
+- yurmoq — bormoq
+- oq — oppoq
+= Antonimlar — qarama-qarshi ma'noli so'zlar.
+? O'zbek tilida nechta kelishik bor?
+- 4
+- 5
++ 6
+- 7
+= Bosh, qaratqich, tushum, jo'nalish, o'rin-payt, chiqish kelishiklari.
+? Qaysi so'z ravish?
+- qizil
++ tez-tez
+- kitob
+- o'qidi
+= Tez-tez — harakat belgisini bildiruvchi ravish.
+? Undalma gapda qanday ajratiladi?
++ vergul bilan
+- ikki nuqta bilan
+- qavs bilan
+- nuqtali vergul bilan
+= Undalma gapdan vergul (yoki undov belgisi) bilan ajratiladi.
+? Qo'shma gap qaysi?
+- Bahor keldi.
+- Qushlar sayradi.
++ Bahor keldi, qushlar sayradi.
+- Bahorda qushlar sayraydi.
+= Ikki va undan ortiq sodda gapdan tuzilgan gap qo'shma gap.
+? "Ko'z" so'zining ko'chma ma'nosi qaysi birikmada?
+- ko'zi og'riydi
++ buloqning ko'zi
+- ko'zini yumdi
+- ko'zoynak taqdi
+= "Buloqning ko'zi" — o'xshatish asosida ko'chgan ma'no.
+
+@ dtm-adabiyot | dtm | adabiyot | O'zbek mumtoz va yangi adabiyoti
+? "Xamsa" asarini turkiy tilda birinchi bo'lib to'liq yaratgan shoir kim?
+- Lutfiy
++ Alisher Navoiy
+- Bobur
+- Ogahiy
+= Navoiy "Xamsa"si (1483–1485) turkiy tildagi birinchi to'liq xamsa.
+? "Boburnoma" qaysi janrda yozilgan?
+- doston
+- roman
++ memuar (esdalik)
+- g'azal
+= Bobur o'z hayoti va davri voqealarini esdalik tarzida yozgan.
+? "O'tkan kunlar" romanining muallifi kim?
+- Cho'lpon
+- Oybek
++ Abdulla Qodiriy
+- G'afur G'ulom
+= Roman 1922–1925 yillarda yozilgan, o'zbek adabiyotidagi birinchi roman.
+? "Kecha va kunduz" romani muallifi kim?
++ Abdulhamid Cho'lpon
+- Abdulla Qodiriy
+- Fitrat
+- Hamza
+= Cho'lponning "Kecha va kunduz" romani 1936 yilda nashr etilgan.
+? Navoiy "Xamsa"siga kirmaydigan doston qaysi?
+- Farhod va Shirin
+- Layli va Majnun
++ Lison ut-tayr
+- Sab'ai sayyor
+= "Lison ut-tayr" Xamsadan tashqari alohida yozilgan doston.
+? G'azalning birinchi bayti nima deb ataladi?
+- maqta'
++ matla'
+- radif
+- qofiya
+= Birinchi bayt — matla', oxirgi bayt — maqta'.
+? "Mehrobdan chayon" romani muallifi kim?
+- Oybek
++ Abdulla Qodiriy
+- Cho'lpon
+- Abdulla Qahhor
+= Qodiriyning ikkinchi romani (1928).
+? Muqimiy qaysi asrda yashagan?
+- XV asr
+- XVII asr
++ XIX asr
+- XX asr o'rtasi
+= Muhammad Aminxo'ja Muqimiy (1850–1903).
+? Barmoq vaznida hisoblanadigan narsa nima?
++ bo'g'inlar soni
+- cho'ziq va qisqa hijolar
+- urg'ulilar soni
+- so'zlar soni
+= Barmoq vaznida misradagi bo'g'inlar soni teng bo'ladi.
+? "Hamlet" tragediyasi muallifi kim?
+- Gyote
+- Servantes
+- Dante
++ Shekspir
+= Uilyam Shekspir, ingliz dramaturgi.
+
+@ dtm-tarix | dtm | ozbekiston-tarixi | Qadimgi davrdan mustaqillikkacha
+? Amir Temur qaysi yilda tug'ilgan?
+- 1336-yil 8-aprelda (Samarqandda)
++ 1336-yil 9-aprelda (Xo'ja Ilg'or qishlog'ida)
+- 1370-yil
+- 1405-yil
+= Amir Temur 1336-yil 9-aprelda Kesh yaqinidagi Xo'ja Ilg'or qishlog'ida tug'ilgan.
+? O'zbekiston mustaqilligi qachon e'lon qilingan?
+- 1990-yil 20-iyun
++ 1991-yil 31-avgust
+- 1991-yil 8-dekabr
+- 1992-yil 8-dekabr
+= 1991-yil 31-avgustda Oliy Kengash mustaqillikni e'lon qildi; 1-sentabr — Mustaqillik kuni.
+? O'zbekiston Respublikasi Konstitutsiyasi birinchi marta qachon qabul qilingan?
+- 1991-yil 1-sentabr
+- 1993-yil 8-dekabr
++ 1992-yil 8-dekabr
+- 1995-yil 26-mart
+= 1992-yil 8-dekabrda qabul qilingan; 2023-yil 30-aprel referendumida yangi tahriri qabul qilindi.
+? Ulug'bek rasadxonasi qaysi shaharda qurilgan?
++ Samarqand
+- Buxoro
+- Xiva
+- Shahrisabz
+= XV asrning 20-yillarida Samarqandda qurilgan.
+? Buyuk ipak yo'li qaysi mamlakatdan boshlangan?
+- Hindiston
+- Eron
++ Xitoy
+- Vizantiya
+= Yo'l Xitoydan O'rta Osiyo orqali O'rta yer dengizigacha borgan.
+? Temuriylar sulolasining so'nggi hukmdori, Hindistonda Boburiylar davlatiga asos solgan kim?
+- Husayn Boyqaro
++ Zahiriddin Muhammad Bobur
+- Shohruh
+- Abdullaxon II
+= Bobur 1526-yil Panipat jangidan so'ng Hindistonda davlat tuzgan.
+? Ibn Sinoning tibbiyotga oid mashhur asari qaysi?
+- "Qonuni Mas'udiy"
++ "Tib qonunlari"
+- "Hindiston"
+- "Algebra"
+= "Al-Qonun fit-tib" (Tib qonunlari) — besh kitobli tibbiy qomus.
+? "Algoritm" so'zi qaysi olim nomidan kelib chiqqan?
+- Beruniy
+- Farobiy
++ Al-Xorazmiy
+- Ulug'bek
+= Muhammad ibn Muso al-Xorazmiy nomining lotincha shakli "Algoritmi".
+? Xiva xonligi qaysi xonlikdan keyin shu nom bilan atala boshlagan?
+- Qo'qon
++ Xorazm (Urganch markazli)
+- Buxoro
+- Oltin O'rda
+= Poytaxt XVII asrda Urganchdan Xivaga ko'chgach, Xiva xonligi deb atala boshladi.
+? Spitamen qaysi bosqinchiga qarshi kurashgan?
++ Aleksandr Makedonskiy
+- Chingizxon
+- Qutayba ibn Muslim
+- Kir II
+= Mil. av. 329–327-yillarda Spitamen Makedoniyalik Aleksandrga qarshi kurashgan.
+
+@ dtm-biologiya | dtm | biologiya | Hujayra va genetika
+? Hujayraning "energiya stansiyasi" deb qaysi organoid ataladi?
+- ribosoma
++ mitoxondriya
+- Golji apparati
+- lizosoma
+= Mitoxondriyada ATF sintezlanadi.
+? Fotosintez qaysi organoidda boradi?
+- yadro
+- vakuola
++ xloroplast
+- ribosoma
+= Xloroplastdagi xlorofill yorug'lik energiyasini yutadi.
+? Odamning somatik hujayrasida nechta xromosoma bor?
+- 23
++ 46
+- 44
+- 48
+= 23 juft, ya'ni 46 ta xromosoma.
+? Oqsil sintezi qaysi organoidda boradi?
++ ribosoma
+- mitoxondriya
+- lizosoma
+- sentriola
+= Ribosomalar mRNK asosida oqsil sintezlaydi.
+? DNKda adeninga qaysi nukleotid komplementar?
+- guanin
+- sitozin
++ timin
+- urasil
+= A — T, G — S; RNKda timin o'rniga urasil bo'ladi.
+? Qonning qaysi hujayralari kislorod tashiydi?
+- leykotsitlar
++ eritrotsitlar
+- trombotsitlar
+- limfotsitlar
+= Eritrotsitlardagi gemoglobin kislorodni biriktiradi.
+? Aa × Aa chatishtirishda fenotip bo'yicha ajralish qanday bo'ladi (to'liq dominantlikda)?
+- 1 : 1
+- 1 : 2 : 1
++ 3 : 1
+- 9 : 3 : 3 : 1
+= Mendelning ikkinchi qonuni: fenotip bo'yicha 3 : 1.
+? Insulin gormoni qaysi bez tomonidan ishlab chiqariladi?
+- qalqonsimon bez
++ oshqozon osti bezi
+- buyrak usti bezi
+- gipofiz
+= Langergans orolchalarining beta-hujayralari insulin ishlab chiqaradi.
+? Yurak nechta kameradan iborat (odamda)?
+- 2
+- 3
++ 4
+- 5
+= Ikki bo'lmacha va ikki qorincha.
+? Meyoz natijasida nechta hujayra hosil bo'ladi?
+- 2 ta diploid
++ 4 ta gaploid
+- 4 ta diploid
+- 2 ta gaploid
+= Meyozda bir hujayradan xromosomalar soni ikki marta kam bo'lgan 4 ta hujayra hosil bo'ladi.
+
+@ dtm-kimyo | dtm | kimyo | Umumiy kimyo
+? Suvning kimyoviy formulasi qaysi?
++ H₂O
+- H₂O₂
+- HO
+- H₃O
+= Ikki vodorod va bir kislorod atomi.
+? Davriy jadvalda natriyning belgisi qaysi?
+- N
+- Ni
++ Na
+- Nt
+= Natrium (lotincha) — Na.
+? Kislorodning tartib raqami nechchi?
+- 6
+- 7
++ 8
+- 16
+= O — 8-element, nisbiy atom massasi 16.
+? pH = 7 bo'lgan eritma qanday muhitga ega?
+- kislotali
++ neytral
+- ishqoriy
+- kuchli kislotali
+= pH 7 — neytral, 7 dan kichik — kislotali, katta — ishqoriy.
+? NaCl qanday kimyoviy bog'lanishga ega?
+- kovalent qutbsiz
+- metall
++ ion
+- vodorod
+= Faol metall va faol metallmas orasida ion bog' hosil bo'ladi.
+? 1 mol moddada nechta zarracha bor?
+- 6,02·10²²
++ 6,02·10²³
+- 3,01·10²³
+- 22,4
+= Avogadro soni Nₐ = 6,02·10²³ mol⁻¹.
+? Normal sharoitda 1 mol gazning hajmi qancha?
+- 11,2 l
++ 22,4 l
+- 1 l
+- 44,8 l
+= Molyar hajm Vₘ = 22,4 l/mol (n.sh.).
+? CO₂ ning molyar massasi qancha?
+- 28 g/mol
+- 32 g/mol
++ 44 g/mol
+- 48 g/mol
+= 12 + 2·16 = 44.
+? Qaysi modda kislota?
+- NaOH
++ HCl
+- NaCl
+- CaO
+= HCl — xlorid kislota; NaOH — ishqor, NaCl — tuz, CaO — oksid.
+? Inert (nodir) gazni toping.
+- azot
+- kislorod
+- xlor
++ argon
+= Argon VIII A guruhdagi nodir gaz.
+
+@ dtm-fizika | dtm | fizika | Mexanika va elektr
+? Kuchning SI dagi birligi qaysi?
+- joul
++ nyuton
+- vatt
+- paskal
+= 1 N = 1 kg·m/s².
+? Jism 20 m/s tezlik bilan 5 s harakatlandi. U qancha yo'l bosgan?
+- 4 m
+- 25 m
++ 100 m
+- 15 m
+= s = v·t = 20·5 = 100 m.
+? Nyutonning ikkinchi qonuni formulasi qaysi?
++ F = ma
+- F = mg/a
+- p = mv
+- E = mc
+= Kuch massa va tezlanish ko'paytmasiga teng.
+? Massasi 2 kg, tezligi 3 m/s bo'lgan jismning kinetik energiyasi qancha?
+- 6 J
++ 9 J
+- 18 J
+- 3 J
+= Eₖ = mv²/2 = 2·9/2 = 9 J.
+? Om qonuni (zanjir qismi uchun) qaysi?
+- I = UR
++ I = U/R
+- U = I/R
+- R = UI
+= Tok kuchi kuchlanishga to'g'ri, qarshilikka teskari proporsional.
+? Qarshiligi 4 Om, tok kuchi 2 A bo'lsa, kuchlanish qancha?
+- 2 V
+- 6 V
++ 8 V
+- 0,5 V
+= U = I·R = 8 V.
+? Yorug'likning vakuumdagi tezligi taxminan qancha?
+- 3·10⁵ m/s
++ 3·10⁸ m/s
+- 3·10¹⁰ m/s
+- 340 m/s
+= c ≈ 300 000 km/s.
+? Erkin tushish tezlanishi taxminan qancha?
+- 1 m/s²
+- 5 m/s²
++ 9,8 m/s²
+- 98 m/s²
+= g ≈ 9,8 m/s².
+? Bosimning SI dagi birligi qaysi?
+- nyuton
+- vatt
+- joul
++ paskal
+= 1 Pa = 1 N/m².
+? Quvvat formulasi qaysi?
++ N = A/t
+- N = F·t
+- N = A·t
+- N = m/t
+= Quvvat — vaqt birligida bajarilgan ish.
+
+@ dtm-ingliz-tili | dtm | ingliz-tili | Grammar and vocabulary
+? She ___ to school every day.
+- go
++ goes
+- going
+- gone
+= Present Simple: he/she/it + verb-s.
+? I ___ my homework yesterday.
+- do
+- does
++ did
+- done
+= Past Simple of "do" is "did".
+? They have ___ in Tashkent since 2015.
+- live
+- lives
++ lived
+- living
+= Present Perfect: have + past participle.
+? Choose the correct comparative: "This book is ___ than that one."
+- interestinger
++ more interesting
+- most interesting
+- the more interesting
+= Long adjectives use "more" in the comparative.
+? Which word is a synonym of "big"?
+- small
++ large
+- short
+- thin
+= "Large" means the same as "big".
+? If it ___ tomorrow, we will stay at home.
++ rains
+- will rain
+- rained
+- raining
+= First conditional: if + Present Simple, will + verb.
+? Choose the correct article: "She is ___ honest girl."
+- a
++ an
+- the
+- no article
+= "Honest" begins with a vowel sound /ɒ/, so we use "an".
+? The plural of "child" is:
+- childs
+- childes
++ children
+- childrens
+= "Child" has an irregular plural: "children".
+? Look! The children ___ in the garden.
+- play
+- plays
++ are playing
+- played
+= Present Continuous for an action happening now.
+? The letter ___ by my sister last week.
+- wrote
++ was written
+- is writing
+- has written
+= Passive voice, Past Simple: was/were + past participle.
+
+@ dtm-geografiya | dtm | geografiya | Tabiiy va iqtisodiy geografiya
+? O'zbekistonning eng baland nuqtasi qaysi?
+- Chimyon
++ Hazrati Sulton cho'qqisi
+- Beshtor
+- Qizilnura
+= Hisor tizmasidagi Hazrati Sulton cho'qqisi (4643 m).
+? O'zbekistonda nechta viloyat bor (Qoraqalpog'iston Respublikasi va Toshkent shahridan tashqari)?
+- 10
+- 11
++ 12
+- 14
+= 12 ta viloyat, Qoraqalpog'iston Respublikasi va Toshkent shahri.
+? Amudaryo va Sirdaryo qaysi havzaga quyiladi (tarixan)?
+- Kaspiy dengizi
++ Orol dengizi
+- Balxash ko'li
+- Issiqko'l
+= Ikkala daryo ham Orol dengizi havzasiga mansub.
+? Dunyodagi eng uzun daryolardan biri, Afrikadagi daryo qaysi?
+- Amazonka
++ Nil
+- Missisipi
+- Volga
+= Nil daryosi uzunligi taxminan 6650 km.
+? Yer yuzasining qancha qismini suv egallaydi?
+- 50 %
+- 61 %
++ taxminan 71 %
+- 90 %
+= Dunyo okeani Yer yuzasining qariyb 71 foizini egallaydi.
+? Dunyodagi eng katta materik qaysi?
++ Yevroosiyo
+- Afrika
+- Shimoliy Amerika
+- Antarktida
+= Yevroosiyo maydoni taxminan 54 mln km².
+? Ekvator Yer sharini qanday qismlarga ajratadi?
+- sharqiy va g'arbiy
++ shimoliy va janubiy
+- quruqlik va suv
+- issiq va sovuq
+= Ekvator — 0° kenglik, shimoliy va janubiy yarimsharlarni ajratadi.
+? Masshtab 1 : 100 000 bo'lsa, xaritadagi 1 sm joyda necha km?
+- 100 km
+- 10 km
++ 1 km
+- 0,1 km
+= 100 000 sm = 1 000 m = 1 km.
+? Dunyodagi eng katta okean qaysi?
+- Atlantika
+- Hind
+- Shimoliy Muz
++ Tinch
+= Tinch okeani maydoni taxminan 178 mln km².
+? Farg'ona vodiysi qaysi tog' tizmalari bilan o'ralgan?
++ Tyanshan va Hisor-Oloy
+- Ural va Kavkaz
+- Kopetdog'
+- Pomir va Himolay
+= Vodiy shimoldan Tyanshan, janubdan Hisor-Oloy tog'lari bilan o'ralgan.

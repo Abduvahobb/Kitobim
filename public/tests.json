@@ -3,6 +3,1236 @@
  "passPercent": 70,
  "tests": [
   {
+   "id": "dtm-matematika-1",
+   "grade": 0,
+   "dtm": true,
+   "subject": "matematika",
+   "title": {
+    "uz": "Matematika: Algebra va tenglamalar",
+    "ru": "Математика (ДТМ)",
+    "en": "Mathematics (DTM)"
+   },
+   "questions": [
+    {
+     "q": "x² − 5x + 6 = 0 tenglamaning ildizlari yig‘indisini toping.",
+     "options": [
+      "6",
+      "5",
+      "−5",
+      "1"
+     ],
+     "answer": 1,
+     "why": "Viyet teoremasi: x₁ + x₂ = −b/a = 5."
+    },
+    {
+     "q": "2^(x+1) = 32 bo‘lsa, x nechaga teng?",
+     "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 2,
+     "why": "32 = 2⁵, demak x + 1 = 5, x = 4."
+    },
+    {
+     "q": "|x − 3| < 2 tengsizlikning butun yechimlari nechta?",
+     "options": [
+      "5",
+      "3",
+      "4",
+      "2"
+     ],
+     "answer": 1,
+     "why": "1 < x < 5, butun yechimlar: 2, 3, 4."
+    },
+    {
+     "q": "log₂ 8 + log₃ 9 ni hisoblang.",
+     "options": [
+      "5",
+      "6",
+      "17",
+      "4"
+     ],
+     "answer": 0,
+     "why": "log₂ 8 = 3, log₃ 9 = 2, yig‘indi 5."
+    },
+    {
+     "q": "Arifmetik progressiyada a₁ = 3, d = 4. a₁₀ ni toping.",
+     "options": [
+      "40",
+      "43",
+      "39",
+      "36"
+     ],
+     "answer": 2,
+     "why": "aₙ = a₁ + (n − 1)d = 3 + 9·4 = 39."
+    },
+    {
+     "q": "Geometrik progressiyada b₁ = 2, q = 3. b₄ ni toping.",
+     "options": [
+      "18",
+      "54",
+      "162",
+      "24"
+     ],
+     "answer": 1,
+     "why": "b₄ = b₁·q³ = 2·27 = 54."
+    },
+    {
+     "q": "15 ning 40 foizini toping.",
+     "options": [
+      "4",
+      "8",
+      "6",
+      "5"
+     ],
+     "answer": 2,
+     "why": "15 · 0,4 = 6."
+    },
+    {
+     "q": "(a + b)² ifodaning yoyilmasi qaysi?",
+     "options": [
+      "a² + b²",
+      "a² − 2ab + b²",
+      "a² + ab + b²",
+      "a² + 2ab + b²"
+     ],
+     "answer": 3,
+     "why": "Yig‘indining kvadrati formulasi."
+    },
+    {
+     "q": "y = 2x − 4 funksiya grafigi Ox o‘qini qaysi nuqtada kesadi?",
+     "options": [
+      "(2; 0)",
+      "(0; −4)",
+      "(−2; 0)",
+      "(4; 0)"
+     ],
+     "answer": 0,
+     "why": "y = 0 bo‘lganda 2x − 4 = 0, x = 2."
+    },
+    {
+     "q": "√50 · √2 ni hisoblang.",
+     "options": [
+      "25",
+      "100",
+      "10",
+      "5√2"
+     ],
+     "answer": 2,
+     "why": "√(50·2) = √100 = 10."
+    }
+   ]
+  },
+  {
+   "id": "dtm-matematika-2",
+   "grade": 0,
+   "dtm": true,
+   "subject": "matematika",
+   "title": {
+    "uz": "Matematika: Geometriya",
+    "ru": "Математика (ДТМ)",
+    "en": "Mathematics (DTM)"
+   },
+   "questions": [
+    {
+     "q": "Uchburchak ichki burchaklari yig‘indisi necha gradus?",
+     "options": [
+      "360°",
+      "180°",
+      "90°",
+      "270°"
+     ],
+     "answer": 1,
+     "why": "Har qanday uchburchakda burchaklar yig‘indisi 180°."
+    },
+    {
+     "q": "Katetlari 6 va 8 bo‘lgan to‘g‘ri burchakli uchburchak gipotenuzasini toping.",
+     "options": [
+      "14",
+      "12",
+      "10",
+      "9"
+     ],
+     "answer": 2,
+     "why": "Pifagor teoremasi: √(36 + 64) = 10."
+    },
+    {
+     "q": "Radiusi 5 bo‘lgan doiraning yuzi nechaga teng?",
+     "options": [
+      "25π",
+      "10π",
+      "5π",
+      "50π"
+     ],
+     "answer": 0,
+     "why": "S = πr² = 25π."
+    },
+    {
+     "q": "Muntazam oltiburchakning bitta ichki burchagi necha gradus?",
+     "options": [
+      "108°",
+      "135°",
+      "120°",
+      "150°"
+     ],
+     "answer": 2,
+     "why": "(n − 2)·180° / n = 4·180° / 6 = 120°."
+    },
+    {
+     "q": "Tomoni 4 bo‘lgan kubning hajmi nechaga teng?",
+     "options": [
+      "16",
+      "48",
+      "64",
+      "96"
+     ],
+     "answer": 2,
+     "why": "V = a³ = 64."
+    },
+    {
+     "q": "Asoslari 6 va 10, balandligi 4 bo‘lgan trapetsiya yuzi qancha?",
+     "options": [
+      "60",
+      "32",
+      "40",
+      "24"
+     ],
+     "answer": 1,
+     "why": "S = (a + b)/2 · h = 8 · 4 = 32."
+    },
+    {
+     "q": "Parallelogrammning qarama-qarshi burchaklari qanday bo‘ladi?",
+     "options": [
+      "yig‘indisi 90°",
+      "teng",
+      "yig‘indisi 360°",
+      "doim to‘g‘ri"
+     ],
+     "answer": 1,
+     "why": "Parallelogrammda qarama-qarshi burchaklar teng, qo‘shni burchaklar yig‘indisi 180°."
+    },
+    {
+     "q": "Aylananing uzunligi formulasi qaysi?",
+     "options": [
+      "πr²",
+      "2r",
+      "2πr",
+      "πd²"
+     ],
+     "answer": 2,
+     "why": "C = 2πr (yoki πd)."
+    },
+    {
+     "q": "Romb diagonallari 6 va 8 ga teng. Uning yuzi qancha?",
+     "options": [
+      "24",
+      "48",
+      "14",
+      "12"
+     ],
+     "answer": 0,
+     "why": "S = d₁·d₂ / 2 = 24."
+    },
+    {
+     "q": "Teng tomonli uchburchakning tashqi burchagi necha gradus?",
+     "options": [
+      "60°",
+      "90°",
+      "180°",
+      "120°"
+     ],
+     "answer": 3,
+     "why": "Tashqi burchak = 180° − 60° = 120°."
+    }
+   ]
+  },
+  {
+   "id": "dtm-ona-tili",
+   "grade": 0,
+   "dtm": true,
+   "subject": "ona-tili",
+   "title": {
+    "uz": "Ona tili: Fonetika, leksika, sintaksis",
+    "ru": "Родной язык (ДТМ)",
+    "en": "Native language (DTM)"
+   },
+   "questions": [
+    {
+     "q": "O‘zbek tilida nechta unli tovush bor?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": 1,
+     "why": "a, o, u, o‘, i, e — 6 ta unli."
+    },
+    {
+     "q": "Qaysi so‘z sinonimlar qatorini to‘g‘ri davom ettiradi: \"chiroyli, go‘zal, ...\"?",
+     "options": [
+      "xunuk",
+      "ko‘rkam",
+      "katta",
+      "tez"
+     ],
+     "answer": 1,
+     "why": "Ko‘rkam — chiroyli, go‘zal so‘zlari bilan ma’nodosh."
+    },
+    {
+     "q": "\"Kitobni o‘qidim\" gapida \"kitobni\" qanday bo‘lak?",
+     "options": [
+      "ega",
+      "kesim",
+      "to‘ldiruvchi",
+      "hol"
+     ],
+     "answer": 2,
+     "why": "Nimani o‘qidim? — kitobni (vositasiz to‘ldiruvchi)."
+    },
+    {
+     "q": "Qaysi qo‘shimcha so‘z yasovchi?",
+     "options": [
+      "-ni",
+      "-ning",
+      "-chi (ishchi)",
+      "-da"
+     ],
+     "answer": 2,
+     "why": "-chi kasb-hunar egasini bildiruvchi ot yasaydi; qolganlari kelishik qo‘shimchalari."
+    },
+    {
+     "q": "Antonimlar juftligini toping.",
+     "options": [
+      "katta — ulkan",
+      "issiq — sovuq",
+      "yurmoq — bormoq",
+      "oq — oppoq"
+     ],
+     "answer": 1,
+     "why": "Antonimlar — qarama-qarshi ma’noli so‘zlar."
+    },
+    {
+     "q": "O‘zbek tilida nechta kelishik bor?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 2,
+     "why": "Bosh, qaratqich, tushum, jo‘nalish, o‘rin-payt, chiqish kelishiklari."
+    },
+    {
+     "q": "Qaysi so‘z ravish?",
+     "options": [
+      "qizil",
+      "tez-tez",
+      "kitob",
+      "o‘qidi"
+     ],
+     "answer": 1,
+     "why": "Tez-tez — harakat belgisini bildiruvchi ravish."
+    },
+    {
+     "q": "Undalma gapda qanday ajratiladi?",
+     "options": [
+      "vergul bilan",
+      "ikki nuqta bilan",
+      "qavs bilan",
+      "nuqtali vergul bilan"
+     ],
+     "answer": 0,
+     "why": "Undalma gapdan vergul (yoki undov belgisi) bilan ajratiladi."
+    },
+    {
+     "q": "Qo‘shma gap qaysi?",
+     "options": [
+      "Bahor keldi.",
+      "Qushlar sayradi.",
+      "Bahor keldi, qushlar sayradi.",
+      "Bahorda qushlar sayraydi."
+     ],
+     "answer": 2,
+     "why": "Ikki va undan ortiq sodda gapdan tuzilgan gap qo‘shma gap."
+    },
+    {
+     "q": "\"Ko‘z\" so‘zining ko‘chma ma’nosi qaysi birikmada?",
+     "options": [
+      "ko‘zi og‘riydi",
+      "buloqning ko‘zi",
+      "ko‘zini yumdi",
+      "ko‘zoynak taqdi"
+     ],
+     "answer": 1,
+     "why": "\"Buloqning ko‘zi\" — o‘xshatish asosida ko‘chgan ma’no."
+    }
+   ]
+  },
+  {
+   "id": "dtm-adabiyot",
+   "grade": 0,
+   "dtm": true,
+   "subject": "adabiyot",
+   "title": {
+    "uz": "Adabiyot: O‘zbek mumtoz va yangi adabiyoti",
+    "ru": "Литература (ДТМ)",
+    "en": "Literature (DTM)"
+   },
+   "questions": [
+    {
+     "q": "\"Xamsa\" asarini turkiy tilda birinchi bo‘lib to‘liq yaratgan shoir kim?",
+     "options": [
+      "Lutfiy",
+      "Alisher Navoiy",
+      "Bobur",
+      "Ogahiy"
+     ],
+     "answer": 1,
+     "why": "Navoiy \"Xamsa\"si (1483–1485) turkiy tildagi birinchi to‘liq xamsa."
+    },
+    {
+     "q": "\"Boburnoma\" qaysi janrda yozilgan?",
+     "options": [
+      "doston",
+      "roman",
+      "memuar (esdalik)",
+      "g‘azal"
+     ],
+     "answer": 2,
+     "why": "Bobur o‘z hayoti va davri voqealarini esdalik tarzida yozgan."
+    },
+    {
+     "q": "\"O‘tkan kunlar\" romanining muallifi kim?",
+     "options": [
+      "Cho‘lpon",
+      "Oybek",
+      "Abdulla Qodiriy",
+      "G‘afur G‘ulom"
+     ],
+     "answer": 2,
+     "why": "Roman 1922–1925 yillarda yozilgan, o‘zbek adabiyotidagi birinchi roman."
+    },
+    {
+     "q": "\"Kecha va kunduz\" romani muallifi kim?",
+     "options": [
+      "Abdulhamid Cho‘lpon",
+      "Abdulla Qodiriy",
+      "Fitrat",
+      "Hamza"
+     ],
+     "answer": 0,
+     "why": "Cho‘lponning \"Kecha va kunduz\" romani 1936 yilda nashr etilgan."
+    },
+    {
+     "q": "Navoiy \"Xamsa\"siga kirmaydigan doston qaysi?",
+     "options": [
+      "Farhod va Shirin",
+      "Layli va Majnun",
+      "Lison ut-tayr",
+      "Sab’ai sayyor"
+     ],
+     "answer": 2,
+     "why": "\"Lison ut-tayr\" Xamsadan tashqari alohida yozilgan doston."
+    },
+    {
+     "q": "G‘azalning birinchi bayti nima deb ataladi?",
+     "options": [
+      "maqta’",
+      "matla’",
+      "radif",
+      "qofiya"
+     ],
+     "answer": 1,
+     "why": "Birinchi bayt — matla’, oxirgi bayt — maqta’."
+    },
+    {
+     "q": "\"Mehrobdan chayon\" romani muallifi kim?",
+     "options": [
+      "Oybek",
+      "Abdulla Qodiriy",
+      "Cho‘lpon",
+      "Abdulla Qahhor"
+     ],
+     "answer": 1,
+     "why": "Qodiriyning ikkinchi romani (1928)."
+    },
+    {
+     "q": "Muqimiy qaysi asrda yashagan?",
+     "options": [
+      "XV asr",
+      "XVII asr",
+      "XIX asr",
+      "XX asr o‘rtasi"
+     ],
+     "answer": 2,
+     "why": "Muhammad Aminxo‘ja Muqimiy (1850–1903)."
+    },
+    {
+     "q": "Barmoq vaznida hisoblanadigan narsa nima?",
+     "options": [
+      "bo‘g‘inlar soni",
+      "cho‘ziq va qisqa hijolar",
+      "urg‘ulilar soni",
+      "so‘zlar soni"
+     ],
+     "answer": 0,
+     "why": "Barmoq vaznida misradagi bo‘g‘inlar soni teng bo‘ladi."
+    },
+    {
+     "q": "\"Hamlet\" tragediyasi muallifi kim?",
+     "options": [
+      "Gyote",
+      "Servantes",
+      "Dante",
+      "Shekspir"
+     ],
+     "answer": 3,
+     "why": "Uilyam Shekspir, ingliz dramaturgi."
+    }
+   ]
+  },
+  {
+   "id": "dtm-tarix",
+   "grade": 0,
+   "dtm": true,
+   "subject": "ozbekiston-tarixi",
+   "title": {
+    "uz": "O‘zbekiston tarixi: Qadimgi davrdan mustaqillikkacha",
+    "ru": "История Узбекистана (ДТМ)",
+    "en": "History of Uzbekistan (DTM)"
+   },
+   "questions": [
+    {
+     "q": "Amir Temur qaysi yilda tug‘ilgan?",
+     "options": [
+      "1336-yil 8-aprelda (Samarqandda)",
+      "1336-yil 9-aprelda (Xo‘ja Ilg‘or qishlog‘ida)",
+      "1370-yil",
+      "1405-yil"
+     ],
+     "answer": 1,
+     "why": "Amir Temur 1336-yil 9-aprelda Kesh yaqinidagi Xo‘ja Ilg‘or qishlog‘ida tug‘ilgan."
+    },
+    {
+     "q": "O‘zbekiston mustaqilligi qachon e’lon qilingan?",
+     "options": [
+      "1990-yil 20-iyun",
+      "1991-yil 31-avgust",
+      "1991-yil 8-dekabr",
+      "1992-yil 8-dekabr"
+     ],
+     "answer": 1,
+     "why": "1991-yil 31-avgustda Oliy Kengash mustaqillikni e’lon qildi; 1-sentabr — Mustaqillik kuni."
+    },
+    {
+     "q": "O‘zbekiston Respublikasi Konstitutsiyasi birinchi marta qachon qabul qilingan?",
+     "options": [
+      "1991-yil 1-sentabr",
+      "1993-yil 8-dekabr",
+      "1992-yil 8-dekabr",
+      "1995-yil 26-mart"
+     ],
+     "answer": 2,
+     "why": "1992-yil 8-dekabrda qabul qilingan; 2023-yil 30-aprel referendumida yangi tahriri qabul qilindi."
+    },
+    {
+     "q": "Ulug‘bek rasadxonasi qaysi shaharda qurilgan?",
+     "options": [
+      "Samarqand",
+      "Buxoro",
+      "Xiva",
+      "Shahrisabz"
+     ],
+     "answer": 0,
+     "why": "XV asrning 20-yillarida Samarqandda qurilgan."
+    },
+    {
+     "q": "Buyuk ipak yo‘li qaysi mamlakatdan boshlangan?",
+     "options": [
+      "Hindiston",
+      "Eron",
+      "Xitoy",
+      "Vizantiya"
+     ],
+     "answer": 2,
+     "why": "Yo‘l Xitoydan O‘rta Osiyo orqali O‘rta yer dengizigacha borgan."
+    },
+    {
+     "q": "Temuriylar sulolasining so‘nggi hukmdori, Hindistonda Boburiylar davlatiga asos solgan kim?",
+     "options": [
+      "Husayn Boyqaro",
+      "Zahiriddin Muhammad Bobur",
+      "Shohruh",
+      "Abdullaxon II"
+     ],
+     "answer": 1,
+     "why": "Bobur 1526-yil Panipat jangidan so‘ng Hindistonda davlat tuzgan."
+    },
+    {
+     "q": "Ibn Sinoning tibbiyotga oid mashhur asari qaysi?",
+     "options": [
+      "\"Qonuni Mas’udiy\"",
+      "\"Tib qonunlari\"",
+      "\"Hindiston\"",
+      "\"Algebra\""
+     ],
+     "answer": 1,
+     "why": "\"Al-Qonun fit-tib\" (Tib qonunlari) — besh kitobli tibbiy qomus."
+    },
+    {
+     "q": "\"Algoritm\" so‘zi qaysi olim nomidan kelib chiqqan?",
+     "options": [
+      "Beruniy",
+      "Farobiy",
+      "Al-Xorazmiy",
+      "Ulug‘bek"
+     ],
+     "answer": 2,
+     "why": "Muhammad ibn Muso al-Xorazmiy nomining lotincha shakli \"Algoritmi\"."
+    },
+    {
+     "q": "Xiva xonligi qaysi xonlikdan keyin shu nom bilan atala boshlagan?",
+     "options": [
+      "Qo‘qon",
+      "Xorazm (Urganch markazli)",
+      "Buxoro",
+      "Oltin O‘rda"
+     ],
+     "answer": 1,
+     "why": "Poytaxt XVII asrda Urganchdan Xivaga ko‘chgach, Xiva xonligi deb atala boshladi."
+    },
+    {
+     "q": "Spitamen qaysi bosqinchiga qarshi kurashgan?",
+     "options": [
+      "Aleksandr Makedonskiy",
+      "Chingizxon",
+      "Qutayba ibn Muslim",
+      "Kir II"
+     ],
+     "answer": 0,
+     "why": "Mil. av. 329–327-yillarda Spitamen Makedoniyalik Aleksandrga qarshi kurashgan."
+    }
+   ]
+  },
+  {
+   "id": "dtm-biologiya",
+   "grade": 0,
+   "dtm": true,
+   "subject": "biologiya",
+   "title": {
+    "uz": "Biologiya: Hujayra va genetika",
+    "ru": "Биология (ДТМ)",
+    "en": "Biology (DTM)"
+   },
+   "questions": [
+    {
+     "q": "Hujayraning \"energiya stansiyasi\" deb qaysi organoid ataladi?",
+     "options": [
+      "ribosoma",
+      "mitoxondriya",
+      "Golji apparati",
+      "lizosoma"
+     ],
+     "answer": 1,
+     "why": "Mitoxondriyada ATF sintezlanadi."
+    },
+    {
+     "q": "Fotosintez qaysi organoidda boradi?",
+     "options": [
+      "yadro",
+      "vakuola",
+      "xloroplast",
+      "ribosoma"
+     ],
+     "answer": 2,
+     "why": "Xloroplastdagi xlorofill yorug‘lik energiyasini yutadi."
+    },
+    {
+     "q": "Odamning somatik hujayrasida nechta xromosoma bor?",
+     "options": [
+      "23",
+      "46",
+      "44",
+      "48"
+     ],
+     "answer": 1,
+     "why": "23 juft, ya’ni 46 ta xromosoma."
+    },
+    {
+     "q": "Oqsil sintezi qaysi organoidda boradi?",
+     "options": [
+      "ribosoma",
+      "mitoxondriya",
+      "lizosoma",
+      "sentriola"
+     ],
+     "answer": 0,
+     "why": "Ribosomalar mRNK asosida oqsil sintezlaydi."
+    },
+    {
+     "q": "DNKda adeninga qaysi nukleotid komplementar?",
+     "options": [
+      "guanin",
+      "sitozin",
+      "timin",
+      "urasil"
+     ],
+     "answer": 2,
+     "why": "A — T, G — S; RNKda timin o‘rniga urasil bo‘ladi."
+    },
+    {
+     "q": "Qonning qaysi hujayralari kislorod tashiydi?",
+     "options": [
+      "leykotsitlar",
+      "eritrotsitlar",
+      "trombotsitlar",
+      "limfotsitlar"
+     ],
+     "answer": 1,
+     "why": "Eritrotsitlardagi gemoglobin kislorodni biriktiradi."
+    },
+    {
+     "q": "Aa × Aa chatishtirishda fenotip bo‘yicha ajralish qanday bo‘ladi (to‘liq dominantlikda)?",
+     "options": [
+      "1 : 1",
+      "1 : 2 : 1",
+      "3 : 1",
+      "9 : 3 : 3 : 1"
+     ],
+     "answer": 2,
+     "why": "Mendelning ikkinchi qonuni: fenotip bo‘yicha 3 : 1."
+    },
+    {
+     "q": "Insulin gormoni qaysi bez tomonidan ishlab chiqariladi?",
+     "options": [
+      "qalqonsimon bez",
+      "oshqozon osti bezi",
+      "buyrak usti bezi",
+      "gipofiz"
+     ],
+     "answer": 1,
+     "why": "Langergans orolchalarining beta-hujayralari insulin ishlab chiqaradi."
+    },
+    {
+     "q": "Yurak nechta kameradan iborat (odamda)?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": 2,
+     "why": "Ikki bo‘lmacha va ikki qorincha."
+    },
+    {
+     "q": "Meyoz natijasida nechta hujayra hosil bo‘ladi?",
+     "options": [
+      "2 ta diploid",
+      "4 ta gaploid",
+      "4 ta diploid",
+      "2 ta gaploid"
+     ],
+     "answer": 1,
+     "why": "Meyozda bir hujayradan xromosomalar soni ikki marta kam bo‘lgan 4 ta hujayra hosil bo‘ladi."
+    }
+   ]
+  },
+  {
+   "id": "dtm-kimyo",
+   "grade": 0,
+   "dtm": true,
+   "subject": "kimyo",
+   "title": {
+    "uz": "Kimyo: Umumiy kimyo",
+    "ru": "Химия (ДТМ)",
+    "en": "Chemistry (DTM)"
+   },
+   "questions": [
+    {
+     "q": "Suvning kimyoviy formulasi qaysi?",
+     "options": [
+      "H₂O",
+      "H₂O₂",
+      "HO",
+      "H₃O"
+     ],
+     "answer": 0,
+     "why": "Ikki vodorod va bir kislorod atomi."
+    },
+    {
+     "q": "Davriy jadvalda natriyning belgisi qaysi?",
+     "options": [
+      "N",
+      "Ni",
+      "Na",
+      "Nt"
+     ],
+     "answer": 2,
+     "why": "Natrium (lotincha) — Na."
+    },
+    {
+     "q": "Kislorodning tartib raqami nechchi?",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "16"
+     ],
+     "answer": 2,
+     "why": "O — 8-element, nisbiy atom massasi 16."
+    },
+    {
+     "q": "pH = 7 bo‘lgan eritma qanday muhitga ega?",
+     "options": [
+      "kislotali",
+      "neytral",
+      "ishqoriy",
+      "kuchli kislotali"
+     ],
+     "answer": 1,
+     "why": "pH 7 — neytral, 7 dan kichik — kislotali, katta — ishqoriy."
+    },
+    {
+     "q": "NaCl qanday kimyoviy bog‘lanishga ega?",
+     "options": [
+      "kovalent qutbsiz",
+      "metall",
+      "ion",
+      "vodorod"
+     ],
+     "answer": 2,
+     "why": "Faol metall va faol metallmas orasida ion bog‘ hosil bo‘ladi."
+    },
+    {
+     "q": "1 mol moddada nechta zarracha bor?",
+     "options": [
+      "6,02·10²²",
+      "6,02·10²³",
+      "3,01·10²³",
+      "22,4"
+     ],
+     "answer": 1,
+     "why": "Avogadro soni Nₐ = 6,02·10²³ mol⁻¹."
+    },
+    {
+     "q": "Normal sharoitda 1 mol gazning hajmi qancha?",
+     "options": [
+      "11,2 l",
+      "22,4 l",
+      "1 l",
+      "44,8 l"
+     ],
+     "answer": 1,
+     "why": "Molyar hajm Vₘ = 22,4 l/mol (n.sh.)."
+    },
+    {
+     "q": "CO₂ ning molyar massasi qancha?",
+     "options": [
+      "28 g/mol",
+      "32 g/mol",
+      "44 g/mol",
+      "48 g/mol"
+     ],
+     "answer": 2,
+     "why": "12 + 2·16 = 44."
+    },
+    {
+     "q": "Qaysi modda kislota?",
+     "options": [
+      "NaOH",
+      "HCl",
+      "NaCl",
+      "CaO"
+     ],
+     "answer": 1,
+     "why": "HCl — xlorid kislota; NaOH — ishqor, NaCl — tuz, CaO — oksid."
+    },
+    {
+     "q": "Inert (nodir) gazni toping.",
+     "options": [
+      "azot",
+      "kislorod",
+      "xlor",
+      "argon"
+     ],
+     "answer": 3,
+     "why": "Argon VIII A guruhdagi nodir gaz."
+    }
+   ]
+  },
+  {
+   "id": "dtm-fizika",
+   "grade": 0,
+   "dtm": true,
+   "subject": "fizika",
+   "title": {
+    "uz": "Fizika: Mexanika va elektr",
+    "ru": "Физика (ДТМ)",
+    "en": "Physics (DTM)"
+   },
+   "questions": [
+    {
+     "q": "Kuchning SI dagi birligi qaysi?",
+     "options": [
+      "joul",
+      "nyuton",
+      "vatt",
+      "paskal"
+     ],
+     "answer": 1,
+     "why": "1 N = 1 kg·m/s²."
+    },
+    {
+     "q": "Jism 20 m/s tezlik bilan 5 s harakatlandi. U qancha yo‘l bosgan?",
+     "options": [
+      "4 m",
+      "25 m",
+      "100 m",
+      "15 m"
+     ],
+     "answer": 2,
+     "why": "s = v·t = 20·5 = 100 m."
+    },
+    {
+     "q": "Nyutonning ikkinchi qonuni formulasi qaysi?",
+     "options": [
+      "F = ma",
+      "F = mg/a",
+      "p = mv",
+      "E = mc"
+     ],
+     "answer": 0,
+     "why": "Kuch massa va tezlanish ko‘paytmasiga teng."
+    },
+    {
+     "q": "Massasi 2 kg, tezligi 3 m/s bo‘lgan jismning kinetik energiyasi qancha?",
+     "options": [
+      "6 J",
+      "9 J",
+      "18 J",
+      "3 J"
+     ],
+     "answer": 1,
+     "why": "Eₖ = mv²/2 = 2·9/2 = 9 J."
+    },
+    {
+     "q": "Om qonuni (zanjir qismi uchun) qaysi?",
+     "options": [
+      "I = UR",
+      "I = U/R",
+      "U = I/R",
+      "R = UI"
+     ],
+     "answer": 1,
+     "why": "Tok kuchi kuchlanishga to‘g‘ri, qarshilikka teskari proporsional."
+    },
+    {
+     "q": "Qarshiligi 4 Om, tok kuchi 2 A bo‘lsa, kuchlanish qancha?",
+     "options": [
+      "2 V",
+      "6 V",
+      "8 V",
+      "0,5 V"
+     ],
+     "answer": 2,
+     "why": "U = I·R = 8 V."
+    },
+    {
+     "q": "Yorug‘likning vakuumdagi tezligi taxminan qancha?",
+     "options": [
+      "3·10⁵ m/s",
+      "3·10⁸ m/s",
+      "3·10¹⁰ m/s",
+      "340 m/s"
+     ],
+     "answer": 1,
+     "why": "c ≈ 300 000 km/s."
+    },
+    {
+     "q": "Erkin tushish tezlanishi taxminan qancha?",
+     "options": [
+      "1 m/s²",
+      "5 m/s²",
+      "9,8 m/s²",
+      "98 m/s²"
+     ],
+     "answer": 2,
+     "why": "g ≈ 9,8 m/s²."
+    },
+    {
+     "q": "Bosimning SI dagi birligi qaysi?",
+     "options": [
+      "nyuton",
+      "vatt",
+      "joul",
+      "paskal"
+     ],
+     "answer": 3,
+     "why": "1 Pa = 1 N/m²."
+    },
+    {
+     "q": "Quvvat formulasi qaysi?",
+     "options": [
+      "N = A/t",
+      "N = F·t",
+      "N = A·t",
+      "N = m/t"
+     ],
+     "answer": 0,
+     "why": "Quvvat — vaqt birligida bajarilgan ish."
+    }
+   ]
+  },
+  {
+   "id": "dtm-ingliz-tili",
+   "grade": 0,
+   "dtm": true,
+   "subject": "ingliz-tili",
+   "title": {
+    "uz": "Ingliz tili: Grammar and vocabulary",
+    "ru": "Английский язык (ДТМ)",
+    "en": "English (DTM)"
+   },
+   "questions": [
+    {
+     "q": "She ___ to school every day.",
+     "options": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+     ],
+     "answer": 1,
+     "why": "Present Simple: he/she/it + verb-s."
+    },
+    {
+     "q": "I ___ my homework yesterday.",
+     "options": [
+      "do",
+      "does",
+      "did",
+      "done"
+     ],
+     "answer": 2,
+     "why": "Past Simple of \"do\" is \"did\"."
+    },
+    {
+     "q": "They have ___ in Tashkent since 2015.",
+     "options": [
+      "live",
+      "lives",
+      "lived",
+      "living"
+     ],
+     "answer": 2,
+     "why": "Present Perfect: have + past participle."
+    },
+    {
+     "q": "Choose the correct comparative: \"This book is ___ than that one.\"",
+     "options": [
+      "interestinger",
+      "more interesting",
+      "most interesting",
+      "the more interesting"
+     ],
+     "answer": 1,
+     "why": "Long adjectives use \"more\" in the comparative."
+    },
+    {
+     "q": "Which word is a synonym of \"big\"?",
+     "options": [
+      "small",
+      "large",
+      "short",
+      "thin"
+     ],
+     "answer": 1,
+     "why": "\"Large\" means the same as \"big\"."
+    },
+    {
+     "q": "If it ___ tomorrow, we will stay at home.",
+     "options": [
+      "rains",
+      "will rain",
+      "rained",
+      "raining"
+     ],
+     "answer": 0,
+     "why": "First conditional: if + Present Simple, will + verb."
+    },
+    {
+     "q": "Choose the correct article: \"She is ___ honest girl.\"",
+     "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+     ],
+     "answer": 1,
+     "why": "\"Honest\" begins with a vowel sound /ɒ/, so we use \"an\"."
+    },
+    {
+     "q": "The plural of \"child\" is:",
+     "options": [
+      "childs",
+      "childes",
+      "children",
+      "childrens"
+     ],
+     "answer": 2,
+     "why": "\"Child\" has an irregular plural: \"children\"."
+    },
+    {
+     "q": "Look! The children ___ in the garden.",
+     "options": [
+      "play",
+      "plays",
+      "are playing",
+      "played"
+     ],
+     "answer": 2,
+     "why": "Present Continuous for an action happening now."
+    },
+    {
+     "q": "The letter ___ by my sister last week.",
+     "options": [
+      "wrote",
+      "was written",
+      "is writing",
+      "has written"
+     ],
+     "answer": 1,
+     "why": "Passive voice, Past Simple: was/were + past participle."
+    }
+   ]
+  },
+  {
+   "id": "dtm-geografiya",
+   "grade": 0,
+   "dtm": true,
+   "subject": "geografiya",
+   "title": {
+    "uz": "Geografiya: Tabiiy va iqtisodiy geografiya",
+    "ru": "География (ДТМ)",
+    "en": "Geography (DTM)"
+   },
+   "questions": [
+    {
+     "q": "O‘zbekistonning eng baland nuqtasi qaysi?",
+     "options": [
+      "Chimyon",
+      "Hazrati Sulton cho‘qqisi",
+      "Beshtor",
+      "Qizilnura"
+     ],
+     "answer": 1,
+     "why": "Hisor tizmasidagi Hazrati Sulton cho‘qqisi (4643 m)."
+    },
+    {
+     "q": "O‘zbekistonda nechta viloyat bor (Qoraqalpog‘iston Respublikasi va Toshkent shahridan tashqari)?",
+     "options": [
+      "10",
+      "11",
+      "12",
+      "14"
+     ],
+     "answer": 2,
+     "why": "12 ta viloyat, Qoraqalpog‘iston Respublikasi va Toshkent shahri."
+    },
+    {
+     "q": "Amudaryo va Sirdaryo qaysi havzaga quyiladi (tarixan)?",
+     "options": [
+      "Kaspiy dengizi",
+      "Orol dengizi",
+      "Balxash ko‘li",
+      "Issiqko‘l"
+     ],
+     "answer": 1,
+     "why": "Ikkala daryo ham Orol dengizi havzasiga mansub."
+    },
+    {
+     "q": "Dunyodagi eng uzun daryolardan biri, Afrikadagi daryo qaysi?",
+     "options": [
+      "Amazonka",
+      "Nil",
+      "Missisipi",
+      "Volga"
+     ],
+     "answer": 1,
+     "why": "Nil daryosi uzunligi taxminan 6650 km."
+    },
+    {
+     "q": "Yer yuzasining qancha qismini suv egallaydi?",
+     "options": [
+      "50 %",
+      "61 %",
+      "taxminan 71 %",
+      "90 %"
+     ],
+     "answer": 2,
+     "why": "Dunyo okeani Yer yuzasining qariyb 71 foizini egallaydi."
+    },
+    {
+     "q": "Dunyodagi eng katta materik qaysi?",
+     "options": [
+      "Yevroosiyo",
+      "Afrika",
+      "Shimoliy Amerika",
+      "Antarktida"
+     ],
+     "answer": 0,
+     "why": "Yevroosiyo maydoni taxminan 54 mln km²."
+    },
+    {
+     "q": "Ekvator Yer sharini qanday qismlarga ajratadi?",
+     "options": [
+      "sharqiy va g‘arbiy",
+      "shimoliy va janubiy",
+      "quruqlik va suv",
+      "issiq va sovuq"
+     ],
+     "answer": 1,
+     "why": "Ekvator — 0° kenglik, shimoliy va janubiy yarimsharlarni ajratadi."
+    },
+    {
+     "q": "Masshtab 1 : 100 000 bo‘lsa, xaritadagi 1 sm joyda necha km?",
+     "options": [
+      "100 km",
+      "10 km",
+      "1 km",
+      "0,1 km"
+     ],
+     "answer": 2,
+     "why": "100 000 sm = 1 000 m = 1 km."
+    },
+    {
+     "q": "Dunyodagi eng katta okean qaysi?",
+     "options": [
+      "Atlantika",
+      "Hind",
+      "Shimoliy Muz",
+      "Tinch"
+     ],
+     "answer": 3,
+     "why": "Tinch okeani maydoni taxminan 178 mln km²."
+    },
+    {
+     "q": "Farg‘ona vodiysi qaysi tog‘ tizmalari bilan o‘ralgan?",
+     "options": [
+      "Tyanshan va Hisor-Oloy",
+      "Ural va Kavkaz",
+      "Kopetdog‘",
+      "Pomir va Himolay"
+     ],
+     "answer": 0,
+     "why": "Vodiy shimoldan Tyanshan, janubdan Hisor-Oloy tog‘lari bilan o‘ralgan."
+    }
+   ]
+  },
+  {
    "id": "ona-tili-1",
    "grade": 1,
    "subject": "1-ona-tili",
@@ -2771,6 +4001,162 @@
    ]
   },
   {
+   "id": "informatika-7",
+   "grade": 7,
+   "subject": "7-informatika",
+   "title": {
+    "uz": "Informatika, 7-sinf: Kompyuter va axborot",
+    "ru": "Информатика, 7 класс",
+    "en": "Computer science, Grade 7"
+   },
+   "questions": [
+    {
+     "q": "Axborot miqdorining eng kichik o‘lchov birligi qaysi?",
+     "options": [
+      "bit",
+      "bayt",
+      "kilobayt",
+      "gerts"
+     ],
+     "answer": 0,
+     "why": "Bit — 0 yoki 1 qiymat oladigan eng kichik birlik."
+    },
+    {
+     "q": "1 bayt necha bitga teng?",
+     "options": [
+      "4",
+      "8",
+      "10",
+      "16"
+     ],
+     "answer": 1,
+     "why": "1 bayt = 8 bit."
+    },
+    {
+     "q": "Qaysi qurilma ma’lumot kiritish qurilmasi?",
+     "options": [
+      "monitor",
+      "printer",
+      "klaviatura",
+      "karnay"
+     ],
+     "answer": 2,
+     "why": "Klaviatura orqali kompyuterga ma’lumot kiritiladi."
+    },
+    {
+     "q": "Kompyuterning \"miyasi\" deb qaysi qism ataladi?",
+     "options": [
+      "qattiq disk",
+      "markaziy protsessor",
+      "operativ xotira",
+      "videokarta"
+     ],
+     "answer": 1,
+     "why": "Protsessor barcha hisoblash va boshqaruv amallarini bajaradi."
+    },
+    {
+     "q": "Kompyuter o‘chirilganda qaysi xotiradagi ma’lumot o‘chib ketadi?",
+     "options": [
+      "operativ xotira (RAM)",
+      "qattiq disk",
+      "fleshka",
+      "SSD"
+     ],
+     "answer": 0,
+     "why": "RAM tok uzilganda ma’lumotni saqlamaydi."
+    },
+    {
+     "q": "1 kilobayt necha baytga teng (informatikada qabul qilingan)?",
+     "options": [
+      "100",
+      "1000",
+      "1024",
+      "2048"
+     ],
+     "answer": 2,
+     "why": "1 KB = 2¹⁰ = 1024 bayt."
+    }
+   ]
+  },
+  {
+   "id": "jahon-tarixi-7",
+   "grade": 7,
+   "subject": "7-jahon-tarixi",
+   "title": {
+    "uz": "Jahon tarixi, 7-sinf: O‘rta asrlar",
+    "ru": "Всемирная история, 7 класс",
+    "en": "World history, Grade 7"
+   },
+   "questions": [
+    {
+     "q": "Rim imperiyasi ikkiga bo‘linib, sharqiy qismi qanday nom oldi?",
+     "options": [
+      "Muqaddas Rim imperiyasi",
+      "Vizantiya",
+      "Frank davlati",
+      "Usmonlilar imperiyasi"
+     ],
+     "answer": 1,
+     "why": "395-yilda imperiya bo‘lindi; Sharqiy Rim imperiyasi — Vizantiya."
+    },
+    {
+     "q": "G‘arbiy Rim imperiyasi qachon qulagan?",
+     "options": [
+      "395-yil",
+      "476-yil",
+      "1453-yil",
+      "800-yil"
+     ],
+     "answer": 1,
+     "why": "476-yil o‘rta asrlarning boshlanishi deb hisoblanadi."
+    },
+    {
+     "q": "Buyuk Karl qaysi davlat hukmdori bo‘lgan?",
+     "options": [
+      "Franklar davlati",
+      "Vizantiya",
+      "Angliya",
+      "Ispaniya"
+     ],
+     "answer": 0,
+     "why": "800-yilda imperator deb e’lon qilingan."
+    },
+    {
+     "q": "Konstantinopolni 1453-yilda kim zabt etgan?",
+     "options": [
+      "Salohiddin",
+      "Chingizxon",
+      "Usmonli sulton Mehmed II",
+      "Amir Temur"
+     ],
+     "answer": 2,
+     "why": "Mehmed II Fotih shaharni egallab, Vizantiyaga barham berdi."
+    },
+    {
+     "q": "Kitob bosish dastgohini Yevropada kim ixtiro qilgan?",
+     "options": [
+      "Leonardo da Vinchi",
+      "Iogann Gutenberg",
+      "Kolumb",
+      "Galiley"
+     ],
+     "answer": 1,
+     "why": "XV asr o‘rtalarida Gutenberg harf terish usulini yaratgan."
+    },
+    {
+     "q": "Amerikani 1492-yilda kim kashf qilgan?",
+     "options": [
+      "Vasko da Gama",
+      "Magellan",
+      "Xristofor Kolumb",
+      "Amerigo Vespuchchi"
+     ],
+     "answer": 2,
+     "why": "Kolumb Ispaniya qiroli xizmatida g‘arbga suzib Amerikaga yetgan."
+    }
+   ]
+  },
+  {
    "id": "ona-tili-8",
    "grade": 8,
    "subject": "8-ona-tili",
@@ -3441,6 +4827,84 @@
    ]
   },
   {
+   "id": "informatika-8",
+   "grade": 8,
+   "subject": "8-informatika",
+   "title": {
+    "uz": "Informatika, 8-sinf: Sanoq sistemalari va algoritmlar",
+    "ru": "Информатика, 8 класс",
+    "en": "Computer science, Grade 8"
+   },
+   "questions": [
+    {
+     "q": "O‘nlik sanoq sistemasidagi 5 soni ikkilik sistemada qanday yoziladi?",
+     "options": [
+      "110",
+      "101",
+      "111",
+      "100"
+     ],
+     "answer": 1,
+     "why": "5 = 4 + 1 = 1·2² + 0·2¹ + 1·2⁰ = 101₂."
+    },
+    {
+     "q": "Ikkilik sistemadagi 1010 soni o‘nlikda nechaga teng?",
+     "options": [
+      "8",
+      "10",
+      "12",
+      "5"
+     ],
+     "answer": 1,
+     "why": "8 + 2 = 10."
+    },
+    {
+     "q": "Algoritmning qaysi turida amallar ketma-ket, bittadan bajariladi?",
+     "options": [
+      "chiziqli",
+      "tarmoqlanuvchi",
+      "takrorlanuvchi",
+      "aralash"
+     ],
+     "answer": 0,
+     "why": "Chiziqli algoritmda buyruqlar navbat bilan bir marta bajariladi."
+    },
+    {
+     "q": "Blok-sxemada shart qaysi shakl bilan tasvirlanadi?",
+     "options": [
+      "to‘rtburchak",
+      "oval",
+      "romb",
+      "parallelogramm"
+     ],
+     "answer": 2,
+     "why": "Romb — shart tekshirish bloki."
+    },
+    {
+     "q": "Takrorlanuvchi algoritmga misol qaysi?",
+     "options": [
+      "choy damlash bosqichlari",
+      "\"10 marta o‘tirib-tur\"",
+      "\"agar yomg‘ir yog‘sa, soyabon ol\"",
+      "ism yozish"
+     ],
+     "answer": 1,
+     "why": "Bir xil amal bir necha marta takrorlanadi."
+    },
+    {
+     "q": "16 lik sanoq sistemasida \"A\" raqami o‘nlikda nechaga teng?",
+     "options": [
+      "1",
+      "11",
+      "10",
+      "16"
+     ],
+     "answer": 2,
+     "why": "O‘n oltilik sistemada A = 10, B = 11, ..., F = 15."
+    }
+   ]
+  },
+  {
    "id": "ona-tili-9",
    "grade": 9,
    "subject": "9-ona-tili",
@@ -4107,6 +5571,84 @@
      ],
      "answer": 1,
      "why": "An earlier past action — past perfect."
+    }
+   ]
+  },
+  {
+   "id": "jahon-tarixi-9",
+   "grade": 9,
+   "subject": "9-jahon-tarixi",
+   "title": {
+    "uz": "Jahon tarixi, 9-sinf: Yangi davr (XIX–XX asr boshi)",
+    "ru": "Всемирная история, 9 класс",
+    "en": "World history, Grade 9"
+   },
+   "questions": [
+    {
+     "q": "Fransuz inqilobi qaysi yilda boshlangan?",
+     "options": [
+      "1776-yil",
+      "1789-yil",
+      "1812-yil",
+      "1848-yil"
+     ],
+     "answer": 1,
+     "why": "1789-yil 14-iyulda Bastiliya qamoqxonasi egallangan."
+    },
+    {
+     "q": "AQSH Mustaqillik deklaratsiyasi qachon qabul qilingan?",
+     "options": [
+      "1776-yil",
+      "1789-yil",
+      "1861-yil",
+      "1812-yil"
+     ],
+     "answer": 0,
+     "why": "1776-yil 4-iyulda qabul qilingan."
+    },
+    {
+     "q": "Bug‘ mashinasini takomillashtirib, sanoat inqilobiga hissa qo‘shgan ixtirochi kim?",
+     "options": [
+      "Edison",
+      "Jeyms Uatt",
+      "Faradey",
+      "Nyuton"
+     ],
+     "answer": 1,
+     "why": "Uatt bug‘ mashinasini XVIII asr oxirida takomillashtirgan."
+    },
+    {
+     "q": "Birinchi jahon urushi qaysi yillarda bo‘lgan?",
+     "options": [
+      "1905–1907",
+      "1914–1918",
+      "1939–1945",
+      "1870–1871"
+     ],
+     "answer": 1,
+     "why": "Urush 1914-yil iyulda boshlanib, 1918-yil noyabrda tugagan."
+    },
+    {
+     "q": "Napoleon Bonapart qaysi jangda uzil-kesil mag‘lub bo‘lgan?",
+     "options": [
+      "Austerlis",
+      "Borodino",
+      "Vaterloo",
+      "Leyptsig"
+     ],
+     "answer": 2,
+     "why": "1815-yil Vaterloo jangi."
+    },
+    {
+     "q": "AQSHda qullikni bekor qilgan prezident kim?",
+     "options": [
+      "Jorj Vashington",
+      "Avraam Linkoln",
+      "Tomas Jefferson",
+      "Franklin Ruzvelt"
+     ],
+     "answer": 1,
+     "why": "Linkoln davrida qullik bekor qilindi (1863-yil Ozodlik e’lonnomasi, 1865-yil 13-tuzatish)."
     }
    ]
   },
